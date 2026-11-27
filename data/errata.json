@@ -1,7 +1,7 @@
 {
  "title": "Errata",
  "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. IMPORTANT: these corrections are DISCLOSED here but are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json remain byte-identical to the Zenodo v1.0 deposit so that the published DOI keeps resolving to exactly the data that was deposited; the corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its erroneous value in the table and in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "entries": [
   {
    "id": "rancho-atascadero",
@@ -344,6 +344,510 @@
    "now": "1842",
    "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 204: \"granted May 18th, 1842, by Juan B. Alvarado to Teodora Soto\"",
    "date": "2026-11-17"
+  },
+  {
+   "id": "rancho-jacinto",
+   "name": "rancho-jacinto",
+   "field": "grantee",
+   "was": "William H. McKee",
+   "now": "Jacinto Rodriguez",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 156: \"granted September 2d, 1844 by Manuel Micheltorena to Jacinto Rodriguez\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-boga",
+   "name": "rancho-boga",
+   "field": "grantee",
+   "was": "Thomas O. Larkin",
+   "now": "Charles W. Flugge",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 129: \"granted February 21st, 1844 by Manuel Micheltorena to Charles William Flugge\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-honcut",
+   "name": "rancho-honcut",
+   "field": "grantee",
+   "was": "Charles Covillaud",
+   "now": "Theodor Cordua",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 147: \"granted December 22d, 1844 by Manuel Micheltorena and J. A. Sutter to Teodoro Cordua\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-johnson",
+   "name": "rancho-johnson",
+   "field": "grantee",
+   "was": "William Johnson",
+   "now": "Pablo Gutierrez",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 91: \"granted December 22d, 1844 by Manuel Micheltorena and J. A. Sutter to Pablo Gutierrez\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-llano-seco",
+   "name": "rancho-llano-seco",
+   "field": "grantee",
+   "was": "Charles J. Brenham",
+   "now": "Sebastian Kayser",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 289: \"granted, provisionally, July 26th, 1844 by Manuel Micheltorena, and October 2d, 1845 by Pio Pico, to Sebastian Keyser\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-paso",
+   "name": "rancho-paso",
+   "field": "grantee",
+   "was": "Samuel Norris",
+   "now": "Eliab Grimes",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 146: \"granted December 20th, 1844 by Manuel Micheltorena to Eliab Grimes\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-rio-jesus-maria",
+   "name": "rancho-rio-jesus-maria",
+   "field": "grantee",
+   "was": "James M. Harbin",
+   "now": "Thomas Hardy",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 261: \"granted October 23d, 1843 by Manuel Micheltorena to Tomas Hardy\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-cajon",
+   "name": "rancho-cajon",
+   "field": "grantee",
+   "was": "T. W. Sutherland",
+   "now": "María Antonia Estudillo de Pedrorena",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 262: \"granted September 23d, 1845 by Pio Pico to Maria Antonia Estudillo de Pedrorena\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-valle-san-felipe",
+   "name": "rancho-valle-san-felipe",
+   "field": "grantee",
+   "was": "Juan Forster",
+   "now": "Felipe Castillo",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 461: \"granted May 30th, 1846 by Pio Pico to Felipe Castillo\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-temecula",
+   "name": "rancho-temecula",
+   "field": "grantee",
+   "was": "Luis Vignes",
+   "now": "Felix Valdez",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 342: \"granted December 14th, 1844 by Manuel Micheltorena to Feliz Valdez\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-collayomi",
+   "name": "rancho-collayomi",
+   "field": "grant year",
+   "was": "1844",
+   "now": "1845",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 40: \"granted January 17th, 1845 by Manuel Micheltorena to Robert F. Ridley\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-canada-jonive",
+   "name": "rancho-canada-jonive",
+   "field": "grant year",
+   "was": "1846",
+   "now": "1845",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 86: \"granted February 5th, 1845 by Pio Pico to James Black\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-canada-jonive",
+   "name": "rancho-canada-jonive",
+   "field": "grantee",
+   "was": "Jasper O'Farrell",
+   "now": "James Black",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 86: \"granted February 5th, 1845 by Pio Pico to James Black\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-llano-santa-rosa",
+   "name": "rancho-llano-santa-rosa",
+   "field": "grantee",
+   "was": "Joaquín Carrillo",
+   "now": "Marcus West",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 252: \"granted March 29th, 1844 by Manuel Micheltorena to Marcus West\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-san-miguel-2",
+   "name": "rancho-san-miguel-2",
+   "field": "grantee",
+   "was": "Guadalupe Vasquez",
+   "now": "William Marcus West",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 251: \"granted November 2d, 1840 by Juan B. Alvarado, and October 14th, 1844 by Manuel Micheltorena, to Marcus West\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-tulucay",
+   "name": "rancho-tulucay",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Jimeno",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 126: \"granted October 26th, 1841 by Manuel Jimeno to C. Juares\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-campo-franceses",
+   "name": "rancho-campo-franceses",
+   "field": "grantee",
+   "was": "Charles M. Weber",
+   "now": "William Gulnac",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 255: \"granted June 13th, 1844 by Manuel Micheltorena to Guillermo Gulnack\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-pescadero-1",
+   "name": "rancho-pescadero-1",
+   "field": "grantee",
+   "was": "Hiram Grimes, Francis W. Grimes and William H. McKee",
+   "now": "Valentin Higuera and Rafael Feliz",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 293: \"granted November 28th, 1843 by Manuel Micheltorena to Valentin Higuera and Rafael Feliz\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-laguna-seca-1",
+   "name": "rancho-laguna-seca-1",
+   "field": "grantee",
+   "was": "Liberta Ceseña Bull",
+   "now": "Juan Alvires",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 244: \"granted July 23d, 1834 by José Figueroa to Juan Alvirez\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-ojo-agua-coche",
+   "name": "rancho-ojo-agua-coche",
+   "field": "grantee",
+   "was": "Bernard Murphy",
+   "now": "Juan María Hernández",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 95: \"granted August 4th, 1835 by Jose Figueroa to Juan María Hernandez\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-pastoria-borregas",
+   "name": "rancho-pastoria-borregas",
+   "field": "grantee",
+   "was": "Mariano Castro",
+   "now": "Francisco Estrada",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 257: \"granted June 15th, 1842 by Juan B. Alvarado to Francisco Estrada\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-san-jose",
+   "name": "rancho-san-jose",
+   "field": "grant year",
+   "was": "1838",
+   "now": "1840",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 198: \"granted October 3d, 1840 by Juan B. Alvarado to Y. Pacheco\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-salsipuedes",
+   "name": "rancho-salsipuedes",
+   "field": "grantee",
+   "was": "James Blair",
+   "now": "Manuel Jimeno Casarin",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 527: \"granted with conditions November 4th, 1834 by Jose Figueroa, and final title to 8 square leagues March 1st, 1840 by Juan B. Alvarado, to Manuel Jimeno Casarin\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "name": "rancho-bolsa-san-cayetano",
+   "field": "grant year",
+   "was": "1817",
+   "now": "1824",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 85: \"granted October 25th, 1824 by Arguello, and October 13th, 1834 by Jose Figueroa, to Ignacio Vallejo\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-llano-buena-vista",
+   "name": "rancho-llano-buena-vista",
+   "field": "grantee",
+   "was": "David Spence",
+   "now": "José Mariano Estrada",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 518: \"granted in 1823 by Luis Antonio Argüello to Jose Mariano Estrada\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-laguna-seca",
+   "name": "rancho-laguna-seca",
+   "field": "grant year",
+   "was": "1833",
+   "now": "1834",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 155: \"granted June 22d, 1834 by Jose Figueroa to C. M. de Munras\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-potrero-san-carlos",
+   "name": "rancho-potrero-san-carlos",
+   "field": "grantee",
+   "was": "Joaquín Gutierrez",
+   "now": "Fructuoso del Real",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 271: \"granted October 28th, 1837 by Juan B. Alvarado to Fructuoso\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-cholame",
+   "name": "rancho-cholame",
+   "field": "grantee",
+   "was": "Ellen E. White",
+   "now": "Mauricio Gonzales",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 98: \"granted February 7th, 1844 by Manuel Micheltorena to Mauricio Gonzalez\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-huerhuero",
+   "name": "rancho-huerhuero",
+   "field": "grantee",
+   "was": "Francis Branch",
+   "now": "Mariano Bonilla",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 87: \"granted May 9th, 1842 by Juan B. Alvarado, and March 28th, 1846 by Pio Pico, to Mariano Bonilla\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-paso-robles",
+   "name": "rancho-paso-robles",
+   "field": "grantee",
+   "was": "Petrenelo Ríos",
+   "now": "Pedro Narváez",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 241: \"granted May 12th, 1844 by Manuel Micheltorena to Pedro Narvaez\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-guadalupe",
+   "name": "rancho-guadalupe",
+   "field": "grant year",
+   "was": "1837",
+   "now": "1840",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 66: \"granted March 21st, 1840 by Juan B. Alvarado to D. Olivera and T. Arellanes\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-casmalia",
+   "name": "rancho-casmalia",
+   "field": "grant year",
+   "was": "1837",
+   "now": "1840",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 553: \"granted September 12th, 1840 by Juan B. Alvarado to A. Olivera\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-tujunga",
+   "name": "rancho-tujunga",
+   "field": "grantee",
+   "was": "David W. Alexander and Francisc Mellus",
+   "now": "Francisco and Pedro Lopez",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 464: \"granted December 5th, 1840 by Juan B. Alvarado to Pedro Lopez et al.\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-san-francisco",
+   "name": "rancho-san-francisco",
+   "field": "grantee",
+   "was": "Jacoba Feliz",
+   "now": "Antonio del Valle",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 318: \"granted January 22d, 1839 by Juan B. Alvarado to Antonio del Valle\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-canada-san-miguelito",
+   "name": "rancho-canada-san-miguelito",
+   "field": "grant year",
+   "was": "1845",
+   "now": "1846",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 242: \"granted March 21st, 1846 by Pio Pico to Ramon Rodriguez\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-rincon-1",
+   "name": "rancho-rincon-1",
+   "field": "grant year",
+   "was": "1834",
+   "now": "1835",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 163: \"granted June 22d, 1835 by Jose Figueroa to T. Arellanes\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-canada-corral",
+   "name": "rancho-canada-corral",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Jimeno",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 519: \"granted November 5th, 1841 by Manuel Jimeno to J. D. Ortega\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-sisquoc",
+   "name": "rancho-sisquoc",
+   "field": "grantee",
+   "was": "James B. Huie",
+   "now": "María Dominguez de Caballero",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 111: \"granted June 3d, 1833 by Pio Pico to Maria Antonio Caballero\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "mission-purisima",
+   "name": "mission-purisima",
+   "field": "grantee",
+   "was": "Juan Temple",
+   "now": "José Ramón Malo",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 476: \"granted December 6th, 1845 by Pio Pico to J. R. Malo\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-arroyo-grande",
+   "name": "rancho-arroyo-grande",
+   "field": "grant year",
+   "was": "1842",
+   "now": "1841",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 162: \"granted April 25th, 1841 by Juan B. Alvarado to Zeferino Carlon\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-san-miguelito",
+   "name": "rancho-san-miguelito",
+   "field": "grant year",
+   "was": "1839",
+   "now": "1842",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 215: \"granted May 10th, 1842 by Juan B. Alvarado to M. Abila\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-moro-cayucos",
+   "name": "rancho-moro-cayucos",
+   "field": "grant year",
+   "was": "1837",
+   "now": "1842",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 29: \"granted April 27th, 1842, to Martin Olivera, and the other by Juan B. Alvarado to Vicente Feliz\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-moro-cayucos",
+   "name": "rancho-moro-cayucos",
+   "field": "grantee",
+   "was": "James McKinley",
+   "now": "Martin Olivera and Vicente Feliz",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 29: \"granted April 27th, 1842, to Martin Olivera, and the other by Juan B. Alvarado to Vicente Feliz\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-san-lucas",
+   "name": "rancho-san-lucas",
+   "field": "grantee",
+   "was": "James McKinley",
+   "now": "Rafael Estrada",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 530: \"granted May 9th, 1842 by Juan B. Alvarado to Rafael Estrada\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-sur",
+   "name": "rancho-sur",
+   "field": "grantee",
+   "was": "John B. R. Cooper",
+   "now": "Juan Alvarado",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 124: \"granted September 30th, 1834 by Jose Figueroa to Juan B. Alvarado\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-purisima-concepcion",
+   "name": "rancho-purisima-concepcion",
+   "field": "grantee",
+   "was": "Juana Briones de Miranda",
+   "now": "José Gorgonio and José Ramón",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 119: \"granted June 30th, 1840 by Juan B. Alvarado to Jose Gorgonio and Jose Ramon\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-posolmi",
+   "name": "rancho-posolmi",
+   "field": "grantee",
+   "was": "Robert Walkinshaw",
+   "now": "Lope Yñigo",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 125: \"granted February 15th, 1844 by Juan B. Alvarado and Manuel Micheltorena to Lope Iñigo\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-milpitas",
+   "name": "rancho-milpitas",
+   "field": "grant year",
+   "was": "1830",
+   "now": "1835",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 141: \"granted September 23d, 1835, by Jose Castro to J. M. Alviso\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-ulistac",
+   "name": "rancho-ulistac",
+   "field": "grantee",
+   "was": "Jacob D. Hoppe",
+   "now": "Marcelo, Pío and Cristóbal",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 108: \"granted May 19th, 1845 by Pio Pico to Marcelo Pio and Cristoval\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-laguna-palos-colorados",
+   "name": "rancho-laguna-palos-colorados",
+   "field": "grant year",
+   "was": "1835",
+   "now": "1841",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 590: \"granted August 10th, 1841 by Juan B. Alvarado to J. Moraga and Juan Bernal\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-juntas",
+   "name": "rancho-juntas",
+   "field": "grantee",
+   "was": "James Swanson, administrator",
+   "now": "William Welch",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 127: \"granted February 9th, 1844 by Manuel Micheltorena to William Welch\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-santa-rosa-island",
+   "name": "rancho-santa-rosa-island",
+   "field": "grant year",
+   "was": "1841",
+   "now": "1843",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 117: \"granted October 4th, 1843 by Manuel Micheltorena to José Antonio and Carlos Carrillo\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-chualar",
+   "name": "rancho-chualar",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Jimeno",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 154: \"granted September 7th, 1839 by Manuel Jimeno to Juan Malarin\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-canada-herrera",
+   "name": "rancho-canada-herrera",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Jimeno",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 84: \"granted August 10th, 1839 by Manuel Jimeno to D. Sais\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-bolsa-san-felipe",
+   "name": "rancho-bolsa-san-felipe",
+   "field": "grant year",
+   "was": "1837",
+   "now": "1840",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 65: \"granted October 14th, 1840 by Juan B. Alvarado to F. D. Pacheco\"",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "name": "rancho-bolsa-san-cayetano",
+   "field": "granting governor",
+   "was": "a Spanish governor",
+   "now": "Luis Antonio Argüello",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 85: \"granted October 25th, 1824 by Arguello, and October 13th, 1834 by Jose Figueroa, to Ignacio Vallejo\"",
+   "date": "2026-11-26"
   }
  ]
 }
