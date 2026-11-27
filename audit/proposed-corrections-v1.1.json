@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 94,
+ "count": 96,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -565,6 +565,18 @@
    "field": "governor",
    "from": "a Spanish governor",
    "to_note": "Luis Antonio Argüello (Hoffman, Reports of Land Cases (1862), appendix, claim 85: \"granted October 25th, 1824 by Arguello, and October 13th, 1834 by Jose Figueroa, to Ignacio Vallejo\"). Added 2026-11-26."
+  },
+  {
+   "id": "rancho-monte-diablo",
+   "field": "year",
+   "from": "1836",
+   "to_note": "1834 (Bancroft, History of California iii. 712 (rancho list): \"Monte del Diablo (Contra Costa), 1834, 1844, Salvio Pacheco\"; 1836 is impossible for a Figueroa grant (Figueroa died in 1835). Hoffman (1862), appendix, claim 76, prints \"March 30th, 1844, by Jose Figueroa\", itself a misprint.). Added 2026-11-26."
+  },
+  {
+   "id": "rancho-san-pablo",
+   "field": "year",
+   "from": "1835",
+   "to_note": "1834 (Hoffman, Reports of Land Cases (1862), appendix, claim 390: \"3 leagues granted by José Figueroa, June 12th, 1834, to Francisco Castro\"; Bancroft, History of California iii. 713: \"S. Pablo (Contra Costa), 4 l., 1834\"). Added 2026-11-26."
   }
  ]
 }

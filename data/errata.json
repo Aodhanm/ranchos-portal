@@ -848,6 +848,24 @@
    "now": "Luis Antonio Argüello",
    "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 85: \"granted October 25th, 1824 by Arguello, and October 13th, 1834 by Jose Figueroa, to Ignacio Vallejo\"",
    "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-monte-diablo",
+   "name": "rancho-monte-diablo",
+   "field": "grant year",
+   "was": "1836",
+   "now": "1834",
+   "source": "Bancroft, History of California iii. 712 (rancho list): \"Monte del Diablo (Contra Costa), 1834, 1844, Salvio Pacheco\"; 1836 is impossible for a Figueroa grant (Figueroa died in 1835). Hoffman (1862), appendix, claim 76, prints \"March 30th, 1844, by Jose Figueroa\", itself a misprint.",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-san-pablo",
+   "name": "rancho-san-pablo",
+   "field": "grant year",
+   "was": "1835",
+   "now": "1834",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 390: \"3 leagues granted by José Figueroa, June 12th, 1834, to Francisco Castro\"; Bancroft, History of California iii. 713: \"S. Pablo (Contra Costa), 4 l., 1834\"",
+   "date": "2026-11-26"
   }
  ]
 }
