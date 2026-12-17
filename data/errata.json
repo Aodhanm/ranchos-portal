@@ -1,7 +1,7 @@
 {
  "title": "Errata",
  "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. IMPORTANT: these corrections are DISCLOSED here but are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json remain byte-identical to the Zenodo v1.0 deposit so that the published DOI keeps resolving to exactly the data that was deposited; the corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its erroneous value in the table and in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
- "updated": "2026-11-26",
+ "updated": "2026-12-16",
  "entries": [
   {
    "id": "rancho-atascadero",
@@ -866,6 +866,123 @@
    "now": "1834",
    "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 390: \"3 leagues granted by José Figueroa, June 12th, 1834, to Francisco Castro\"; Bancroft, History of California iii. 713: \"S. Pablo (Contra Costa), 4 l., 1834\"",
    "date": "2026-11-26"
+  },
+  {
+   "id": "rancho-ausaymas-san-felipe",
+   "name": "rancho-ausaymas-san-felipe",
+   "field": "acres",
+   "was": "504",
+   "now": "35,504.34",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 534 (archive.org item annualreportofco00unse_45): \"Ausaymas y San Felipe … Patented April 18, 1859 … San Benito 11,744.34 … Santa Clara 23,760.00 … 35,504.34\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-chimiles",
+   "name": "rancho-chimiles",
+   "field": "acres, patent acres",
+   "was": "762; 762.44",
+   "now": "17,762.44",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 536 (archive.org item annualreportofco00unse_45): \"Chimiles … Gordon and Coombs … Patented December 19, 1860 … Napa … 17,762.44\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-conejo",
+   "name": "rancho-conejo",
+   "field": "acres",
+   "was": "671",
+   "now": "48,671.56",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 536 (archive.org item annualreportofco00unse_45): \"Conejo, El … Patented January 8, 1873 … Los Angeles 2,720.00 … Ventura 45,951.56 … 48,671.56\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-cuyamaca",
+   "name": "rancho-cuyamaca",
+   "field": "acres",
+   "was": "501",
+   "now": "35,501.32",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 537 (archive.org item annualreportofco00unse_45): \"Cuyamaca … Augustin Olvera … Patented December 19, 1874 … San Diego … 35,501.32\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-guadalasca",
+   "name": "rancho-guadalasca",
+   "field": "acres",
+   "was": "593",
+   "now": "30,593.85",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 537 (archive.org item annualreportofco00unse_45): \"Guadalasca … Ysabel Yorba … Patented September 1, 1873 … Ventura … 30,593.85\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-punta-concepcion",
+   "name": "rancho-punta-concepcion",
+   "field": "acres",
+   "was": "992",
+   "now": "24,992.04",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 543 (archive.org item annualreportofco00unse_45): \"Punta de la Concepcion … A. Carrillo … Patented July 30, 1863 … Santa Barbara … 24,992.04\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-quito",
+   "name": "rancho-quito",
+   "field": "acres",
+   "was": "309",
+   "now": "13,309.85",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 543 (archive.org item annualreportofco00unse_45): \"Quito … M. Alviso et al … Patented May 14, 1866 … Santa Clara … 13,309.85\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-real-aguilas",
+   "name": "rancho-real-aguilas",
+   "field": "acres",
+   "was": "52",
+   "now": "31,052.18",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 543 (archive.org item annualreportofco00unse_45): \"Real de las Aquilas … F. A. McDougall et al … Patented September 23, 1869 … San Benito … 31,052.18\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-santa-rosa-2",
+   "name": "rancho-santa-rosa-2",
+   "field": "acres",
+   "was": "815",
+   "now": "47,815.10",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 547 (archive.org item annualreportofco00unse_45), third Santa Rosa row: \"do … Juan Moreno … Patented October 10, 1872 … San Diego … 47,815.10\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-suisun",
+   "name": "rancho-suisun",
+   "field": "acres",
+   "was": "754",
+   "now": "17,754.75",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 547 (archive.org item annualreportofco00unse_45): \"Suisun … A. A. Ritchie … Patented January 17, 1857 … Solano … 17,754.75\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-ulpinos",
+   "name": "rancho-ulpinos",
+   "field": "acres",
+   "was": "726",
+   "now": "17,726.43",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 548 (archive.org item annualreportofco00unse_45): \"Ulpinos, Las … John Bidwell … Patented August 9, 1866 … Solano … 17,726.43\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-valle-san-jose-1",
+   "name": "rancho-valle-san-jose-1",
+   "field": "acres",
+   "was": "435",
+   "now": "48,435.92",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 548 (archive.org item annualreportofco00unse_45): \"Valle de San José … Suñol & Bernal … Patented March 15, 1865 … Alameda … 48,435.92\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-yokaya",
+   "name": "rancho-yokaya",
+   "field": "acres",
+   "was": "541",
+   "now": "35,541.33",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 549 (archive.org item annualreportofco00unse_45): \"Yokaya … C. Juarez … Patented March 8, 1867 … Mendocino … 35,541.33\"",
+   "date": "2026-12-16"
   }
  ]
 }

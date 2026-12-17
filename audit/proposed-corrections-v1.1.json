@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 96,
+ "count": 109,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -577,6 +577,84 @@
    "field": "year",
    "from": "1835",
    "to_note": "1834 (Hoffman, Reports of Land Cases (1862), appendix, claim 390: \"3 leagues granted by José Figueroa, June 12th, 1834, to Francisco Castro\"; Bancroft, History of California iii. 713: \"S. Pablo (Contra Costa), 4 l., 1834\"). Added 2026-11-26."
+  },
+  {
+   "id": "rancho-ausaymas-san-felipe",
+   "field": "acres",
+   "from": "504",
+   "to_note": "35,504.34 (GLO Annual Report FY1881, table H H, p. 534, map no. 233 = register glo_patent_no 233; read off the page image). Acreage-parse defect: the register kept only the digit group after the last thousands separator. Reported in a reader's rancho source check dated 2026-12-14. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-chimiles",
+   "field": "acres/patent_acres",
+   "from": "762 / 762.44",
+   "to_note": "17,762.44 for both fields (GLO Annual Report FY1881, table H H, p. 536, map no. 89 = register glo_patent_no 89; read off the page image). Here the upstream ArcGIS Case1_Summary text itself reads 762.44 (per the reader's check), so the truncation predates our parse. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-conejo",
+   "field": "acres",
+   "from": "671",
+   "to_note": "48,671.56 (GLO Annual Report FY1881, table H H, p. 536, map no. 408 = register glo_patent_no 408; county parts 2,720.00 + 45,951.56 cross-foot to the total; read off the page image). Same acreage-parse defect. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-cuyamaca",
+   "field": "acres",
+   "from": "501",
+   "to_note": "35,501.32 (GLO Annual Report FY1881, table H H, p. 537, map no. 512 = register glo_patent_no 512; read off the page image at full resolution: the djvu OCR misreads it as 35,501.82). Same acreage-parse defect. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-guadalasca",
+   "field": "acres",
+   "from": "593",
+   "to_note": "30,593.85 (GLO Annual Report FY1881, table H H, p. 537, map no. 406; register has no glo_patent_no for this row; read off the page image). Same acreage-parse defect. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-punta-concepcion",
+   "field": "acres",
+   "from": "992",
+   "to_note": "24,992.04 (GLO Annual Report FY1881, table H H, p. 543, map no. 375 = register glo_patent_no 375; the light-house tract, 160.00, is a separate row; read off the page image). Same acreage-parse defect. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-quito",
+   "field": "acres",
+   "from": "309",
+   "to_note": "13,309.85 (GLO Annual Report FY1881, table H H, p. 543, map no. 187 = register glo_patent_no 187; read off the page image). Same acreage-parse defect. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-real-aguilas",
+   "field": "acres",
+   "from": "52",
+   "to_note": "31,052.18 (GLO Annual Report FY1881, table H H, p. 543, map no. 236 = register glo_patent_no 236; printed \"Real de las Aquilas\"; read off the page image). Same acreage-parse defect, here with a leading zero in the dropped group (052 -> 52). Added 2026-12-16."
+  },
+  {
+   "id": "rancho-santa-rosa-2",
+   "field": "acres",
+   "from": "815",
+   "to_note": "47,815.10 (GLO Annual Report FY1881, table H H, p. 547, third Santa Rosa row, map no. 493 = register glo_patent_no 493; read off the page image). Same acreage-parse defect. The table also gives the county as San Diego (register county blank: not part of this correction). Added 2026-12-16."
+  },
+  {
+   "id": "rancho-suisun",
+   "field": "acres",
+   "from": "754",
+   "to_note": "17,754.75 (GLO Annual Report FY1881, table H H, p. 547, map no. 91 = register glo_patent_no 91; read off the page image at full resolution). Same acreage-parse defect. The ArcGIS Case1_Summary text reads 17.754.73 per the reader's check; the 1881 table is preferred. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-ulpinos",
+   "field": "acres",
+   "from": "726",
+   "to_note": "17,726.43 (GLO Annual Report FY1881, table H H, p. 548, map no. 92 = register glo_patent_no 92; read off the page image at full resolution). Same acreage-parse defect. The ArcGIS Case1_Summary text reads 17, 726.44 per the reader's check; the 1881 table is preferred. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-valle-san-jose-1",
+   "field": "acres",
+   "from": "435",
+   "to_note": "48,435.92 (GLO Annual Report FY1881, table H H, p. 548, map no. 121 = register glo_patent_no 121; read off the page image). Same acreage-parse defect. The table also gives the county as Alameda (register county blank: not part of this correction). Added 2026-12-16."
+  },
+  {
+   "id": "rancho-yokaya",
+   "field": "acres",
+   "from": "541",
+   "to_note": "35,541.33 (GLO Annual Report FY1881, table H H, p. 549, map no. 23 = register glo_patent_no 23; read off the page image). Same acreage-parse defect. Added 2026-12-16."
   }
  ]
 }
