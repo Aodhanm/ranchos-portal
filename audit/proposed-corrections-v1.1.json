@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 109,
+ "count": 122,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -636,7 +636,7 @@
    "id": "rancho-suisun",
    "field": "acres",
    "from": "754",
-   "to_note": "17,754.75 (GLO Annual Report FY1881, table H H, p. 547, map no. 91 = register glo_patent_no 91; read off the page image at full resolution). Same acreage-parse defect. The ArcGIS Case1_Summary text reads 17.754.73 per the reader's check; the 1881 table is preferred. Added 2026-12-16."
+   "to_note": "17,754.73 (Corrected Report of Spanish and Mexican Grants, 1886, p. 18, map no. 91 = register glo_patent_no 91; read at full resolution). Agrees with the ArcGIS Case1_Summary text 17.754.73; the GLO FY1881 table H H, p. 547, prints 17,754.75 (outvoted). Same acreage-parse defect. Revised 2026-12-16 (first staged as 17,754.75)."
   },
   {
    "id": "rancho-ulpinos",
@@ -655,6 +655,84 @@
    "field": "acres",
    "from": "541",
    "to_note": "35,541.33 (GLO Annual Report FY1881, table H H, p. 549, map no. 23 = register glo_patent_no 23; read off the page image). Same acreage-parse defect. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-suey",
+   "field": "acres/patent_acres",
+   "from": "43834 / 43,834.27",
+   "to_note": "48,834.27 (1886 Corrected Report p. 18 and GLO FY1881 table H H p. 547 agree; map no. 350 = register glo 350 in both; 1881 county parts 3,600.00 + 45,234.27 cross-foot; map polygon 47,755 acres). Digit slip 8->3 in the register's source. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-cerritos",
+   "field": "acres/patent_acres",
+   "from": "27654 / 27,654.36",
+   "to_note": "27,054.36 (1886 Corrected Report p. 6 and GLO FY1881 table H H p. 536 agree; map no. 467 = register glo 467). Digit slip 0->6. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-fernandez",
+   "field": "acres/patent_acres",
+   "from": "17305 / 17,305.84",
+   "to_note": "17,805.84 (1886 Corrected Report p. 7 and GLO FY1881 table H H p. 537 agree; map no. 15 = register glo 15; map polygon 18,377). Digit slip 8->3. Patent date NOT changed: 1881 and register give Oct. 14, 1857; 1886 prints 1867. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-encinal-buena-esperanza",
+   "field": "acres/patent_acres",
+   "from": "13351 / 13,351.64",
+   "to_note": "13,391.64 (1886 Corrected Report p. 7 and GLO FY1881 table H H p. 537 agree; map no. 269 = register glo 269). Digit slip 9->5. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-tularcitos",
+   "field": "acres/patent_acres",
+   "from": "4384 / 4,384.35",
+   "to_note": "4,394.35 (1886 Corrected Report p. 19 and GLO FY1881 table H H p. 548 agree; map no. 137 = register glo 137). Digit slip 9->8. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-tularcitos-1",
+   "field": "acres/patent_acres",
+   "from": "26531 / 26,531.34",
+   "to_note": "26,581.34 (1886 Corrected Report p. 19 and GLO FY1881 table H H p. 548 agree; map no. 291 = register glo 291). Digit slip 8->3. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-yerba-buena",
+   "field": "acres/patent_acres",
+   "from": "24342 / 24,342.64",
+   "to_note": "24,331.69 (1886 Corrected Report p. 19 and GLO FY1881 table H H p. 549 agree; map no. 183 = register glo 183). Added 2026-12-16."
+  },
+  {
+   "id": "rancho-carneros-1",
+   "field": "patent_acres",
+   "from": "4,482.33",
+   "to_note": "4,482.38 (1886 Corrected Report p. 6 and GLO FY1881 table H H p. 536 agree, both read at full resolution). Whole-acre field unchanged. Map no.: 1881 prints 244 (= register glo), 1886 prints 224. Patent date: register and 1886 give Aug. 9, 1866; 1881 prints 1862. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-san-bernabe",
+   "field": "patent_acres",
+   "from": "13,296.38",
+   "to_note": "13,296.98 (1886 Corrected Report p. 14 at full resolution; GLO FY1881 table H H p. 544 also ends .98, units digit damaged; map no. 303 = register glo 303). Whole-acre field unchanged. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-rincon-1",
+   "field": "acres",
+   "from": "2792",
+   "to_note": "4,459.63 (1886 Corrected Report p. 13 and GLO FY1881 table H H p. 543 agree; map no. 387 = register glo 387; map polygon 4,554). Source of 2,792 unknown. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-san-antonio",
+   "field": "acres/patent_acres",
+   "from": "898 / 898.41",
+   "to_note": "4,440.31 (1886 Corrected Report p. 14 and GLO FY1881 table H H p. 544 agree, both 'E. Mesa et al', Aug. 6, 1866, map no. 176 = register glo 176; map polygon 4,570). Source of 898.41 unknown. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-ranchita-santa-fe",
+   "field": "patent_date",
+   "from": "Aug. 9, 1866",
+   "to_note": "Aug. 19, 1866 (1886 Corrected Report p. 17 and GLO FY1881 table H H p. 547 agree; map no. 334 = register glo 334). Added 2026-12-16."
+  },
+  {
+   "id": "rancho-saucos",
+   "field": "acres",
+   "from": "212",
+   "to_note": "22,212.21 (1886 Corrected Report p. 17, read at full resolution; agrees with the ArcGIS Case1_Summary text 22, 212.21 per the reader's check). GLO FY1881 table H H p. 547 prints 22,112.27 (outvoted). Same acreage-parse defect. Was held earlier the same day. Added 2026-12-16."
   }
  ]
 }

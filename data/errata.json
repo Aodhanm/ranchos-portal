@@ -953,8 +953,8 @@
    "name": "rancho-suisun",
    "field": "acres",
    "was": "754",
-   "now": "17,754.75",
-   "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 547 (archive.org item annualreportofco00unse_45): \"Suisun … A. A. Ritchie … Patented January 17, 1857 … Solano … 17,754.75\"",
+   "now": "17,754.73",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 18 (archive.org item correctedreporto00cali): \"Suisun … A. A. Ritchie … 17,754.73 … Patented January 17, 1857 … Solano\". The GLO Annual Report FY1881, table H H, p. 547, prints 17,754.75; the 1886 corrected report is followed. (First posted 2026-12-16 as 17,754.75 from the 1881 table alone; revised the same day.)",
    "date": "2026-12-16"
   },
   {
@@ -982,6 +982,123 @@
    "was": "541",
    "now": "35,541.33",
    "source": "Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish and Mexican authorities\", p. 549 (archive.org item annualreportofco00unse_45): \"Yokaya … C. Juarez … Patented March 8, 1867 … Mendocino … 35,541.33\"",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-suey",
+   "name": "rancho-suey",
+   "field": "acres, patent acres",
+   "was": "43834; 43,834.27",
+   "now": "48,834.27",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 18 (archive.org item correctedreporto00cali): \"Suey, Rancho de … R. C. de Wilson … 48,834.27 … Patented August 10, 1865\"; the GLO Annual Report FY1881, table H H, p. 547, gives the same total (Santa Barbara 3,600.00 + San Luis Obispo 45,234.27).",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-cerritos",
+   "name": "rancho-cerritos",
+   "field": "acres, patent acres",
+   "was": "27654; 27,654.36",
+   "now": "27,054.36",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 6 (archive.org item correctedreporto00cali): \"Cerritos, Los … Juan Temple … 27,054.36 … Patented December 7, 1867\"; the GLO Annual Report FY1881, table H H, p. 536, gives the same figure.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-fernandez",
+   "name": "rancho-fernandez",
+   "field": "acres, patent acres",
+   "was": "17305; 17,305.84",
+   "now": "17,805.84",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali): \"Fernandez … D. Z. Fernandez et al … 17,805.84\"; the GLO Annual Report FY1881, table H H, p. 537, gives the same figure.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-encinal-buena-esperanza",
+   "name": "rancho-encinal-buena-esperanza",
+   "field": "acres, patent acres",
+   "was": "13351; 13,351.64",
+   "now": "13,391.64",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali): \"Encinal y Buena Esperanza … D. Spence … 13,391.64 … Patented May 23, 1862\"; the GLO Annual Report FY1881, table H H, p. 537, gives the same figure.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-tularcitos",
+   "name": "rancho-tularcitos",
+   "field": "acres, patent acres",
+   "was": "4384; 4,384.35",
+   "now": "4,394.35",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali): \"Tularcitos, Los … José Higuera … 4,394.35 … Patented July 8, 1870\"; the GLO Annual Report FY1881, table H H, p. 548, gives the same figure.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-tularcitos-1",
+   "name": "rancho-tularcitos-1",
+   "field": "acres, patent acres",
+   "was": "26531; 26,531.34",
+   "now": "26,581.34",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali): \"Tularcitos … Heirs of R. Gomez … 26,581.34 … Patented March 12, 1866\"; the GLO Annual Report FY1881, table H H, p. 548, gives the same figure.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-yerba-buena",
+   "name": "rancho-yerba-buena",
+   "field": "acres, patent acres",
+   "was": "24342; 24,342.64",
+   "now": "24,331.69",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali): \"Yerba Buena or Socayre … Antonio Chabolla … 24,331.69 … Patented January 3, 1859\"; the GLO Annual Report FY1881, table H H, p. 549, gives the same figure.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-carneros-1",
+   "name": "rancho-carneros-1",
+   "field": "patent acres",
+   "was": "4,482.33",
+   "now": "4,482.38",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 6 (archive.org item correctedreporto00cali): \"Carneros, Los … Daniel Littlejohn … 4,482.38 … Patented August 9, 1866\"; the GLO Annual Report FY1881, table H H, p. 536, gives the same figure.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-san-bernabe",
+   "name": "rancho-san-bernabe",
+   "field": "patent acres",
+   "was": "13,296.38",
+   "now": "13,296.98",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 14 (archive.org item correctedreporto00cali): \"San Bernabe … Henry Cocks … 13,296.98 … Patented March 27, 1873\"; the GLO Annual Report FY1881, table H H, p. 544, also ends .98.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-rincon-1",
+   "name": "rancho-rincon-1",
+   "field": "acres",
+   "was": "2792",
+   "now": "4,459.63",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali): \"Rincon, El … Teodoro Arellanes … 4,459.63 … Patented November 22, 1872 … Santa Barbara\"; the GLO Annual Report FY1881, table H H, p. 543, gives the same figure.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-san-antonio",
+   "name": "rancho-san-antonio",
+   "field": "acres, patent acres",
+   "was": "898; 898.41",
+   "now": "4,440.31",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 14 (archive.org item correctedreporto00cali): \"San Antonio … E. Mesa et al … 4,440.31 … Patented August 6, 1866 … Santa Clara\"; the GLO Annual Report FY1881, table H H, p. 544, gives the same figure.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-ranchita-santa-fe",
+   "name": "rancho-ranchita-santa-fe",
+   "field": "patent date",
+   "was": "Aug. 9, 1866",
+   "now": "Aug. 19, 1866",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali): \"Santa Fé, Ranchito de … V. Linares … 165.76 … Patented August 19, 1866\"; the GLO Annual Report FY1881, table H H, p. 547, also gives \"Patented August 19, 1866\".",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-saucos",
+   "name": "rancho-saucos",
+   "field": "acres",
+   "was": "212",
+   "now": "22,212.21",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali): \"Saucos … R. H. Thomes … 22,212.21 … Patented October 14, 1857 … Tehama\". The GLO Annual Report FY1881, table H H, p. 547, prints \"Sancos … R. H. Thomes … 22,112.27\"; the 1886 corrected report is followed.",
    "date": "2026-12-16"
   }
  ]
