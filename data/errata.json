@@ -1,7 +1,7 @@
 {
  "title": "Errata",
  "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. IMPORTANT: these corrections are DISCLOSED here but are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json remain byte-identical to the Zenodo v1.0 deposit so that the published DOI keeps resolving to exactly the data that was deposited; the corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its erroneous value in the table and in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
- "updated": "2026-12-16",
+ "updated": "2026-12-21",
  "entries": [
   {
    "id": "rancho-atascadero",
@@ -1100,6 +1100,321 @@
    "now": "22,212.21",
    "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali): \"Saucos … R. H. Thomes … 22,212.21 … Patented October 14, 1857 … Tehama\". The GLO Annual Report FY1881, table H H, p. 547, prints \"Sancos … R. H. Thomes … 22,112.27\"; the 1886 corrected report is followed.",
    "date": "2026-12-16"
+  },
+  {
+   "id": "rancho-bodega",
+   "name": "rancho-bodega",
+   "field": "acres, patent acres",
+   "was": "35489; 35,489.52",
+   "now": "35,487.53",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 4 (archive.org item correctedreporto00cali): \"Bodega … 35,487.53 … Patented April 18, 1859\"; the GLO Annual Report FY1881, table H H, p. 534 (archive.org item annualreportofco00unse_45), gives the same figure: \"Bodega … Patented April 18, 1859 … 35,487.53\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-butano",
+   "name": "rancho-butano",
+   "field": "acres, patent acres",
+   "was": "4439; 4,439.67",
+   "now": "4,438.67",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 4 (archive.org item correctedreporto00cali): \"Butano … 4,438.67 … Patented April 30, 1866\"; the GLO Annual Report FY1881, table H H, p. 535 (archive.org item annualreportofco00unse_45), gives the same figure: \"Butano … Patented April 30, 1866 … 4,438.67\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-carneros",
+   "name": "rancho-carneros",
+   "field": "patent acres",
+   "was": "1,628.79",
+   "now": "1,628.70",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 6 (archive.org item correctedreporto00cali): \"Carneros, Los … F. A. McDougall et al. … 1,628.70 … Patented March 17, 1862\"; the GLO Annual Report FY1881, table H H, p. 536 (archive.org item annualreportofco00unse_45), gives the same figure: \"Carneros, Los (do) … F. A. McDougal et al. … Patented March 17, 1862 … 1,628.70\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-cuca",
+   "name": "rancho-cuca",
+   "field": "patent acres",
+   "was": "2,174.52",
+   "now": "2,174.25",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali): \"Cuca, or El Potrero … 2,174.25 … Patented July 22, 1878\"; the GLO Annual Report FY1881, table H H, p. 537 (archive.org item annualreportofco00unse_45), gives the same figure: \"Cuca, or El Potrero … Patented July 22, 1878 … 2,174.25\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-felix",
+   "name": "rancho-felix",
+   "field": "patent acres",
+   "was": "4,448.29",
+   "now": "4,448.27",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali): \"Feliz … D. Feliz … 4,448.27 … Patented June 21, 1873\"; the GLO Annual Report FY1881, table H H, p. 537 (archive.org item annualreportofco00unse_45), gives the same figure: \"Feliz … D. Feliz … Patented June 21, 1873 … 4,448.27\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-locoallomi",
+   "name": "rancho-locoallomi",
+   "field": "patent acres",
+   "was": "8,872.73",
+   "now": "8,872.79",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 9 (archive.org item correctedreporto00cali): \"Locoallomi … 8,872.79 … Patented March 17, 1862\"; the GLO Annual Report FY1881, table H H, p. 539 (archive.org item annualreportofco00unse_45), gives the same figure: \"Locollomi … Patented March 17, 1862 … 8,872.79\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-monte-diablo",
+   "name": "rancho-monte-diablo",
+   "field": "patent acres",
+   "was": "17,921",
+   "now": "17,921.54",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 10 (archive.org item correctedreporto00cali): \"Monte del Diablo … S. Pacheco … 17,921.54 … Patented March 19, 1859\"; the GLO Annual Report FY1881, table H H, p. 540 (archive.org item annualreportofco00unse_45), gives the same figure: \"Monte del Diablo … S. Pacheco … Patented March 19, 1859 … 17,921.54\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-noche-buena",
+   "name": "rancho-noche-buena",
+   "field": "patent acres",
+   "was": "4,411.46",
+   "now": "4,411.56",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 11 (archive.org item correctedreporto00cali): \"Noche Buena … 4,411.56 … Patented October 7, 1862\"; the GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45), gives the same figure: \"Noche Buena … Patented October 7, 1862 … 4,411.56\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-pescadero-1",
+   "name": "rancho-pescadero-1",
+   "field": "patent acres",
+   "was": "35,446.00",
+   "now": "35,446.06",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 12 (archive.org item correctedreporto00cali): \"Pescadero, El … Hiram Grimes et al. … 35,446.06 … Patented January 18, 1858\"; the GLO Annual Report FY1881, table H H, p. 542 (archive.org item annualreportofco00unse_45), gives the same figure: \"Pescadero, El … Hiram Grimes et al … Patented January 18, 1858 … 35,446.06\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "name": "rancho-punta-reyes",
+   "field": "acres, patent acres",
+   "was": "8887; 8,887.68",
+   "now": "8,877.68",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali): \"Punta de Los Reyes … Andrew Randall … 8,877.68 … Patented June 4, 1860\"; the GLO Annual Report FY1881, table H H, p. 543 (archive.org item annualreportofco00unse_45), gives the same figure: \"Punta de los Reyes … Patented June 4, 1860 … 8,877.68\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rancheria-rio-estanislao",
+   "name": "rancho-rancheria-rio-estanislao",
+   "field": "acres, patent acres",
+   "was": "48836; 48,836.64",
+   "now": "48,886.64",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali): \"Rancheria del Rio Estanislao … 48,886.64 … Patented January 31, 1863\"; the GLO Annual Report FY1881, table H H, p. 543 (archive.org item annualreportofco00unse_45), gives the same figure: \"Rancheria del Rio Estanislaus … Rico & Castro … Patented January 31, 1863 … 48,886.64\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rincon",
+   "name": "rancho-rincon",
+   "field": "patent acres",
+   "was": "4,431.27",
+   "now": "4,431.47",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali): \"Rincon, El … Bernardo Yorba … 4,431.47 … Patented November 14, 1879\"; the GLO Annual Report FY1881, table H H, p. 543 (archive.org item annualreportofco00unse_45), gives the same figure: \"Rincon, El … Bernado Yorba … 4,431.47\" (listed there as before the Commissioner of the General Land Office).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-gabriel-6",
+   "name": "rancho-san-gabriel-6",
+   "field": "acres, patent acres",
+   "was": "73; 73.23",
+   "now": "78.23",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 15 (archive.org item correctedreporto00cali): \"San Gabriel, tract near … Michael White … 78.23 … Patented August 26, 1871\"; the GLO Annual Report FY1881, table H H, p. 545 (archive.org item annualreportofco00unse_45), gives the same figure: \"San Gabriel, tract near … Michael White … Patented August 26, 1871 … 78.23\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-vicente-1",
+   "name": "rancho-san-vicente-1",
+   "field": "patent acres",
+   "was": "19,979.10",
+   "now": "19,979.01",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali): \"San Vicente … C. Munrass et al. … 19,979.01 … Patented June 29, 1865\"; the GLO Annual Report FY1881, table H H, p. 546 (archive.org item annualreportofco00unse_45), gives the same figure: \"San Vicente … C. Munrass et al … Patented June 29, 1865 … 19,979.01\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-sanjon-santa-rita",
+   "name": "rancho-sanjon-santa-rita",
+   "field": "patent acres",
+   "was": "48,823.80",
+   "now": "48,823.84",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali): \"Sanjon de Santa Rita … F. Soberanes … 48,823.84 … Patented November 20, 1862\"; the GLO Annual Report FY1881, table H H, p. 546 (archive.org item annualreportofco00unse_45), gives the same figure: \"Sanjon de Santa Rita … F. Soberanes … Patented November 20, 1862 … 48,823.84\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "name": "rancho-santa-paula-saticoy",
+   "field": "acres, patent acres",
+   "was": "17733; 17,733.33",
+   "now": "17,773.33",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali): \"Santa Paula y Saticoy … J. P. Davidson … 17,773.33\"; the GLO Annual Report FY1881, table H H, p. 547 (archive.org item annualreportofco00unse_45), gives the same figure: \"Santa Paula y Saticoy … J. P. Davidson … Patented April 22, 1872 … 17,773.33\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-sausal",
+   "name": "rancho-sausal",
+   "field": "patent acres",
+   "was": "10,241.19",
+   "now": "10,241.88",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali): \"Sausal … J. P. Leese … 10,241.88 … Patented September 2, 1859\"; the GLO Annual Report FY1881, table H H, p. 547 (archive.org item annualreportofco00unse_45), gives the same figure: \"Sansal … J. P. Leese … Patented September 2, 1859 … 10,241.88\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-vergeles",
+   "name": "rancho-vergeles",
+   "field": "patent acres",
+   "was": "8,759.12",
+   "now": "8,759.82",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali): \"Vergeles, Los … James Stokes … 8,759.82 … Patented April 3, 1875\"; the GLO Annual Report FY1881, table H H, p. 549 (archive.org item annualreportofco00unse_45), gives the same figure: \"Vergeles, Los … James Stokes … Patented April 3, 1875 … 8,759.82\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-arroyo-rodeo",
+   "name": "rancho-arroyo-rodeo",
+   "field": "patent acres",
+   "was": "1,473.04",
+   "now": "1,473.07",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 3 (archive.org item correctedreporto00cali): \"Arroyo del Rodeo … 1,473.07 … Patented May 3, 1882\"; the GLO Annual Report FY1881, table H H, p. 533 (archive.org item annualreportofco00unse_45), gives the same figure: \"Arroyo del Rodeo … 1,473.07\" (listed there as before the Commissioner of the General Land Office).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-bolsa-nueva-moro-cojo",
+   "name": "rancho-bolsa-nueva-moro-cojo",
+   "field": "patent date",
+   "was": "Nov. 20, 1876",
+   "now": "Nov. 20, 1873",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 4 (archive.org item correctedreporto00cali): \"Bolsa Nueva y Moro Cojo … 30,901.34 … Patented November 20, 1873\"; the GLO Annual Report FY1881, table H H, p. 534 (archive.org item annualreportofco00unse_45), gives the same date: \"Bolsa Nueva y Moro Cojo … Patented November 20, 1873\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-canon-santa-ana",
+   "name": "rancho-canon-santa-ana",
+   "field": "patent date",
+   "was": "July 25, 1866",
+   "now": "July 21, 1866",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 5 (archive.org item correctedreporto00cali): \"Cañada de Santa Ana … B. Yorba … 13,328.53 … Patented July 21, 1866\"; the GLO Annual Report FY1881, table H H, p. 535 (archive.org item annualreportofco00unse_45), gives the same date: \"Cañon de Santa Ana … B. Yorba … Patented July 21, 1866\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "name": "rancho-laguna-merced",
+   "field": "patent date",
+   "was": "Sept. 16, 1872",
+   "now": "Sept. 10, 1872",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 8 (archive.org item correctedreporto00cali): \"Laguna de la Merced … 2,219.33 … Patented September 10, 1872\"; the GLO Annual Report FY1881, table H H, p. 538 (archive.org item annualreportofco00unse_45), gives the same date: \"Laguna de la Merced … Patented September 10, 1872\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-laguna-palos-colorados",
+   "name": "rancho-laguna-palos-colorados",
+   "field": "patent date",
+   "was": "Aug. 10, 1876",
+   "now": "Aug. 10, 1878",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 8 (archive.org item correctedreporto00cali): \"Laguna de los Palos Colorados … 13,316.25 … Patented August 10, 1878\"; the GLO Annual Report FY1881, table H H, p. 538 (archive.org item annualreportofco00unse_45), gives the same date: \"Laguna de los Palos Colorados … Patented August 10, 1878\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-mallacomes-moristul-plan-agua-caliente",
+   "name": "rancho-mallacomes-moristul-plan-agua-caliente",
+   "field": "patent date",
+   "was": "July 20, 1873",
+   "now": "July 10, 1873",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 9 (archive.org item correctedreporto00cali): \"Mallacomes or Moristal y Plan de Agua Caliente, part of … J. S. Berreyesa … 17,742.72 … Patented July 10, 1873\"; the GLO Annual Report FY1881, table H H, p. 539 (archive.org item annualreportofco00unse_45), gives the same date: \"Mallacomes, or Moristal, y Plan de Agua Caliente, part of … J. S. Berreyesa … Patented July 10, 1873\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-paso-robles",
+   "name": "rancho-paso-robles",
+   "field": "patent date",
+   "was": "July 20, 1866",
+   "now": "July 12, 1866",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 12 (archive.org item correctedreporto00cali): \"Paso de Robles … P. Rios … 25,993.18 … Patented July 12, 1866\"; the GLO Annual Report FY1881, table H H, p. 542 (archive.org item annualreportofco00unse_45), gives the same date: \"Paso de Robles … P. Rios et al … Patented July 12, 1866\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-unnamed-3",
+   "name": "rancho-unnamed-3",
+   "field": "patent date",
+   "was": "June 20, 1866",
+   "now": "June 30, 1866",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali): \"Potreros of San Juan Capistrana … 1,167.74 … Patented June 30, 1866\"; the GLO Annual Report FY1881, table H H, p. 543 (archive.org item annualreportofco00unse_45), gives the same date: \"Potrero de San Juan Capistrano … Juan Forster … Patented June 30, 1866\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-potrero-pinos",
+   "name": "rancho-potrero-pinos",
+   "field": "patent date",
+   "was": "June 20, 1866",
+   "now": "June 30, 1866",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali): \"Potreros of San Juan Capistrana … 1,167.74 … Patented June 30, 1866\"; the GLO Annual Report FY1881, table H H, p. 543 (archive.org item annualreportofco00unse_45), gives the same date: \"Potrero de San Juan Capistrano … Juan Forster … Patented June 30, 1866\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-unnamed-4",
+   "name": "rancho-unnamed-4",
+   "field": "patent date",
+   "was": "June 20, 1866",
+   "now": "June 30, 1866",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali): \"Potreros of San Juan Capistrana … 1,167.74 … Patented June 30, 1866\"; the GLO Annual Report FY1881, table H H, p. 543 (archive.org item annualreportofco00unse_45), gives the same date: \"Potrero de San Juan Capistrano … Juan Forster … Patented June 30, 1866\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rincon-esteros",
+   "name": "rancho-rincon-esteros",
+   "field": "patent date",
+   "was": "July 26, 1873",
+   "now": "July 28, 1873",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 14 (archive.org item correctedreporto00cali): \"Rincon de los Esteros … F. Berreyesa et al. … 1,844.54 … Patented July 28, 1873\"; the GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45), gives the same date: \"Rincon de los Esteros … F. Berreyesa et al … Patented July 28, 1873\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rincon-sanjon",
+   "name": "rancho-rincon-sanjon",
+   "field": "patent date",
+   "was": "July 30, 1860",
+   "now": "July 13, 1860",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali): \"Rincon de Sanjon … 2,229.70 … Patented July 13, 1860\"; the GLO Annual Report FY1881, table H H, p. 543 (archive.org item annualreportofco00unse_45), gives the same date: \"Rincon del Sanjon … Patented July 13, 1860\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-jose-buenos-ayres",
+   "name": "rancho-san-jose-buenos-ayres",
+   "field": "patent date",
+   "was": "July 25, 1866",
+   "now": "July 5, 1866",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 15 (archive.org item correctedreporto00cali): \"San José de Buenos Ayres … B. D. Wilson … 4,438.69 … Patented July 5, 1866\"; the GLO Annual Report FY1881, table H H, p. 545 (archive.org item annualreportofco00unse_45), gives the same date: \"San José de Buenos Ayres … B. D. Wilson … Patented July 5, 1866\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-lorenzo-4",
+   "name": "rancho-san-lorenzo-4",
+   "field": "patent date",
+   "was": "Nov. 22, 1870",
+   "now": "Dec. 22, 1870",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 16 (archive.org item correctedreporto00cali): \"San Lorenzo … Rafael Sanchez … 48,285.95 … Patented December 22, 1870\"; the GLO Annual Report FY1881, table H H, p. 545 (archive.org item annualreportofco00unse_45), gives the same date: \"San Lorenzo … Rafael Sanchez … Patented December 22, 1870\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-luis-conzaga",
+   "name": "rancho-san-luis-conzaga",
+   "field": "patent date",
+   "was": "May 6,1871",
+   "now": "May 16, 1871",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 16 (archive.org item correctedreporto00cali): \"San Luis Gonzaga … J. P. Pacheco … 48,821.43 … Patented May 16, 1871\"; the GLO Annual Report FY1881, table H H, p. 545 (archive.org item annualreportofco00unse_45), gives the same date: \"San Luis Gonzaga … J. P. Pacheco … Patented May 16, 1871\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-ysabel-1",
+   "name": "rancho-santa-ysabel-1",
+   "field": "patent date",
+   "was": "May 1, 1866",
+   "now": "May 21, 1866",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali): \"Santa Ysabel … Francisco Arce … 17,774.12 … Patented May 21, 1866\"; the GLO Annual Report FY1881, table H H, p. 547 (archive.org item annualreportofco00unse_45), gives the same date: \"Santa Ysabel … Francisco Arce … Patented May 21, 1866\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-temascal",
+   "name": "rancho-temascal",
+   "field": "patent date",
+   "was": "Sept. 10, 1871",
+   "now": "Sept. 13, 1871",
+   "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 18 (archive.org item correctedreporto00cali): \"Temascal … R. de la Cuesta … 13,339.07 … Patented September 13, 1871\"; the GLO Annual Report FY1881, table H H, p. 548 (archive.org item annualreportofco00unse_45), gives the same date: \"Temescal … R. de la Cuestra … Patented September 13, 1871\".",
+   "date": "2026-12-21"
   }
  ]
 }

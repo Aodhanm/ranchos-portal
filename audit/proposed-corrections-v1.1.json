@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 122,
+ "count": 157,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -733,6 +733,216 @@
    "field": "acres",
    "from": "212",
    "to_note": "22,212.21 (1886 Corrected Report p. 17, read at full resolution; agrees with the ArcGIS Case1_Summary text 22, 212.21 per the reader's check). GLO FY1881 table H H p. 547 prints 22,112.27 (outvoted). Same acreage-parse defect. Was held earlier the same day. Added 2026-12-16."
+  },
+  {
+   "id": "rancho-bodega",
+   "field": "acres/patent_acres",
+   "from": "35489 / 35,489.52",
+   "to_note": "35,487.53 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-butano",
+   "field": "acres/patent_acres",
+   "from": "4439 / 4,439.67",
+   "to_note": "4,438.67 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-carneros",
+   "field": "patent_acres",
+   "from": "1,628.79",
+   "to_note": "1,628.70 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-cuca",
+   "field": "patent_acres",
+   "from": "2,174.52",
+   "to_note": "2,174.25 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-felix",
+   "field": "patent_acres",
+   "from": "4,448.29",
+   "to_note": "4,448.27 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-locoallomi",
+   "field": "patent_acres",
+   "from": "8,872.73",
+   "to_note": "8,872.79 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-monte-diablo",
+   "field": "patent_acres",
+   "from": "17,921",
+   "to_note": "17,921.54 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-noche-buena",
+   "field": "patent_acres",
+   "from": "4,411.46",
+   "to_note": "4,411.56 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-pescadero-1",
+   "field": "patent_acres",
+   "from": "35,446.00",
+   "to_note": "35,446.06 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "field": "acres/patent_acres",
+   "from": "8887 / 8,887.68",
+   "to_note": "8,877.68 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-rancheria-rio-estanislao",
+   "field": "acres/patent_acres",
+   "from": "48836 / 48,836.64",
+   "to_note": "48,886.64 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-rincon",
+   "field": "patent_acres",
+   "from": "4,431.27",
+   "to_note": "4,431.47 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-gabriel-6",
+   "field": "acres/patent_acres",
+   "from": "73 / 73.23",
+   "to_note": "78.23 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-vicente-1",
+   "field": "patent_acres",
+   "from": "19,979.10",
+   "to_note": "19,979.01 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-sanjon-santa-rita",
+   "field": "patent_acres",
+   "from": "48,823.80",
+   "to_note": "48,823.84 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "field": "acres/patent_acres",
+   "from": "17733 / 17,733.33",
+   "to_note": "17,773.33 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-sausal",
+   "field": "patent_acres",
+   "from": "10,241.19",
+   "to_note": "10,241.88 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-vergeles",
+   "field": "patent_acres",
+   "from": "8,759.12",
+   "to_note": "8,759.82 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-arroyo-rodeo",
+   "field": "patent_acres",
+   "from": "1,473.04",
+   "to_note": "1,473.07 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-bolsa-nueva-moro-cojo",
+   "field": "patent_date",
+   "from": "Nov. 20, 1876",
+   "to_note": "Nov. 20, 1873 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-canon-santa-ana",
+   "field": "patent_date",
+   "from": "July 25, 1866",
+   "to_note": "July 21, 1866 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "field": "patent_date",
+   "from": "Sept. 16, 1872",
+   "to_note": "Sept. 10, 1872 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-laguna-palos-colorados",
+   "field": "patent_date",
+   "from": "Aug. 10, 1876",
+   "to_note": "Aug. 10, 1878 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-mallacomes-moristul-plan-agua-caliente",
+   "field": "patent_date",
+   "from": "July 20, 1873",
+   "to_note": "July 10, 1873 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-paso-robles",
+   "field": "patent_date",
+   "from": "July 20, 1866",
+   "to_note": "July 12, 1866 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-unnamed-3",
+   "field": "patent_date",
+   "from": "June 20, 1866",
+   "to_note": "June 30, 1866 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-potrero-pinos",
+   "field": "patent_date",
+   "from": "June 20, 1866",
+   "to_note": "June 30, 1866 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-unnamed-4",
+   "field": "patent_date",
+   "from": "June 20, 1866",
+   "to_note": "June 30, 1866 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-rincon-esteros",
+   "field": "patent_date",
+   "from": "July 26, 1873",
+   "to_note": "July 28, 1873 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-rincon-sanjon",
+   "field": "patent_date",
+   "from": "July 30, 1860",
+   "to_note": "July 13, 1860 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-jose-buenos-ayres",
+   "field": "patent_date",
+   "from": "July 25, 1866",
+   "to_note": "July 5, 1866 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-lorenzo-4",
+   "field": "patent_date",
+   "from": "Nov. 22, 1870",
+   "to_note": "Dec. 22, 1870 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-luis-conzaga",
+   "field": "patent_date",
+   "from": "May 6,1871",
+   "to_note": "May 16, 1871 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-santa-ysabel-1",
+   "field": "patent_date",
+   "from": "May 1, 1866",
+   "to_note": "May 21, 1866 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-temascal",
+   "field": "patent_date",
+   "from": "Sept. 10, 1871",
+   "to_note": "Sept. 13, 1871 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
   }
  ]
 }
