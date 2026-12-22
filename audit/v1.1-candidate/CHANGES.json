@@ -186,7 +186,7 @@
    "id": "rancho-cuyama-1",
    "field": "grantee",
    "from": "María Antonia de la Guerra y Lataillade",
-   "to": "Grantee = Cesario Lataillade",
+   "to": "Cesario Lataillade",
    "evidence": "The GRANT was to Cesario Lataillade, NOT the register's 'Maria Antonia de la Guerra y Lataillade'. Grant decree PDF p16-17 (PAGE 13-14): 'declaro... al Sor Dn Cesareo de Lataillade dueno en propiedad del parage de Cuyama"
   },
   {
@@ -242,35 +242,35 @@
    "id": "rancho-huerhuero",
    "field": "grantee",
    "from": "Francis Branch",
-   "to": "Original grantee = Mariano Bonilla",
+   "to": "Mariano Bonilla",
    "evidence": "petition transcript p4: grant was to 'Mariano Bonilla'; Bonilla deposition transcript p7: 'It was granted to me... in 1842'. Register 'Francis Branch' was the claimant/purchaser (Bonilla conveyed to Branch 6 Nov 1847 per"
   },
   {
    "id": "rancho-jacinto",
    "field": "grantee",
    "from": "William H. McKee",
-   "to": "Original grantee = Jacinto Rodriguez",
+   "to": "Jacinto Rodriguez",
    "evidence": "Grant decree translation 'B' transcript p25: 'Inasmuch as Jacinto Rodriguez has besought for his own personal benefit a tract of land... I have granted unto him the before mentioned land.' Register 'William H. McKee' was"
   },
   {
    "id": "rancho-jesus-maria",
    "field": "grantee",
    "from": "Luis T. Burton and José Carrillo",
-   "to": "Original grantees = Lucas Olivera",
+   "to": "Lucas Olivera",
    "evidence": "Petition transcript p3: the grant of 8 April 1837 was 'to Lucas Olivera, Antonio Olivera, and Jose Antonio Olivera' (the three Olivera brothers). Register 'Luis T. Burton and Jose Carrillo' were the CLAIMANTS/purchasers "
   },
   {
    "id": "rancho-johnson",
    "field": "grantee",
    "from": "William Johnson",
-   "to": "Original grantee = Pablo Gutierrez",
+   "to": "Pablo Gutierrez",
    "evidence": "Petition transcript p5 + supplemental petition p7: '...said grant was made to Pablo Gutierrez in the Summer of 1844...'. Bidwell deposition transcript p9-10 confirms 'a grant of land was made to Pablo Gutierrez'. Registe"
   },
   {
    "id": "rancho-juntas",
    "field": "grantee",
    "from": "James Swanson, administrator",
-   "to": "Original grantee = William Welsh",
+   "to": "William Welsh",
    "evidence": "Petition transcript p5: the concession decree of 21 Nov 1844 declared 'said William Welsh the owner thereof'; Spanish expediente transcript p8 names 'Guillermo Welsh' as the solicitante/grantee. Register 'James Swanson, "
   },
   {
@@ -298,7 +298,7 @@
    "id": "rancho-llano-buena-vista",
    "field": "grantee",
    "from": "David Spence",
-   "to": "Don Jose Mariano Estrada",
+   "to": "Jose Mariano Estrada",
    "evidence": "PDF p8 (transcript p4) petition: 'the same was granted to Don Jose Mariano Estrada in the year 1823'. David Spence is the U.S.-era claimant: PDF p9 (transcript p5) 'the sale of said land was made to Don Manuel Diaz by Do"
   },
   {
@@ -452,7 +452,7 @@
    "id": "rancho-rio-jesus-maria",
    "field": "grantee",
    "from": "James M. Harbin",
-   "to": "Original grantee = Tomas M. Hardy",
+   "to": "Tomas M. Hardy",
    "evidence": "Petition PDF p15 names ORIGINAL grantee as 'Tomas M. Hardy called also Tomas Hardy'. James M. Harbin is a claimant/purchaser: PDF p16-17 (transcript p10-11) show Hardy died intestate 1848, tract sold by probate to petiti"
   },
   {
@@ -627,7 +627,7 @@
    "id": "rancho-sisquoc",
    "field": "grantee",
    "from": "James B. Huie",
-   "to": "Dona Maria Antonia Dominguez de Caballero",
+   "to": "Maria Antonia Dominguez de Caballero",
    "evidence": "Register holds the U.S.-era PURCHASER, not the grantee. Grant decree, transcript p9/p14: 'se declara a Da. Maria Antonia Dominguez de Caballero duena del terreno' / 'Dona Maria Antonia Dominguez de Caballero is declared "
   },
   {
@@ -1210,6 +1210,1140 @@
    "from": "spanish",
    "to": "interim",
    "evidence": "dependent on the grantor correction: The register carried year 1820 and era 'spanish' on the strength of the phrase 'a Spanish governor', which this correction retires. Leaving either would go on asserting a Spanish-p"
+  },
+  {
+   "id": "rancho-nicasio-2",
+   "field": "grantee",
+   "from": "Henry W. Hallack, James Black, and Benjamin R. Buckelew",
+   "to": "Pablo de la Guerra and Juan B. R. Cooper",
+   "evidence": "errata 2026-09-02: Bancroft land case file ND 392"
+  },
+  {
+   "id": "rancho-puerto",
+   "field": "grantee",
+   "from": "Samuel G. Reed and Ruben S. Wade",
+   "to": "Mariano and Pedro Hernandez",
+   "evidence": "errata 2026-09-02: Bancroft land case file ND 330"
+  },
+  {
+   "id": "rancho-rincon-esteros-1",
+   "field": "grantee",
+   "from": "Ygnacio Alviso",
+   "to": "Ygnacio (Ignacio) Alviso",
+   "evidence": "errata 2026-09-02: Bancroft land case file ND 204"
+  },
+  {
+   "id": "rancho-san-antonio",
+   "field": "grantee",
+   "from": "Prado Mesa",
+   "to": "Prado Mesa (Alferez Prado Meza)",
+   "evidence": "errata 2026-09-02: Bancroft land case file ND 275"
+  },
+  {
+   "id": "rancho-zanjones",
+   "field": "governor",
+   "from": "Manuel Jimeno",
+   "to": "Manuel Jimeno Casarin",
+   "evidence": "errata 2026-09-02: Bancroft land case file SD 108"
+  },
+  {
+   "id": "u-23",
+   "field": "outcome",
+   "from": "REJECTED",
+   "to": "Rejected",
+   "evidence": "errata 2026-09-02: Bancroft land case file SD 385"
+  },
+  {
+   "id": "rancho-laguna",
+   "field": "acres",
+   "from": "35499",
+   "to": "4157",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 609 (N.D. 425 / S.D. 388): \"La Laguna, 1 square league, in San Luis Obispo county; containing 4,157.02 acres. Patented.\""
+  },
+  {
+   "id": "rancho-laguna",
+   "field": "patent_to",
+   "from": "Bishop Joseph S. Alemany",
+   "to": "",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 609, which lists the two properties separately"
+  },
+  {
+   "id": "rancho-laguna",
+   "field": "patent_date",
+   "from": "Feb. 28, 1861",
+   "to": "",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 609, which lists the two properties separately"
+  },
+  {
+   "id": "rancho-laguna",
+   "field": "patent_acres",
+   "from": "35,499.37",
+   "to": "",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 609, which lists the two properties separately"
+  },
+  {
+   "id": "rancho-laguna",
+   "field": "glo_patent_no",
+   "from": "363",
+   "to": "",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 609, which lists the two properties separately"
+  },
+  {
+   "id": "rancho-niscasio",
+   "field": "grantee",
+   "from": "Henry W. Hallack, James Black, and Benjamin R. Buckelew",
+   "to": "Pablo de la Guerra and Juan B. R. Cooper",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 270: \"granted August 18th, 1844, by Manuel Micheltorena to Pablo de la Guerra and Juan Cooper\"; the same correction as rancho-nicasio-2 (land case"
+  },
+  {
+   "id": "rancho-niscasio-1",
+   "field": "grantee",
+   "from": "Henry W. Hallack, James Black, and Benjamin R. Buckelew",
+   "to": "Pablo de la Guerra and Juan B. R. Cooper",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 270: \"granted August 18th, 1844, by Manuel Micheltorena to Pablo de la Guerra and Juan Cooper\"; the same correction as rancho-nicasio-2 (land case"
+  },
+  {
+   "id": "rancho-nicasio",
+   "field": "grantee",
+   "from": "Henry W. Hallack, James Black, and Benjamin R. Buckelew",
+   "to": "Pablo de la Guerra and Juan B. R. Cooper",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 270: \"granted August 18th, 1844, by Manuel Micheltorena to Pablo de la Guerra and Juan Cooper\"; the same correction as rancho-nicasio-2 (land case"
+  },
+  {
+   "id": "rancho-nicasio-1",
+   "field": "grantee",
+   "from": "Henry W. Hallack, James Black, and Benjamin R. Buckelew",
+   "to": "Pablo de la Guerra and Juan B. R. Cooper",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 270: \"granted August 18th, 1844, by Manuel Micheltorena to Pablo de la Guerra and Juan Cooper\"; the same correction as rancho-nicasio-2 (land case"
+  },
+  {
+   "id": "rancho-canada-hambre-bolsas",
+   "field": "year",
+   "from": "1841",
+   "to": "1842",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 204: \"granted May 18th, 1842, by Juan B. Alvarado to Teodora Soto\""
+  },
+  {
+   "id": "rancho-canada-hambre-bolsas-1",
+   "field": "year",
+   "from": "1841",
+   "to": "1842",
+   "evidence": "errata 2026-11-17: Hoffman, Reports of Land Cases (1862), appendix, claim 204: \"granted May 18th, 1842, by Juan B. Alvarado to Teodora Soto\""
+  },
+  {
+   "id": "rancho-boga",
+   "field": "grantee",
+   "from": "Charles William Flugge",
+   "to": "Charles W. Flugge",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 129: \"granted February 21st, 1844 by Manuel Micheltorena to Charles William Flugge\""
+  },
+  {
+   "id": "rancho-honcut",
+   "field": "grantee",
+   "from": "Teodoro Cordua",
+   "to": "Theodor Cordua",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 147: \"granted December 22d, 1844 by Manuel Micheltorena and J. A. Sutter to Teodoro Cordua\""
+  },
+  {
+   "id": "rancho-rio-jesus-maria",
+   "field": "grantee",
+   "from": "Tomas M. Hardy",
+   "to": "Thomas Hardy",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 261: \"granted October 23d, 1843 by Manuel Micheltorena to Tomas Hardy\""
+  },
+  {
+   "id": "rancho-temecula",
+   "field": "grantee",
+   "from": "Luis Vignes",
+   "to": "Felix Valdez",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 342: \"granted December 14th, 1844 by Manuel Micheltorena to Feliz Valdez\""
+  },
+  {
+   "id": "rancho-collayomi",
+   "field": "year",
+   "from": "1844",
+   "to": "1845",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 40: \"granted January 17th, 1845 by Manuel Micheltorena to Robert F. Ridley\""
+  },
+  {
+   "id": "rancho-canada-jonive",
+   "field": "year",
+   "from": "1846",
+   "to": "1845",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 86: \"granted February 5th, 1845 by Pio Pico to James Black\""
+  },
+  {
+   "id": "rancho-llano-santa-rosa",
+   "field": "grantee",
+   "from": "Joaquín Carrillo",
+   "to": "Marcus West",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 252: \"granted March 29th, 1844 by Manuel Micheltorena to Marcus West\""
+  },
+  {
+   "id": "rancho-san-miguel-2",
+   "field": "grantee",
+   "from": "Marcos West",
+   "to": "William Marcus West",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 251: \"granted November 2d, 1840 by Juan B. Alvarado, and October 14th, 1844 by Manuel Micheltorena, to Marcus West\""
+  },
+  {
+   "id": "rancho-tulucay",
+   "field": "governor",
+   "from": "Manuel Jimeno",
+   "to": "Jimeno",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 126: \"granted October 26th, 1841 by Manuel Jimeno to C. Juares\""
+  },
+  {
+   "id": "rancho-campo-franceses",
+   "field": "grantee",
+   "from": "Guillermo Gulnac",
+   "to": "William Gulnac",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 255: \"granted June 13th, 1844 by Manuel Micheltorena to Guillermo Gulnack\""
+  },
+  {
+   "id": "rancho-laguna-seca-1",
+   "field": "grantee",
+   "from": "Juan Alvirez",
+   "to": "Juan Alvires",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 244: \"granted July 23d, 1834 by José Figueroa to Juan Alvirez\""
+  },
+  {
+   "id": "rancho-ojo-agua-coche",
+   "field": "grantee",
+   "from": "Juan Maria Hernandez",
+   "to": "Juan María Hernández",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 95: \"granted August 4th, 1835 by Jose Figueroa to Juan María Hernandez\""
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "field": "year",
+   "from": "1817",
+   "to": "1824",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 85: \"granted October 25th, 1824 by Arguello, and October 13th, 1834 by Jose Figueroa, to Ignacio Vallejo\""
+  },
+  {
+   "id": "rancho-llano-buena-vista",
+   "field": "grantee",
+   "from": "Jose Mariano Estrada",
+   "to": "José Mariano Estrada",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 518: \"granted in 1823 by Luis Antonio Argüello to Jose Mariano Estrada\""
+  },
+  {
+   "id": "rancho-laguna-seca",
+   "field": "year",
+   "from": "1833",
+   "to": "1834",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 155: \"granted June 22d, 1834 by Jose Figueroa to C. M. de Munras\""
+  },
+  {
+   "id": "rancho-cholame",
+   "field": "grantee",
+   "from": "Mauricio Gonzalez",
+   "to": "Mauricio Gonzales",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 98: \"granted February 7th, 1844 by Manuel Micheltorena to Mauricio Gonzalez\""
+  },
+  {
+   "id": "rancho-paso-robles",
+   "field": "grantee",
+   "from": "Pedro Narvaez",
+   "to": "Pedro Narváez",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 241: \"granted May 12th, 1844 by Manuel Micheltorena to Pedro Narvaez\""
+  },
+  {
+   "id": "rancho-guadalupe",
+   "field": "year",
+   "from": "1837",
+   "to": "1840",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 66: \"granted March 21st, 1840 by Juan B. Alvarado to D. Olivera and T. Arellanes\""
+  },
+  {
+   "id": "rancho-tujunga",
+   "field": "grantee",
+   "from": "Francisco Lopez and Pedro Lopez",
+   "to": "Francisco and Pedro Lopez",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 464: \"granted December 5th, 1840 by Juan B. Alvarado to Pedro Lopez et al.\""
+  },
+  {
+   "id": "rancho-canada-corral",
+   "field": "governor",
+   "from": "Manuel Jimeno",
+   "to": "Jimeno",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 519: \"granted November 5th, 1841 by Manuel Jimeno to J. D. Ortega\""
+  },
+  {
+   "id": "rancho-sisquoc",
+   "field": "grantee",
+   "from": "Maria Antonia Dominguez de Caballero",
+   "to": "María Dominguez de Caballero",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 111: \"granted June 3d, 1833 by Pio Pico to Maria Antonio Caballero\""
+  },
+  {
+   "id": "mission-purisima",
+   "field": "grantee",
+   "from": "Juan Temple",
+   "to": "José Ramón Malo",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 476: \"granted December 6th, 1845 by Pio Pico to J. R. Malo\""
+  },
+  {
+   "id": "rancho-arroyo-grande",
+   "field": "year",
+   "from": "1842",
+   "to": "1841",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 162: \"granted April 25th, 1841 by Juan B. Alvarado to Zeferino Carlon\""
+  },
+  {
+   "id": "rancho-san-miguelito",
+   "field": "year",
+   "from": "1839",
+   "to": "1842",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 215: \"granted May 10th, 1842 by Juan B. Alvarado to M. Abila\""
+  },
+  {
+   "id": "rancho-moro-cayucos",
+   "field": "grantee",
+   "from": "Original grantees Martín Olivera and Vicente Feliz",
+   "to": "Martin Olivera and Vicente Feliz",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 29: \"granted April 27th, 1842, to Martin Olivera, and the other by Juan B. Alvarado to Vicente Feliz\""
+  },
+  {
+   "id": "rancho-sur",
+   "field": "grantee",
+   "from": "John B. R. Cooper",
+   "to": "Juan Alvarado",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 124: \"granted September 30th, 1834 by Jose Figueroa to Juan B. Alvarado\""
+  },
+  {
+   "id": "rancho-purisima-concepcion",
+   "field": "grantee",
+   "from": "Jose Gorgonio and his son Jose Ramon",
+   "to": "José Gorgonio and José Ramón",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 119: \"granted June 30th, 1840 by Juan B. Alvarado to Jose Gorgonio and Jose Ramon\""
+  },
+  {
+   "id": "rancho-posolmi",
+   "field": "grantee",
+   "from": "Lope Inigo",
+   "to": "Lope Yñigo",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 125: \"granted February 15th, 1844 by Juan B. Alvarado and Manuel Micheltorena to Lope Iñigo\""
+  },
+  {
+   "id": "rancho-ulistac",
+   "field": "grantee",
+   "from": "Jacob D. Hoppe",
+   "to": "Marcelo, Pío and Cristóbal",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 108: \"granted May 19th, 1845 by Pio Pico to Marcelo Pio and Cristoval\""
+  },
+  {
+   "id": "rancho-juntas",
+   "field": "grantee",
+   "from": "William Welsh",
+   "to": "William Welch",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 127: \"granted February 9th, 1844 by Manuel Micheltorena to William Welch\""
+  },
+  {
+   "id": "rancho-chualar",
+   "field": "governor",
+   "from": "Manuel Jimeno",
+   "to": "Jimeno",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 154: \"granted September 7th, 1839 by Manuel Jimeno to Juan Malarin\""
+  },
+  {
+   "id": "rancho-canada-herrera",
+   "field": "governor",
+   "from": "Manuel Jimeno",
+   "to": "Jimeno",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 84: \"granted August 10th, 1839 by Manuel Jimeno to D. Sais\""
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "field": "governor",
+   "from": "a Spanish governor",
+   "to": "Luis Antonio Argüello",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 85: \"granted October 25th, 1824 by Arguello, and October 13th, 1834 by Jose Figueroa, to Ignacio Vallejo\""
+  },
+  {
+   "id": "rancho-san-pablo",
+   "field": "year",
+   "from": "1835",
+   "to": "1834",
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 390: \"3 leagues granted by José Figueroa, June 12th, 1834, to Francisco Castro\"; Bancroft, History of California iii. 713: \"S. Pablo (Contra Costa"
+  },
+  {
+   "id": "rancho-ausaymas-san-felipe",
+   "field": "acres",
+   "from": "504",
+   "to": "35504",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-chimiles",
+   "field": "acres",
+   "from": "762",
+   "to": "17762",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-chimiles",
+   "field": "patent_acres",
+   "from": "762.44",
+   "to": "17,762.44",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-conejo",
+   "field": "acres",
+   "from": "671",
+   "to": "48671",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-cuyamaca",
+   "field": "acres",
+   "from": "501",
+   "to": "35501",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-guadalasca",
+   "field": "acres",
+   "from": "593",
+   "to": "30593",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-punta-concepcion",
+   "field": "acres",
+   "from": "992",
+   "to": "24992",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-quito",
+   "field": "acres",
+   "from": "309",
+   "to": "13309",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-real-aguilas",
+   "field": "acres",
+   "from": "52",
+   "to": "31052",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-santa-rosa-2",
+   "field": "acres",
+   "from": "815",
+   "to": "47815",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-suisun",
+   "field": "acres",
+   "from": "754",
+   "to": "17754",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 18 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-ulpinos",
+   "field": "acres",
+   "from": "726",
+   "to": "17726",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-valle-san-jose-1",
+   "field": "acres",
+   "from": "435",
+   "to": "48435",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-yokaya",
+   "field": "acres",
+   "from": "541",
+   "to": "35541",
+   "evidence": "errata 2026-12-16: Annual Report of the Commissioner of the General Land Office, FY1881 (H.R. Exec. Doc. No. 1, 47th Cong., 1st Sess., Serial 2017), table H H, \"List of private land claims in California, under Spanish an"
+  },
+  {
+   "id": "rancho-suey",
+   "field": "acres",
+   "from": "43834",
+   "to": "48834",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 18 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-suey",
+   "field": "patent_acres",
+   "from": "43,834.27",
+   "to": "48,834.27",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 18 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-cerritos",
+   "field": "acres",
+   "from": "27654",
+   "to": "27054",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 6 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-cerritos",
+   "field": "patent_acres",
+   "from": "27,654.36",
+   "to": "27,054.36",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 6 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-fernandez",
+   "field": "acres",
+   "from": "17305",
+   "to": "17805",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-fernandez",
+   "field": "patent_acres",
+   "from": "17,305.84",
+   "to": "17,805.84",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-encinal-buena-esperanza",
+   "field": "acres",
+   "from": "13351",
+   "to": "13391",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-encinal-buena-esperanza",
+   "field": "patent_acres",
+   "from": "13,351.64",
+   "to": "13,391.64",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-tularcitos",
+   "field": "acres",
+   "from": "4384",
+   "to": "4394",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-tularcitos",
+   "field": "patent_acres",
+   "from": "4,384.35",
+   "to": "4,394.35",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-tularcitos-1",
+   "field": "acres",
+   "from": "26531",
+   "to": "26581",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-tularcitos-1",
+   "field": "patent_acres",
+   "from": "26,531.34",
+   "to": "26,581.34",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-yerba-buena",
+   "field": "acres",
+   "from": "24342",
+   "to": "24331",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-yerba-buena",
+   "field": "patent_acres",
+   "from": "24,342.64",
+   "to": "24,331.69",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-carneros-1",
+   "field": "patent_acres",
+   "from": "4,482.33",
+   "to": "4,482.38",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 6 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-san-bernabe",
+   "field": "patent_acres",
+   "from": "13,296.38",
+   "to": "13,296.98",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 14 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-rincon-1",
+   "field": "acres",
+   "from": "2792",
+   "to": "4459",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-san-antonio",
+   "field": "acres",
+   "from": "898",
+   "to": "4440",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 14 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-san-antonio",
+   "field": "patent_acres",
+   "from": "898.41",
+   "to": "4,440.31",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 14 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-ranchita-santa-fe",
+   "field": "patent_date",
+   "from": "Aug. 9, 1866",
+   "to": "Aug. 19, 1866",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-saucos",
+   "field": "acres",
+   "from": "212",
+   "to": "22212",
+   "evidence": "errata 2026-12-16: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-bodega",
+   "field": "acres",
+   "from": "35489",
+   "to": "35487",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 4 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-bodega",
+   "field": "patent_acres",
+   "from": "35,489.52",
+   "to": "35,487.53",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 4 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-butano",
+   "field": "acres",
+   "from": "4439",
+   "to": "4438",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 4 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-butano",
+   "field": "patent_acres",
+   "from": "4,439.67",
+   "to": "4,438.67",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 4 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-carneros",
+   "field": "patent_acres",
+   "from": "1,628.79",
+   "to": "1,628.70",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 6 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-cuca",
+   "field": "patent_acres",
+   "from": "2,174.52",
+   "to": "2,174.25",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-felix",
+   "field": "patent_acres",
+   "from": "4,448.29",
+   "to": "4,448.27",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 7 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-locoallomi",
+   "field": "patent_acres",
+   "from": "8,872.73",
+   "to": "8,872.79",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 9 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-monte-diablo",
+   "field": "patent_acres",
+   "from": "17,921",
+   "to": "17,921.54",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 10 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-noche-buena",
+   "field": "patent_acres",
+   "from": "4,411.46",
+   "to": "4,411.56",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 11 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-pescadero-1",
+   "field": "patent_acres",
+   "from": "35,446.00",
+   "to": "35,446.06",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 12 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "field": "acres",
+   "from": "8887",
+   "to": "8877",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "field": "patent_acres",
+   "from": "8,887.68",
+   "to": "8,877.68",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-rancheria-rio-estanislao",
+   "field": "acres",
+   "from": "48836",
+   "to": "48886",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-rancheria-rio-estanislao",
+   "field": "patent_acres",
+   "from": "48,836.64",
+   "to": "48,886.64",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-rincon",
+   "field": "patent_acres",
+   "from": "4,431.27",
+   "to": "4,431.47",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-san-gabriel-6",
+   "field": "acres",
+   "from": "73",
+   "to": "78",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 15 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-san-gabriel-6",
+   "field": "patent_acres",
+   "from": "73.23",
+   "to": "78.23",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 15 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-san-vicente-1",
+   "field": "patent_acres",
+   "from": "19,979.10",
+   "to": "19,979.01",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-sanjon-santa-rita",
+   "field": "patent_acres",
+   "from": "48,823.80",
+   "to": "48,823.84",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "field": "acres",
+   "from": "17733",
+   "to": "17773",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "field": "patent_acres",
+   "from": "17,733.33",
+   "to": "17,773.33",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-sausal",
+   "field": "patent_acres",
+   "from": "10,241.19",
+   "to": "10,241.88",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-vergeles",
+   "field": "patent_acres",
+   "from": "8,759.12",
+   "to": "8,759.82",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 19 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-arroyo-rodeo",
+   "field": "patent_acres",
+   "from": "1,473.04",
+   "to": "1,473.07",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 3 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-bolsa-nueva-moro-cojo",
+   "field": "patent_date",
+   "from": "Nov. 20, 1876",
+   "to": "Nov. 20, 1873",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 4 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-canon-santa-ana",
+   "field": "patent_date",
+   "from": "July 25, 1866",
+   "to": "July 21, 1866",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 5 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "field": "patent_date",
+   "from": "Sept. 16, 1872",
+   "to": "Sept. 10, 1872",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 8 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-laguna-palos-colorados",
+   "field": "patent_date",
+   "from": "Aug. 10, 1876",
+   "to": "Aug. 10, 1878",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 8 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-mallacomes-moristul-plan-agua-caliente",
+   "field": "patent_date",
+   "from": "July 20, 1873",
+   "to": "July 10, 1873",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 9 (archive.org item correctedreporto00cali)"
+  },
+  {
+   "id": "rancho-paso-robles",
+   "field": "patent_date",
+   "from": "July 20, 1866",
+   "to": "July 12, 1866",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 12 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-unnamed-3",
+   "field": "patent_date",
+   "from": "June 20, 1866",
+   "to": "June 30, 1866",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-potrero-pinos",
+   "field": "patent_date",
+   "from": "June 20, 1866",
+   "to": "June 30, 1866",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-unnamed-4",
+   "field": "patent_date",
+   "from": "June 20, 1866",
+   "to": "June 30, 1866",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-rincon-esteros",
+   "field": "patent_date",
+   "from": "July 26, 1873",
+   "to": "July 28, 1873",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 14 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-rincon-sanjon",
+   "field": "patent_date",
+   "from": "July 30, 1860",
+   "to": "July 13, 1860",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 13 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-san-jose-buenos-ayres",
+   "field": "patent_date",
+   "from": "July 25, 1866",
+   "to": "July 5, 1866",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 15 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-san-lorenzo-4",
+   "field": "patent_date",
+   "from": "Nov. 22, 1870",
+   "to": "Dec. 22, 1870",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 16 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-san-luis-conzaga",
+   "field": "patent_date",
+   "from": "May 6,1871",
+   "to": "May 16, 1871",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 16 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-santa-ysabel-1",
+   "field": "patent_date",
+   "from": "May 1, 1866",
+   "to": "May 21, 1866",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 17 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-temascal",
+   "field": "patent_date",
+   "from": "Sept. 10, 1871",
+   "to": "Sept. 13, 1871",
+   "evidence": "errata 2026-12-21: Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 18 (archive.org item correctedreporto00cali"
+  },
+  {
+   "id": "rancho-mallacomes-moristul",
+   "field": "acres",
+   "from": "280",
+   "to": "2559",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264211): \"Claim filed by Martin E"
+  },
+  {
+   "id": "rancho-canada-guadalupe",
+   "field": "acres",
+   "from": "700",
+   "to": "942",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256571): \"Claim filed by Robert B"
+  },
+  {
+   "id": "rancho-rincon-esteros-2",
+   "field": "acres",
+   "from": "2000",
+   "to": "2308",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256572): \"Claim filed by Ellen E."
+  },
+  {
+   "id": "rancho-penasquitos",
+   "field": "acres",
+   "from": "13316",
+   "to": "8486",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265878): \"Patent issued to Franci"
+  },
+  {
+   "id": "rancho-potrero-chico",
+   "field": "acres",
+   "from": "100",
+   "to": "83",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266097): \"The area surveyed in 18"
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "field": "name",
+   "from": "San Jose (Dalton Et Al)",
+   "to": "San José, addition to",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265863): case 122 SD, \"Associated"
+  },
+  {
+   "id": "rancho-san-jose-addition",
+   "field": "name",
+   "from": "San Jose Addition",
+   "to": "San José",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265868): case 128 SD, \"Associated"
+  },
+  {
+   "id": "rancho-rincon-carneros",
+   "field": "name",
+   "from": "Rincon De Los Carneros",
+   "to": "Carneros (Entre Napa), part of (Edward Wilson)",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264202): case 365 ND is \"Carneros"
+  },
+  {
+   "id": "rancho-rincon-carneros",
+   "field": "glo_patent_no",
+   "from": "",
+   "to": "74",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264202): \"No. 74 General Land Off"
+  },
+  {
+   "id": "rancho-niscasio",
+   "field": "acres",
+   "from": "30848",
+   "to": "7598",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive."
+  },
+  {
+   "id": "rancho-niscasio",
+   "field": "patent_acres",
+   "from": "",
+   "to": "7,598.10",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive."
+  },
+  {
+   "id": "rancho-niscasio",
+   "field": "name",
+   "from": "Niscasio (Frink & Reynolds)",
+   "to": "Nicasio (Frink & Reynolds)",
+   "evidence": "errata 2026-12-21: Spelling: the grant is Nicasio (Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/2"
+  },
+  {
+   "id": "rancho-niscasio-1",
+   "field": "acres",
+   "from": "30848",
+   "to": "9478",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive."
+  },
+  {
+   "id": "rancho-niscasio-1",
+   "field": "patent_acres",
+   "from": "",
+   "to": "9,478.82",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive."
+  },
+  {
+   "id": "rancho-niscasio-1",
+   "field": "name",
+   "from": "Niscasio (Black)",
+   "to": "Nicasio (Black)",
+   "evidence": "errata 2026-12-21: Spelling: the grant is Nicasio (Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/2"
+  },
+  {
+   "id": "rancho-nicasio",
+   "field": "acres",
+   "from": "30848",
+   "to": "8695",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive."
+  },
+  {
+   "id": "rancho-nicasio",
+   "field": "patent_acres",
+   "from": "",
+   "to": "8,695.27",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive."
+  },
+  {
+   "id": "rancho-nicasio-1",
+   "field": "patent_acres",
+   "from": "",
+   "to": "30,848.85",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive."
+  },
+  {
+   "id": "rancho-nicasio-1",
+   "field": "name",
+   "from": "Nicasio (Helleck)",
+   "to": "Nicasio (Halleck)",
+   "evidence": "errata 2026-12-21: Spelling: \"H. W. Halleck\" (GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45); Henry W. Halleck in Bowman, Index of the Spanish-Mexican private land grant records,"
+  },
+  {
+   "id": "rancho-nicasio-2",
+   "field": "patent_acres",
+   "from": "",
+   "to": "30,848.85",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive."
+  },
+  {
+   "id": "rancho-nicasio-2",
+   "field": "name",
+   "from": "Nicasio (Helleck)",
+   "to": "Nicasio (Halleck)",
+   "evidence": "errata 2026-12-21: Spelling: \"H. W. Halleck\" (GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45); Henry W. Halleck in Bowman, Index of the Spanish-Mexican private land grant records,"
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "field": "docket_relation",
+   "from": "sole",
+   "to": "duplicate",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266037): case 3 ND, \"San Joaquín "
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "field": "leagues",
+   "from": "1",
+   "to": "2",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266037): \"2 leagues, by name\"."
+  },
+  {
+   "id": "rancho-santa-ana-chino",
+   "field": "name",
+   "from": "Santa Ana Del Chino (Addition To)",
+   "to": "Santa Ana del Chino",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267530): case 182 SD, granted by "
+  },
+  {
+   "id": "rancho-santa-ana-chino",
+   "field": "glo_patent_no",
+   "from": "478",
+   "to": "477",
+   "evidence": "errata 2026-12-21: The same sources: map no. 477 is Santa Ana del Chino (22,234.20); no. 478 is the addition (13,366.16)."
+  },
+  {
+   "id": "u-4",
+   "field": "patent_to",
+   "from": "",
+   "to": "Maria Merced Williams and Francisca Williams de Carlisle",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268958): case 335 SD, \"Patent iss"
+  },
+  {
+   "id": "u-4",
+   "field": "patent_acres",
+   "from": "",
+   "to": "13,366.16",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268958): case 335 SD, \"Patent iss"
+  },
+  {
+   "id": "rancho-shoquel-augmentation",
+   "field": "leagues",
+   "from": "1",
+   "to": "7",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264180): \"Soquel in fee and augme"
+  },
+  {
+   "id": "rancho-ballona",
+   "field": "leagues",
+   "from": "1",
+   "to": "3",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264493): \"7,835 by 9,800 by 7,300"
+  },
+  {
+   "id": "rancho-escorpion",
+   "field": "leagues",
+   "from": "1.5",
+   "to": "0.5",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267524): \"Granted by Pico Aug. 7,"
+  },
+  {
+   "id": "rancho-azusa",
+   "field": "leagues",
+   "from": "3",
+   "to": "1",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265862): \"Granted by Jimeno Nov. "
+  },
+  {
+   "id": "rancho-corral-piedra",
+   "field": "leagues",
+   "from": "2",
+   "to": "7",
+   "evidence": "errata 2026-12-21: Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266082): \"Granted (1) by Alvarado"
+  },
+  {
+   "id": "mission-vieja-purisima",
+   "field": "acres",
+   "from": "4443",
+   "to": "4413",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 540 (archive.org item annualreportofco00unse_45): \"Mission Vieja de la Purissima … J. & J. A. Carrillo … Patented November 7, 1873 … 4,413.60\"; Corrected Report "
+  },
+  {
+   "id": "mission-san-fernando",
+   "field": "acres",
+   "from": "121619",
+   "to": "116858",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 539 (archive.org item annualreportofco00unse_45): \"Mission (ex) San Fernando … E. de Celis … Patented January 8, 1873 … 116,858.46\"; Corrected Report of Spanish "
+  },
+  {
+   "id": "u-67",
+   "field": "acres",
+   "from": "48556",
+   "to": "47323",
+   "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands … City of San Diego … Patented April 10, 1874 … 47,323.08\"; Corrected Report of Spanis"
   }
  ],
  "deferred_for_a_human": [
@@ -1392,7 +2526,10 @@
  ],
  "tally": {
   "applied": 171,
+  "errata: applied": 162,
+  "errata: already so": 50,
   "scotus citation added": 27,
+  "errata: overrides an earlier staged value": 21,
   "deferred: correction is prose, not a value": 16,
   "grantor office recorded": 14,
   "dependent field change": 4,

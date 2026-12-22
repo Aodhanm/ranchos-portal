@@ -88,6 +88,10 @@ def clean_value(text, field):
         return m.group(1) if m else None
     if field == "governor" and OFFICE.search(t):
         return None
+    # graders sometimes labelled the value ("Original grantees = Lucas Olivera",
+    # "Grantee = Cesario Lataillade", "Don Jose Mariano Estrada"); strip the label
+    t = re.sub(r"^(?:original\s+)?grantees?\s*=\s*", "", t, flags=re.I)
+    t = re.sub(r"^(?:Don|Do[nñ]a)\s+", "", t)
     m = LEAD.match(t)
     if not m:
         return None
@@ -222,6 +226,93 @@ def main():
     for r in rows:
         r["docket_relation"] = rel.get(r["id"], "sole")
 
+    # 5. The public errata page (data/errata.json), applied LAST so the disclosed record
+    # wins (added 2026-12-21). Until then this builder read only the September
+    # consolidated corrections, so every acreage, patent, name and leagues correction
+    # made since (the 2026-12-16/21 audits) would have been left out of v1.1.
+    # An erratum whose "now" is prose rather than a value is deferred, never guessed.
+    before = {(a["id"], a["field"]): a["to"] for a in applied}
+    errata = json.load(open(REPO / "data" / "errata.json", encoding="utf-8"))["entries"]
+    FIELD = {"grantee": "grantee", "grant year": "year", "granting governor": "governor",
+             "adjudication outcome": "outcome", "acres": "acres", "patent acres": "patent_acres",
+             "patent date": "patent_date", "name": "name", "leagues": "leagues",
+             "glo patent no": "glo_patent_no"}
+    NUM = re.compile(r"^\s*([\d,]+(?:\.\d+)?)\s*$")
+    def put(rid, f, v, e):
+        r = idx[rid]
+        if (r.get(f) or "").strip() == v:
+            tally["errata: already so"] += 1
+            return
+        prior = before.get((rid, f))
+        if prior is not None and prior != v:
+            tally["errata: overrides an earlier staged value"] += 1
+        applied.append({"id": rid, "field": f, "from": r.get(f, ""), "to": v,
+                        "evidence": ("errata " + e["date"] + ": " + e["source"])[:220]})
+        r[f] = v
+        tally["errata: applied"] += 1
+    for e in errata:
+        rid, fld, now = e["id"], e["field"], (e["now"] or "").strip()
+        if rid not in idx:
+            tally["errata: record not in register"] += 1
+            continue
+        try:
+            if fld in ("acres", "acres, patent acres"):
+                m = NUM.match(now)
+                if not m:
+                    raise ValueError("not a number")
+                put(rid, "acres", str(int(float(m.group(1).replace(",", "")))), e)
+                if fld == "acres, patent acres":
+                    put(rid, "patent_acres", m.group(1), e)
+            elif fld == "patent acres":
+                if not NUM.match(now):
+                    raise ValueError("not a number")
+                put(rid, "patent_acres", now, e)
+            elif fld == "grant year":
+                m = re.match(r"^\s*(1[78]\d\d)\b", now)
+                if not m:
+                    raise ValueError("no year")
+                put(rid, "year", m.group(1), e)
+            elif fld == "adjudication outcome":
+                put(rid, "outcome", re.split(r"\s*[(;]", now)[0].strip(), e)
+            elif fld == "granting governor":
+                put(rid, "governor", re.sub(r"\s*\([^)]*\)", "", now).strip(), e)
+            elif fld == "leagues":
+                # Bowman's "about 7" is kept in the evidence; the column stays numeric
+                m = re.match(r"^\s*(?:about\s+)?(\d+(?:\.\d+)?)", now)
+                if not m:
+                    raise ValueError("no number")
+                put(rid, "leagues", m.group(1), e)
+            elif fld == "patent" and not now.startswith("Not "):
+                parts = [p.strip() for p in now.split(";")]
+                m = re.match(r"^([\d,]+\.\d+) acres$", parts[-1]) if len(parts) == 3 else None
+                if not m:
+                    raise ValueError("not 'to; date; N acres'")
+                put(rid, "patent_to", parts[0], e)
+                put(rid, "patent_date", parts[1], e)
+                put(rid, "patent_acres", m.group(1), e)
+            elif fld == "duplicate row":
+                put(rid, "docket_relation", "duplicate", e)
+            elif fld == "grantee":
+                # errata values are curated, so take them whole unless they read as prose
+                # (clean_value would cut "Marcelo, Pío and Cristóbal" at the first comma)
+                if len(now) > 80 or PROSE.search(now) or VERBY.search(now) or ":" in now:
+                    raise ValueError("prose, not a value")
+                put(rid, "grantee", now, e)
+            elif fld == "patent" and now.startswith("Not ") and rid == "rancho-laguna":
+                # the erratum says the row's patent figures belong to the College Rancho
+                # (the other property in claim 609) and La Laguna's own are unknown:
+                # blank them rather than ship them on the wrong property
+                for f in ("patent_to", "patent_date", "patent_acres", "glo_patent_no"):
+                    put(rid, f, "", e)
+            elif fld in FIELD:
+                put(rid, FIELD[fld], now, e)
+            else:
+                raise ValueError("unknown field")
+        except ValueError as why:
+            tally["errata: deferred (" + str(why) + ")"] += 1
+            deferred.append({"id": rid, "field": fld, "correction": now,
+                             "reason": "errata entry is not a clean value: " + str(why)})
+
     OUT.mkdir(parents=True, exist_ok=True)
     with open(OUT / "ranchos-register.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=hdr)
@@ -232,7 +323,8 @@ def main():
         {"title": "Ranchos of California: A Register of the Land Grants of Alta California",
          "version": "1.1-candidate", "license": "https://creativecommons.org/licenses/by/4.0/",
          "note": ("CANDIDATE, not published. Corrections from the accuracy audit and the "
-                  "case-file census applied; Supreme Court citations from Hoffman added; "
+                  "case-file census applied, then every value correction on the public errata page "
+                  "(data/errata.json) applied last; Supreme Court citations from Hoffman added; "
                   "docket_relation added. The four byte-identical duplicate rows are MARKED, "
                   "not removed: whether the register holds 672 rows or 668 is an editorial "
                   "ruling, not a mechanical de-duplication."),

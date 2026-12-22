@@ -22,6 +22,13 @@
    ],
    "reason": "The Limantour claim (case 429 ND): '3 islands totaling 365.76 acres … and 1 league at Punta del Tiburon'; rejected for fraud, never patented (Bowman via Bancroft record for ND 429). The 365 acres and the 1 league describe different parts of the claim.",
    "checked": "2026-12-21"
+  },
+  "rancho-ausaymas-san-felipe": {
+   "tests": [
+    "T3 leagues"
+   ],
+   "reason": "The 2 leagues are the first grant only. Bowman (Bancroft catalogue record 265827, case 79 SD): 'Granted (1) by Figueroa Nov. 21, 1833, 2 leagues, by name, and (2) by Gutierez Feb. 6, 1836 … Patent issued … Apl. 18, 1895 for 35.504.34 acres, for Ausaymas y San Felipe'. The patent covers both grants.",
+   "checked": "2026-12-21"
   }
  }
 }
