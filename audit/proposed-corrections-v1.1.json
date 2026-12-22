@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 157,
+ "count": 189,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -943,6 +943,198 @@
    "field": "patent_date",
    "from": "Sept. 10, 1871",
    "to_note": "Sept. 13, 1871 (SG 1886 Corrected Report and GLO FY1881 table H H agree, both read off the page images; full-register comparison of 2026-12-21). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-mallacomes-moristul",
+   "field": "acres",
+   "from": "280",
+   "to_note": "2,559.94 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-canada-guadalupe",
+   "field": "acres",
+   "from": "700",
+   "to_note": "942.93 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-rincon-esteros-2",
+   "field": "acres",
+   "from": "2000",
+   "to_note": "2,308.17 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-penasquitos",
+   "field": "acres",
+   "from": "13316",
+   "to_note": "8,486.01 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-potrero-chico",
+   "field": "acres",
+   "from": "100",
+   "to_note": "83.46 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "field": "name",
+   "from": "San Jose (Dalton Et Al)",
+   "to_note": "San José, addition to (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-jose-addition",
+   "field": "name",
+   "from": "San Jose Addition",
+   "to_note": "San José (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-rincon-carneros",
+   "field": "name",
+   "from": "Rincon De Los Carneros",
+   "to_note": "Carneros (Entre Napa), part of (Edward Wilson) (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-rincon-carneros",
+   "field": "glo_patent_no",
+   "from": "",
+   "to_note": "74 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-niscasio",
+   "field": "acres/patent_acres",
+   "from": "30848 / ",
+   "to_note": "7,598.10 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-niscasio",
+   "field": "name",
+   "from": "Niscasio (Frink & Reynolds)",
+   "to_note": "Nicasio (Frink & Reynolds) (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-niscasio-1",
+   "field": "acres/patent_acres",
+   "from": "30848 / ",
+   "to_note": "9,478.82 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-niscasio-1",
+   "field": "name",
+   "from": "Niscasio (Black)",
+   "to_note": "Nicasio (Black) (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-nicasio",
+   "field": "acres/patent_acres",
+   "from": "30848 / ",
+   "to_note": "8,695.27 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-nicasio-1",
+   "field": "patent_acres",
+   "from": "",
+   "to_note": "30,848.85 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-nicasio-1",
+   "field": "name",
+   "from": "Nicasio (Helleck)",
+   "to_note": "Nicasio (Halleck) (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-nicasio-2",
+   "field": "patent_acres",
+   "from": "",
+   "to_note": "30,848.85 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-nicasio-2",
+   "field": "name",
+   "from": "Nicasio (Helleck)",
+   "to_note": "Nicasio (Halleck) (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "field": "docket_relation",
+   "from": "",
+   "to_note": "duplicate of rancho-san-joaquin-2 (SD 178): one claim under two case numbers (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "field": "grantee",
+   "from": "G. C. Yount",
+   "to_note": "Cruz Cervantes (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "field": "leagues",
+   "from": "1",
+   "to_note": "2 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-santa-ana-chino",
+   "field": "name",
+   "from": "Santa Ana Del Chino (Addition To)",
+   "to_note": "Santa Ana del Chino (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-santa-ana-chino",
+   "field": "glo_patent_no",
+   "from": "478",
+   "to_note": "477 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "u-4",
+   "field": "patent_to/patent_acres",
+   "from": "",
+   "to_note": "Maria Merced Williams and Francisca Williams de Carlisle; Apr. 29, 1869; 13,366.16 acres (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-shoquel-augmentation",
+   "field": "leagues",
+   "from": "1",
+   "to_note": "about 7 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-ballona",
+   "field": "leagues",
+   "from": "1",
+   "to_note": "about 3 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-escorpion",
+   "field": "leagues",
+   "from": "1.5",
+   "to_note": "0.5 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-azusa",
+   "field": "leagues",
+   "from": "3",
+   "to_note": "1 (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-corral-piedra",
+   "field": "leagues",
+   "from": "2",
+   "to_note": "7 (2, and an extension of 5 in 1846) (ruling of 2026-12-21; see audit/acreage-audit-2026-12-16.md, rulings section). Added 2026-12-21."
+  },
+  {
+   "id": "mission-vieja-purisima",
+   "field": "acres",
+   "from": "4443",
+   "to_note": "4,413.60 (GLO FY1881 table H H and SG 1886 agree; acres follows the patent area as on 475 of 483 rows). Added 2026-12-21."
+  },
+  {
+   "id": "mission-san-fernando",
+   "field": "acres",
+   "from": "121619",
+   "to_note": "116,858.46 (GLO FY1881 table H H and SG 1886 agree; acres follows the patent area as on 475 of 483 rows). Added 2026-12-21."
+  },
+  {
+   "id": "u-67",
+   "field": "acres",
+   "from": "48556",
+   "to_note": "47,323.08 (GLO FY1881 table H H and SG 1886 agree; acres follows the patent area as on 475 of 483 rows). Added 2026-12-21."
   }
  ]
 }

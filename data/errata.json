@@ -1415,6 +1415,294 @@
    "now": "Sept. 13, 1871",
    "source": "Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886 (State Surveyor-General, supplement to the Report of 1883-84), p. 18 (archive.org item correctedreporto00cali): \"Temascal … R. de la Cuesta … 13,339.07 … Patented September 13, 1871\"; the GLO Annual Report FY1881, table H H, p. 548 (archive.org item annualreportofco00unse_45), gives the same date: \"Temescal … R. de la Cuestra … Patented September 13, 1871\".",
    "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-mallacomes-moristul",
+   "name": "rancho-mallacomes-moristul",
+   "field": "acres",
+   "was": "280",
+   "now": "2,559.94",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264211): \"Claim filed by Martin E. Cook and Rufus Ingalls Feb. 28, 1853, for 280 acres … Patent issued … Feb. 18, 1859, for 2,559.94 acres\"; GLO Annual Report FY1881, table H H, p. 539 (archive.org item annualreportofco00unse_45) gives 2,559.94. The register's 280 was the claimed area.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-canada-guadalupe",
+   "name": "rancho-canada-guadalupe",
+   "field": "acres",
+   "was": "700",
+   "now": "942.93",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256571): \"Claim filed by Robert B. Eaton … for 700 acres … Patent issued to William Pierce Sept. 22, 1865, for 942.93 acres\"; GLO Annual Report FY1881, table H H, p. 535 (archive.org item annualreportofco00unse_45) gives 942.93. The register's 700 was the claimed area.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rincon-esteros-2",
+   "name": "rancho-rincon-esteros-2",
+   "field": "acres",
+   "was": "2000",
+   "now": "2,308.17",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256572): \"Claim filed by Ellen E. White … for 2,000 acres … Patent issued to Ellen E. White May 23, 1862, for 2,308.17 acres\"; GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45) gives 2,308.17. The register's 2,000 was the claimed area.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-penasquitos",
+   "name": "rancho-penasquitos",
+   "field": "acres",
+   "was": "13316",
+   "now": "8,486.01",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265878): \"Patent issued to Francisco M. Ruiz Apl. 13, 1876, for 8,486.01 acres\"; GLO Annual Report FY1881, table H H, p. 542 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 12 (archive.org item correctedreporto00cali) both give 8,486.01.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-potrero-chico",
+   "name": "rancho-potrero-chico",
+   "field": "acres",
+   "was": "100",
+   "now": "83.46",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266097): \"The area surveyed in 1858 amounted to 100.07 acres … Patent issued to Antonio Valenzuela and Juan Alvitre Apl. 1, 1923\"; the register's own patent_acres is 83.46. The register's 100 was the 1858 survey.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "name": "rancho-san-jose-1",
+   "field": "name",
+   "was": "San Jose (Dalton Et Al)",
+   "now": "San José, addition to",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265863): case 122 SD, \"Associated Case Numbers: … GLO 457\"; GLO 457 is \"San José, addition to\", 4,430.64 acres, patented Dec. 4, 1875 (GLO Annual Report FY1881, table H H, p. 545 (archive.org item annualreportofco00unse_45); Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 15 (archive.org item correctedreporto00cali)), which is the patent this row carries. ⚠ The map polygon on this row (22,655 acres) is the main San José shape and belongs to SD 128.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-jose-addition",
+   "name": "rancho-san-jose-addition",
+   "field": "name",
+   "was": "San Jose Addition",
+   "now": "San José",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265868): case 128 SD, \"Associated Case Numbers: … GLO 458\"; GLO 458 is \"San José\", 22,340.41 acres, patented Jan. 20, 1875 (GLO Annual Report FY1881, table H H, p. 545 (archive.org item annualreportofco00unse_45); Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 15 (archive.org item correctedreporto00cali)), which is the patent this row carries. ⚠ The map polygon on this row (4,461 acres) is the addition and belongs to SD 122.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rincon-carneros",
+   "name": "rancho-rincon-carneros",
+   "field": "name",
+   "was": "Rincon De Los Carneros",
+   "now": "Carneros (Entre Napa), part of (Edward Wilson)",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264202): case 365 ND is \"Carneros (also called Entre Napa) … Edward Wilson, Claimant … Claim filed by Edward Wilson … for part of grant … Patent issued to Edward Wilson Apl. 8, 1881, for 335.28 acres … No. 74 General Land Office map\". \"Rincon de los Carneros\" is a different part, Julius Martin's, 2,557.68 acres, patented Apr. 3, 1858 (GLO Annual Report FY1881, table H H, p. 537 (archive.org item annualreportofco00unse_45); Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 7 (archive.org item correctedreporto00cali)). ⚠ The map polygon on this row (2,550 acres) is Martin's tract, not Wilson's.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rincon-carneros",
+   "name": "rancho-rincon-carneros",
+   "field": "glo patent no",
+   "was": "(blank)",
+   "now": "74",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264202): \"No. 74 General Land Office map\"; both government tables list the Entre Napa parts under map no. 74 (GLO Annual Report FY1881, table H H, p. 537 (archive.org item annualreportofco00unse_45)).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-niscasio",
+   "name": "rancho-niscasio",
+   "field": "acres, patent acres",
+   "was": "30848; (blank)",
+   "now": "7,598.10",
+   "source": "GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive.org item correctedreporto00cali) list the four patented parts of Nicasio (map no. 32, patented Nov. 1, 1861): James Black 9,478.82, B. R. Buckelew 8,695.27, Frink & Reynolds 7,598.10, H. W. Halleck 30,848.85. This row is the Frink & Reynolds part; 30,848 is Halleck's part alone, not the whole grant (16 leagues, Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264241)).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-niscasio",
+   "name": "rancho-niscasio",
+   "field": "name",
+   "was": "Niscasio (Frink & Reynolds)",
+   "now": "Nicasio (Frink & Reynolds)",
+   "source": "Spelling: the grant is Nicasio (Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264241); GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45)).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-niscasio-1",
+   "name": "rancho-niscasio-1",
+   "field": "acres, patent acres",
+   "was": "30848; (blank)",
+   "now": "9,478.82",
+   "source": "GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive.org item correctedreporto00cali) list the four patented parts of Nicasio (map no. 32, patented Nov. 1, 1861): James Black 9,478.82, B. R. Buckelew 8,695.27, Frink & Reynolds 7,598.10, H. W. Halleck 30,848.85. This row is the James Black part; 30,848 is Halleck's part alone, not the whole grant (16 leagues, Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264241)).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-niscasio-1",
+   "name": "rancho-niscasio-1",
+   "field": "name",
+   "was": "Niscasio (Black)",
+   "now": "Nicasio (Black)",
+   "source": "Spelling: the grant is Nicasio (Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264241); GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45)).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-nicasio",
+   "name": "rancho-nicasio",
+   "field": "acres, patent acres",
+   "was": "30848; (blank)",
+   "now": "8,695.27",
+   "source": "GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive.org item correctedreporto00cali) list the four patented parts of Nicasio (map no. 32, patented Nov. 1, 1861): James Black 9,478.82, B. R. Buckelew 8,695.27, Frink & Reynolds 7,598.10, H. W. Halleck 30,848.85. This row is the B. R. Buckelew part; 30,848 is Halleck's part alone, not the whole grant (16 leagues, Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264241)).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-nicasio-1",
+   "name": "rancho-nicasio-1",
+   "field": "patent acres",
+   "was": "(blank)",
+   "now": "30,848.85",
+   "source": "GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive.org item correctedreporto00cali): \"Nicasio, part of … H. W. Halleck … 30,848.85 … Patented November 1, 1861\". Halleck's part is drawn as two map pieces (9,913 and 20,480 acres); this row is one of them.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-nicasio-1",
+   "name": "rancho-nicasio-1",
+   "field": "name",
+   "was": "Nicasio (Helleck)",
+   "now": "Nicasio (Halleck)",
+   "source": "Spelling: \"H. W. Halleck\" (GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45); Henry W. Halleck in Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264241)).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-nicasio-2",
+   "name": "rancho-nicasio-2",
+   "field": "patent acres",
+   "was": "(blank)",
+   "now": "30,848.85",
+   "source": "GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 11 (archive.org item correctedreporto00cali): \"Nicasio, part of … H. W. Halleck … 30,848.85 … Patented November 1, 1861\". Halleck's part is drawn as two map pieces (9,913 and 20,480 acres); this row is one of them.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-nicasio-2",
+   "name": "rancho-nicasio-2",
+   "field": "name",
+   "was": "Nicasio (Helleck)",
+   "now": "Nicasio (Halleck)",
+   "source": "Spelling: \"H. W. Halleck\" (GLO Annual Report FY1881, table H H, p. 541 (archive.org item annualreportofco00unse_45); Henry W. Halleck in Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264241)).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "name": "rancho-san-joaquin",
+   "field": "duplicate row",
+   "was": "separate grant",
+   "now": "duplicate of rancho-san-joaquin-2 (SD 178): one claim under two case numbers",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266037): case 3 ND, \"San Joaquín (also called Rosa Morada) … Cruz Cervantes, Claimant … the Supreme Court reversed the decision of the Northern District and remanded the case to the Southern District … Associated Case Numbers: … 3 ND, 178 SD, GLO 232\". The patent (7,424.69, Jan. 6, 1874) is the same on both rows. Merge in v1.1.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "name": "rancho-san-joaquin",
+   "field": "grantee",
+   "was": "G. C. Yount",
+   "now": "Cruz Cervantes",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266037): \"Granted by Gutierrez Apl. 1, 1836, to Cruz Cervantes; 2 leagues\"; the SD 178 row and Hoffman (1862) also give C. Cervantes.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "name": "rancho-san-joaquin",
+   "field": "leagues",
+   "was": "1",
+   "now": "2",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266037): \"2 leagues, by name\".",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-ana-chino",
+   "name": "rancho-santa-ana-chino",
+   "field": "name",
+   "was": "Santa Ana Del Chino (Addition To)",
+   "now": "Santa Ana del Chino",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267530): case 182 SD, granted by Alvarado Mar. 26, 1841, to Antonio Maria Lugo, 5 leagues; \"Patent issued … Feb. 15, 1869, for 22,234.20 acres … No. 477 General Land Office map\". The addition is case 335 SD (row u-4). GLO Annual Report FY1881, table H H, p. 546 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 17 (archive.org item correctedreporto00cali) agree.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-ana-chino",
+   "name": "rancho-santa-ana-chino",
+   "field": "glo patent no",
+   "was": "478",
+   "now": "477",
+   "source": "The same sources: map no. 477 is Santa Ana del Chino (22,234.20); no. 478 is the addition (13,366.16).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "u-4",
+   "name": "u-4",
+   "field": "patent",
+   "was": "(blank)",
+   "now": "Maria Merced Williams and Francisca Williams de Carlisle; Apr. 29, 1869; 13,366.16 acres",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268958): case 335 SD, \"Patent issued to Maria Merced Williams and Francisca Williams de Carlisle Apl. 29, 1869 for 13,366.16 acres … No. 478 General Land Office map\"; GLO Annual Report FY1881, table H H, p. 546 (archive.org item annualreportofco00unse_45) and Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 17 (archive.org item correctedreporto00cali) give 13,366.16.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-shoquel-augmentation",
+   "name": "rancho-shoquel-augmentation",
+   "field": "leagues",
+   "was": "1",
+   "now": "about 7",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264180): \"Soquel in fee and augmentation of about 7 leagues\"; the patent (32,702.41 acres) is about 7.4 leagues.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-ballona",
+   "name": "rancho-ballona",
+   "field": "leagues",
+   "was": "1",
+   "now": "about 3",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264493): \"7,835 by 9,800 by 7,300 by 7,800 varas or about 3 leagues\"; the patent (13,919.90 acres) is about 3.1 leagues.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-escorpion",
+   "name": "rancho-escorpion",
+   "field": "leagues",
+   "was": "1.5",
+   "now": "0.5",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267524): \"Granted by Pico Aug. 7, 1845, to Urbano, Odon, and Manuel et al, Indians, 0.5 league\"; the patent (1,109.65 acres) is smaller still.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-azusa",
+   "name": "rancho-azusa",
+   "field": "leagues",
+   "was": "3",
+   "now": "1",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265862): \"Granted by Jimeno Nov. 8, 1841, to Luis Arenas; 1 league, by name\"; the patent (4,431.47 acres) is 1 league.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-corral-piedra",
+   "name": "rancho-corral-piedra",
+   "field": "leagues",
+   "was": "2",
+   "now": "7 (2, and an extension of 5 in 1846)",
+   "source": "Bowman, Index of the Spanish-Mexican private land grant records, as quoted in the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266082): \"Granted (1) by Alvarado … 1841, 2 leagues, and (2) by Pico May 28, 1846, with an augmentation, about 5 leagues\"; Hoffman (1862): \"with an extension of 5, granted May 28th, 1846, by Pio Pico\". The patent (30,911.20 acres) is about 7 leagues.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "mission-vieja-purisima",
+   "name": "mission-vieja-purisima",
+   "field": "acres",
+   "was": "4443",
+   "now": "4,413.60",
+   "source": "GLO Annual Report FY1881, table H H, p. 540 (archive.org item annualreportofco00unse_45): \"Mission Vieja de la Purissima … J. & J. A. Carrillo … Patented November 7, 1873 … 4,413.60\"; Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 10 (archive.org item correctedreporto00cali): \"Mission Vieja de la Purisima … J. & J. Carillo … 4,413.60 … Patented November 7, 1873\". The register's own patent_acres is 4,413.60. On 475 of 483 patented rows the acres field equals the patent area.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "mission-san-fernando",
+   "name": "mission-san-fernando",
+   "field": "acres",
+   "was": "121619",
+   "now": "116,858.46",
+   "source": "GLO Annual Report FY1881, table H H, p. 539 (archive.org item annualreportofco00unse_45): \"Mission (ex) San Fernando … E. de Celis … Patented January 8, 1873 … 116,858.46\"; Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 10 (archive.org item correctedreporto00cali): \"Mission (Ex) San Fernando … E. de Celis … 116,858.46\". The register's own patent_acres is 116,858.46. On 475 of 483 patented rows the acres field equals the patent area.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "u-67",
+   "name": "u-67",
+   "field": "acres",
+   "was": "48556",
+   "now": "47,323.08",
+   "source": "GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands … City of San Diego … Patented April 10, 1874 … 47,323.08\"; Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 15 (archive.org item correctedreporto00cali): \"San Diego, pueblo land … City of San Diego … 47,323.08 … Patented April 10, 1874\". The register's own patent_acres is 47,323.08. On 475 of 483 patented rows the acres field equals the patent area.",
+   "date": "2026-12-21"
   }
  ]
 }

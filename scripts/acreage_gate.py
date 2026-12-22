@@ -86,7 +86,18 @@ def leagues(s):
 
 def main(reg_path, map_path):
     polys = map_polygons(map_path)
-    disclosed = {e["id"] for e in json.load(open("data/errata.json", encoding="utf-8"))["entries"]}
+    # 2026-12-21: a row counts as disclosed only if an erratum touches a field these tests
+    # look at. Before, ANY erratum (a grantee spelling, a grant year) silenced an acreage flag.
+    RELEVANT = ("acre", "league", "patent", "duplicate", "name")
+    disclosed = {e["id"] for e in json.load(open("data/errata.json", encoding="utf-8"))["entries"]
+                 if any(k in e["field"].lower() for k in RELEVANT)}
+    # Rows that fail a test but were checked and found right (each with its reason and source),
+    # e.g. a 1-league grant later patented for far more. Kept in audit/gate-accepted.json.
+    try:
+        accepted = json.load(open("audit/gate-accepted.json", encoding="utf-8"))["rows"]
+    except FileNotFoundError:
+        accepted = {}
+    disclosed |= set(accepted)
     new = 0
     for x in rows(reg_path):
         a, pa, L = num(x.get("acres")), num(x.get("patent_acres")), leagues(x.get("leagues"))

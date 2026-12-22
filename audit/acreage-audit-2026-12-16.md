@@ -44,15 +44,45 @@ The digit slips (for example 43,834.27 for 48,834.27) are in the patent fields, 
 ## Prevention
 `scripts/acreage_gate.py` runs four sanity tests: format, map ratio, leagues ratio, and acres against patent acres. It exits 1 for any flagged row that is not yet disclosed in data/errata.json. **Run it on the v1.1 candidate before cutting the release.**
 
-## Open: rulings needed (gate output, 26 rows)
-1. **Patent data on the wrong row:**
-   - San José (SD 122) and San José Addition (SD 128): the patent number, date and acreage sit on the opposite rows from the names and polygons (SG 1886 p. 15: map 458 "San José" 22,340.41; map 457 "San José, addition to" 4,430.64). Settle which case number is which from the case files.
-   - Santa Ana del Chino (SD 182) is named "(Addition To)" but carries the main grant's patent (22,234.20, Feb. 15, 1869; map 477). The addition (13,366.16, Apr. 29, 1869; map 478) is row u-4 (SD 335), which has no acreage. Added 2026-12-21.
-   - Rincón de los Carneros (ND 365) carries Edward Wilson's Entre Napa part (335.28, patented 1881). The table's "Rincon de los Carneros" is Julius Martin, 2,557.68, patented April 3, 1858, and the map polygon measures 2,550 (SG 1886 p. 7).
-2. **Shared case:** the four Nicasio features (ND 392) each carry 30,848. SG 1886 p. 11 lists four parts: 9,478.82, 8,695.27, 7,598.10 and 30,848.85 (Halleck).
-3. **San Joaquín ND 003** carries the same 7,424.69 as SD 178 (Cervantes, SG 1886 p. 15).
-4. **acres ≠ patent_acres, with SG 1886 supporting the patent figure:** Mallacomes (280 vs 2,559.94), Peñasquitos (13,316 vs 8,486.01), Rincón de los Esteros (2,000 vs 2,308.17), Cañada de Guadalupe (700 vs 942.93), Potrero Chico (100 vs 83.46). Whether `acres` is meant to equal the patent area is a definition question.
-5. **Polygons on the wrong feature (map, not register):**
-   - The San Francisquito pair (SD 247 ↔ ND 206) and the San Joaquín pair (SD 185 ↔ SD 178) appear swapped.
-   - These also need checking: Tucho, Paso de Bartolo, New Helvetia, San José.
-6. **Leagues field:** Shoquel Augmentation, Muscupiabe, Corral de Piedra, Ballona, Nogales, Escorpión, Azusa and Alcatraz carry league counts that do not fit their acreage.
+## Rulings (2026-12-21): the 26 open rows settled
+
+Each ruling rests on the Bancroft Library's catalogue record for the land-case file, which quotes Bowman's *Index of the Spanish-Mexican private land grant records*, plus the two government tables where they apply. All are disclosed in data/errata.json (189 entries) and staged for v1.1.
+
+1. **acres ≠ patent_acres.** On 475 of 483 patented rows `acres` equals the patent area, so `acres` is the patent area.
+   - Where they differed, the register held the **claimed** area or an 1858 survey: Mallacomes (claim 280), Cañada de Guadalupe (claim 700), Rincón de los Esteros/White (claim 2,000), Potrero Chico (1858 survey 100.07).
+   - Peñasquitos held 13,316.
+   - Mission Vieja de la Purísima, ex-Mission San Fernando and the San Diego pueblo lands also differed.
+   - All 8 now follow the patent: Bowman, plus both tables where the patent predates 1886.
+2. **San José (SD 122, SD 128).** The Bancroft case records tie SD 122 to GLO 457 (the addition, 4,430.64) and SD 128 to GLO 458 (San José, 22,340.41).
+   - The patent data were right; the **names** were swapped, and so were the map polygons, because they had been joined by name.
+   - Names corrected (errata). Polygons swapped in the maps data and in `ranchos-data.js`.
+3. **Rincón de los Carneros (ND 365)** is Edward Wilson's claim to part of Carneros (Entre Napa), and its patent (335.28, Apr. 8, 1881, map 74) is right.
+   - The name belonged to Julius Martin's part (2,557.68, Apr. 3, 1858), which has no row of its own. Renamed, with map no. 74 added.
+   - ⚠ The map polygon (2,550 acres) is Martin's tract. It stays until Martin's part is added as a row.
+4. **Nicasio (ND 392).** Both tables list four patented parts: Black 9,478.82, Buckelew 8,695.27, Frink & Reynolds 7,598.10 and Halleck 30,848.85.
+   - Each part row now carries its own area; Halleck's part is drawn as two map pieces.
+   - Spellings corrected (Niscasio → Nicasio, Helleck → Halleck).
+   - The whole grant was 16 leagues, not 30,848 acres.
+5. **San Joaquín ND 003** is the same claim as SD 178 (Cruz Cervantes; the case was remanded from the Northern to the Southern District; Bancroft record: "3 ND, 178 SD, GLO 232").
+   - Marked as a duplicate row to merge in v1.1; grantee and leagues corrected.
+   - ⚠ Its map polygon (1,167 acres, Orange County) is not Cervantes's land; the area matches the Potreros de San Juan Capistrano (1,167.74). Held.
+6. **Santa Ana del Chino.** SD 182 is the main grant (22,234.20, map 477), not the addition: renamed, map number corrected. The addition (SD 335, row u-4) gets its patent (13,366.16, Apr. 29, 1869).
+7. **Polygons swapped between pairs.** Each shape's area matches the partner's patent within 3% and lies in the partner's county:
+   - San Francisquito (SD 247 Monterey ↔ ND 206 Santa Clara);
+   - San Joaquín (SD 185 Orange Co. ↔ SD 178 San Benito);
+   - San José (above).
+   - Swapped, with their coordinates and county text, in `california-history-maps/data/ranchos-experimental.json` and `ranchos-data.js`.
+8. **Leagues.** These five follow Bowman; the patent area corroborates each, and Hoffman (1862) also corroborates Corral de Piedra:
+   - Shoquel Augmentation about 7;
+   - Ballona about 3;
+   - Escorpión 0.5;
+   - Azusa (Dalton) 1;
+   - Corral de Piedra 7 (2, plus an extension of 5 in 1846).
+9. **Register right, gate accepted** (`audit/gate-accepted.json`, with reasons):
+   - Muscupiabe (a 1-league grant patented for 30,144.88);
+   - Nogales (1 league, patented 1,003.67);
+   - Alcatraz (the Limantour claim: islands of 365.76 acres plus a league at Tiburón).
+
+**Still open, held on purpose:** the map shapes of Tucho (630 vs 112.83), Paso de Bartolo (1,467 vs 8,991) and New Helvetia (12,645 vs 48,839). None is a swap, and settling them needs a GIS reference. The gate flags only these three.
+
+**Gate fix (2026-12-21):** `acreage_gate.py` used to treat a row as disclosed if it had *any* erratum, so a grantee correction could hide an acreage flag. It now counts only errata on acreage, leagues, patent, name or duplicate fields, plus the accepted list.

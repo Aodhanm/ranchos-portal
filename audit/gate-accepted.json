@@ -1,0 +1,27 @@
+{
+ "note": "Rows that fail an acreage_gate test but were checked against a source and found right. The gate treats them as disclosed. Add a row only with its reason and source.",
+ "rows": {
+  "rancho-muscupiabe": {
+   "tests": [
+    "T3 leagues"
+   ],
+   "reason": "Granted as 1 league but patented for 30,144.88 acres. Bowman (Bancroft catalogue record 268908 for case 281 SD): 'Granted by Micheltorena Apl. 29, 1843, to Michael White; 1 league, by diseño and description … Patent issued … for 30,144.88 acres'. Both figures are right; the patent far exceeds the grant.",
+   "checked": "2026-12-21"
+  },
+  "rancho-nogales": {
+   "tests": [
+    "T3 leagues"
+   ],
+   "reason": "Granted as 1 league, patented for 1,003.67 acres (case 88 SD; Bowman via Bancroft record for SD 088: '1 league, by name … Patent issued … June 29, 1882, for 1,003.67 acres'). Both figures are right.",
+   "checked": "2026-12-21"
+  },
+  "rancho-alcatraz": {
+   "tests": [
+    "T1 format",
+    "T3 leagues"
+   ],
+   "reason": "The Limantour claim (case 429 ND): '3 islands totaling 365.76 acres … and 1 league at Punta del Tiburon'; rejected for fraud, never patented (Bowman via Bancroft record for ND 429). The 365 acres and the 1 league describe different parts of the claim.",
+   "checked": "2026-12-21"
+  }
+ }
+}
