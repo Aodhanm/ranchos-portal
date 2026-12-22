@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 189,
+ "count": 283,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -1135,6 +1135,570 @@
    "field": "acres",
    "from": "48556",
    "to_note": "47,323.08 (GLO FY1881 table H H and SG 1886 agree; acres follows the patent area as on 475 of 483 rows). Added 2026-12-21."
+  },
+  {
+   "id": "rancho-agua-caliente-1",
+   "field": "year",
+   "from": "1836",
+   "to_note": "1840 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-animas",
+   "field": "year",
+   "from": "1803",
+   "to_note": "1802 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-arroyo-chico",
+   "field": "grantee",
+   "from": "John Bidwell",
+   "to_note": "William Dickey (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-arroyo-seco-1",
+   "field": "year",
+   "from": "1841",
+   "to_note": "1840 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "field": "grantee",
+   "from": "John B. R. Cooper",
+   "to_note": "Jose Joaquin de la Torre (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-brea",
+   "field": "governor",
+   "from": "Echeandía",
+   "to_note": "Jose Antonio Carrillo, alcalde (grantor_office column in v1.1). From audit/grantor-office.json; disclosed 2026-12-21."
+  },
+  {
+   "id": "rancho-cachil-dehe-rancheria",
+   "field": "grantee",
+   "from": "Thomas O. Larkin and John S. Missroon",
+   "to_note": "Manuel Jimeno (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-cachil-dehe-rancheria",
+   "field": "name",
+   "from": "Cachil Dehe Rancheria",
+   "to_note": "Jimeno Rancho (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-canada-guadalupe",
+   "field": "grantee",
+   "from": "Robert E. Eaton",
+   "to_note": "Jacob P. Leese (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-canada-osos-pecho-islay",
+   "field": "grantee",
+   "from": "Victor Linares",
+   "to_note": "James Scott and John Wilson (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-canada-pala",
+   "field": "governor",
+   "from": "Alvarado",
+   "to_note": "Jose Castro, prefect (grantor_office column in v1.1). From audit/grantor-office.json; disclosed 2026-12-21."
+  },
+  {
+   "id": "rancho-canada-pinos-college",
+   "field": "grantee",
+   "from": "Bishop S. Alemany",
+   "to_note": "Bishop Francisco Garcia Diego (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-canada-san-miguelito",
+   "field": "grantee",
+   "from": "Juana Tico de Rodríguez",
+   "to_note": "Ramon Rodriguez (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-carbonera",
+   "field": "year",
+   "from": "1839",
+   "to_note": "1838 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-chualar",
+   "field": "grantee",
+   "from": "Mariano Malarin",
+   "to_note": "Juan Malarin (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-cienegas",
+   "field": "year",
+   "from": "1843",
+   "to_note": "1822 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-conejo",
+   "field": "year",
+   "from": "1803",
+   "to_note": "1822 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-corte-madera-novato",
+   "field": "governor",
+   "from": "Alvarado",
+   "to_note": "Manuel Jimeno (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-coyotes",
+   "field": "grantee",
+   "from": "Manuel Nieto",
+   "to_note": "Juan Jose Nieto (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-estero-americano",
+   "field": "governor",
+   "from": "Alvarado",
+   "to_note": "Manuel Jimeno, acting governor (grantor_office column in v1.1). From audit/grantor-office.json; disclosed 2026-12-21."
+  },
+  {
+   "id": "rancho-estero-americano",
+   "field": "grantee",
+   "from": "Jasper O'Farrell",
+   "to_note": "Edward Manuel McIntosh (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-fernandez",
+   "field": "grantee",
+   "from": "Dionisio Z. Fernandez, Máximo Z. Fernandez, Josiah Belden, and William R. Basham",
+   "to_note": "Maximo Zenon Fernandez and Dionisio Zenon Fernandez only (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-gatos-santa-rita",
+   "field": "grantee",
+   "from": "Fermin Espinoza de Perez",
+   "to_note": "Jose Trinidad Espinosa (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-guadalupe-llanitos-correos",
+   "field": "grantee",
+   "from": "Mariano Malarin",
+   "to_note": "Juan Malarin (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-guajome",
+   "field": "grantee",
+   "from": "Andrés, Solmé and Catarina",
+   "to_note": "Andres and Jose Manuel (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-huecos",
+   "field": "grantee",
+   "from": "John Roland and J. L. Hornsby",
+   "to_note": "Luis Arenas and Juan Roland (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-jesus-maria",
+   "field": "grantee",
+   "from": "Luis T. Burton and José Carrillo",
+   "to_note": "Lucas Olivera (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-laguna-2",
+   "field": "grantee",
+   "from": "Miguel Abila",
+   "to_note": "Octaviano Gutierrez (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-llano-buena-vista",
+   "field": "governor",
+   "from": "a Spanish governor",
+   "to_note": "Luis Antonio Arguello (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-lomerias-muertas",
+   "field": "grantee",
+   "from": "José M. Sanchez and, on his death, Vicente Sanchez",
+   "to_note": "Jose Antonio Castro (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-mallacomes-moristul",
+   "field": "year",
+   "from": "1841",
+   "to_note": "1843 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-molinos",
+   "field": "governor",
+   "from": "Jose Figueroa",
+   "to_note": "Jose Figueroa; Nicolas Gutierrez, governor; acting governor (grantor_office column in v1.1). From audit/grantor-office.json; disclosed 2026-12-21."
+  },
+  {
+   "id": "rancho-nogales",
+   "field": "year",
+   "from": "1838",
+   "to_note": "1840 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-not-determined",
+   "field": "grantee",
+   "from": "James Enright",
+   "to_note": "Francisco Garcia (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-nuestra-senora-refugio",
+   "field": "governor",
+   "from": "a Spanish governor",
+   "to_note": "Jose Figueroa (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-nuestra-senora-refugio",
+   "field": "year",
+   "from": "1794",
+   "to_note": "1834 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-petaluma",
+   "field": "era",
+   "from": "figueroa",
+   "to_note": "micheltorena (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-petaluma",
+   "field": "governor",
+   "from": "Figueroa",
+   "to_note": "Micheltorena, governor (grantor_office column in v1.1). From audit/grantor-office.json; disclosed 2026-12-21."
+  },
+  {
+   "id": "rancho-petaluma",
+   "field": "year",
+   "from": "1834",
+   "to_note": "1843 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-pinole",
+   "field": "grantee",
+   "from": "María Antonia Martínez de Richardson",
+   "to_note": "Ignacio Martinez (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-positas",
+   "field": "grantee",
+   "from": "Salvio Pacheco",
+   "to_note": "Jose Noriega and Robert Livermore (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "year",
+   "from": "1838",
+   "to_note": "1842 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-pulgas",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "interim (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-pulgas",
+   "field": "governor",
+   "from": "a Spanish governor",
+   "to_note": "Jose Castro, acting governor (grantor_office column in v1.1). From audit/grantor-office.json; disclosed 2026-12-21."
+  },
+  {
+   "id": "rancho-pulgas",
+   "field": "year",
+   "from": "1820",
+   "to_note": "1835 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-punta-pinos",
+   "field": "year",
+   "from": "1844",
+   "to_note": "1833 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "field": "grantee",
+   "from": "James Richard Berry",
+   "to_note": "Jose Francisco Snook (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "field": "year",
+   "from": "1836",
+   "to_note": "1839 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-putas",
+   "field": "grantee",
+   "from": "María Anastasia Higuera de Berreyesa",
+   "to_note": "Jose de Jesus Berreyesa and Sisto Berreyesa (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-rincon-esteros",
+   "field": "grantee",
+   "from": "Francisco Berreyesa",
+   "to_note": "Ygnacio Alviso (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-rincon-esteros-2",
+   "field": "grantee",
+   "from": "Ellen E. White",
+   "to_note": "Ygnacio Alviso (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-rio-putos",
+   "field": "grantee",
+   "from": "Francisco Guerrero",
+   "to_note": "Guillermo Wolfskill (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-antonio-1",
+   "field": "grantee",
+   "from": "Ignacio Peralta",
+   "to_note": "Luis Maria Peralta (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-antonio-5",
+   "field": "grantee",
+   "from": "Vicente and Domingo Peralta",
+   "to_note": "Luis Peralta (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-jacinto-nuevo-potrero",
+   "field": "grantee",
+   "from": "T. W. Sutherland, guardian",
+   "to_note": "Miguel de Pedrorena (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-jose-addition",
+   "field": "year",
+   "from": "1837",
+   "to_note": "1840 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-jose-buenos-ayres",
+   "field": "governor",
+   "from": "Alvarado",
+   "to_note": "Manuel Micheltorena (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-jose-buenos-ayres",
+   "field": "grantee",
+   "from": "Antonio del Valle",
+   "to_note": "Maximo Alanis (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-julian",
+   "field": "grantee",
+   "from": "George Rock",
+   "to_note": "Jose de la Guerra y Noriega (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-lorenzo",
+   "field": "grantee",
+   "from": "Barbara Soto",
+   "to_note": "Francisco Soto (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-lorenzo",
+   "field": "year",
+   "from": "1841",
+   "to_note": "1842 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-lorenzo-2",
+   "field": "governor",
+   "from": "Alvarado",
+   "to_note": "Manuel Micheltorena (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-lorenzo-2",
+   "field": "year",
+   "from": "1841",
+   "to_note": "1843 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-miguel-1",
+   "field": "grantee",
+   "from": "P. Apis",
+   "to_note": "Raimundo Olivas and Felipe Lorenzana (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-miguelito-1",
+   "field": "year",
+   "from": "1839",
+   "to_note": "1841 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-ramon",
+   "field": "grantee",
+   "from": "José Domingo Peralta",
+   "to_note": "Bartolome Pacheco and Mariano Castro (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-ramon-norris",
+   "field": "year",
+   "from": "1835",
+   "to_note": "1834 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-simeon",
+   "field": "grantee",
+   "from": "José Miguel Gomez",
+   "to_note": "Jose Ramon Estrada (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-vicente",
+   "field": "grantee",
+   "from": "María Z. Berreyesa",
+   "to_note": "Jose Reyes Berreyesa (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-vicente-1",
+   "field": "grantee",
+   "from": "Concepción Munras",
+   "to_note": "Francisco Maria Soto (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-ysidro",
+   "field": "grantee",
+   "from": "Quintin Ortega",
+   "to_note": "Maria Clara Ortega (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "field": "governor",
+   "from": "Figueroa",
+   "to_note": "Pío Pico (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "field": "year",
+   "from": "1834",
+   "to_note": "1846 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-santa-margarita",
+   "field": "governor",
+   "from": "Alvarado",
+   "to_note": "Manuel Jimeno, acting governor (grantor_office column in v1.1). From audit/grantor-office.json; disclosed 2026-12-21."
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "field": "governor",
+   "from": "Micheltorena",
+   "to_note": "Juan B. Alvarado (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "field": "year",
+   "from": "1843",
+   "to_note": "1840 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-santa-rosa-1",
+   "field": "governor",
+   "from": "Alvarado",
+   "to_note": "Manuel Jimeno, acting governor (grantor_office column in v1.1). From audit/grantor-office.json; disclosed 2026-12-21."
+  },
+  {
+   "id": "rancho-santa-rosa-1",
+   "field": "grantee",
+   "from": "Maria Jesus Olivera de Cota",
+   "to_note": "Francisco Cota (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-santa-rosa-island",
+   "field": "governor",
+   "from": "Alvarado; Micheltorena",
+   "to_note": "Manuel Micheltorena (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-santa-rosa-island",
+   "field": "grantee",
+   "from": "Manuela Carrillo de Jones",
+   "to_note": "Jose Antonio Carrillo and Carlos Carrillo (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-santa-teresa",
+   "field": "grantee",
+   "from": "Agustín Bernal",
+   "to_note": "Joaquin Bernal (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-santiago-santa-ana",
+   "field": "grantee",
+   "from": "Bernardo, Teodoro and Ramón Yorba",
+   "to_note": "Antonio Yorba and Juan Pablo Peralta (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-soulajule",
+   "field": "grantee",
+   "from": "George Cornwell",
+   "to_note": "Jose Ramon Mesa (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-soulajule-1",
+   "field": "grantee",
+   "from": "Luis D. Watkins",
+   "to_note": "Jose Ramon Mesa (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-temascal",
+   "field": "grantee",
+   "from": "Manuel Anguisola",
+   "to_note": "Francisco Lopez and Jose Arellanes (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-tomales-baulines-1",
+   "field": "grantee",
+   "from": "Bethuel Phelps",
+   "to_note": "James Richard Berry (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-topanga-malibu-sequit",
+   "field": "grantee",
+   "from": "Leon V. Prudhomme",
+   "to_note": "Jose Bartolome Tapia (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-tularcitos",
+   "field": "grantee",
+   "from": "The",
+   "to_note": "Jose Higuera (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-yajome",
+   "field": "grantee",
+   "from": "Tomaso A. Rodriguez",
+   "to_note": "Damaso Antonio Rodriguez (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-zayanta",
+   "field": "grantee",
+   "from": "Isaac Graham and William Ware",
+   "to_note": "Joseph L. Majors (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-zayanta",
+   "field": "year",
+   "from": "1834",
+   "to_note": "1841 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "u-6",
+   "field": "land_case",
+   "from": "",
+   "to_note": "SD 218 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "u-77",
+   "field": "land_case",
+   "from": "",
+   "to_note": "ND 381 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "u-77",
+   "field": "outcome",
+   "from": "",
+   "to_note": "Rejected (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
   }
  ]
 }

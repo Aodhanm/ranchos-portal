@@ -12,10 +12,10 @@
 ## Checks run on the candidate
 - `scripts/acreage_gate.py`: every acreage, leagues and patent correction passes. Rows checked and found right are listed with sources in `audit/gate-accepted.json`. Three rows are still flagged: **Tucho, Paso de Bartolo and New Helvetia.** In each case the map polygon does not match the patent. That is a map problem, not a register value, and settling it needs a GIS reference.
 
-## Before cutting v1.1 (Aodhan's decisions)
-1. **86 value corrections are not yet on the errata page** (`UNDISCLOSED-CORRECTIONS.json`): grantee 50, year 22, governor 8, era 2, land_case 2, name 1, outcome 1. They come from the September blind audit and case-file census, and each carries its evidence. Under the errata policy, either post them to the errata page first or drop them from v1.1.
-2. **Cañada del Hambre y las Bolsas (both rows), grant year.** The September case-file reading gives the grant decree as 14 Dec 1841, with a provisional decree of 8 May 1842 (grant translation, stamped p. 30). The errata page follows Hoffman, "granted May 18th, 1842". The candidate follows the errata page (1842), so the release matches what is published. The case file can settle it.
-3. **16 September corrections are deferred** because their text is prose, not a value (listed in `CHANGES.json` → `deferred_for_a_human`).
+## Settled before cutting (2026-12-21)
+1. **All value corrections are now on the errata page** (283 entries). The 86 September case-file corrections, plus 8 grantor-office governor changes, were posted on 2026-12-21 with their case-file evidence. Apart from the new `scotus_cite` column, every value v1.1 changes is disclosed.
+2. **Cañada del Hambre y las Bolsas, grant year: 1842.** Bowman's index (Bancroft catalogue record 256637): "Granted by Alvarado provisionally in 1838 and on May 8, 1842, to Teodora Soto". This agrees with the expediente decree of 8 May 1842 and with Hoffman. The 14 Dec 1841 date in the grant translation is the outlier, and v1.0's 1838 was the provisional grant.
+3. **16 September corrections stay deferred** because their text is prose, not a value (`CHANGES.json` → `deferred_for_a_human`). They are not in v1.1.
 
 ## To cut the release (Aodhan)
 Copy `audit/v1.1-candidate/ranchos-register.{csv,json}` over `data/`, bump the version in `CITATION.cff` and the README, upload to Zenodo as a new version of DOI 10.5281/zenodo.22185500, and update the errata page so it says the corrections are applied in v1.1.

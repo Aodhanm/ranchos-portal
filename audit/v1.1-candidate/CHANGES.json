@@ -2522,17 +2522,42 @@
    "in_v11_staged": false,
    "in_errata": false,
    "reason": "no unambiguous replacement value"
+  },
+  {
+   "id": "rancho-petaluma",
+   "field": "era",
+   "correction": "micheltorena",
+   "reason": "errata entry is not a clean value: unknown field"
+  },
+  {
+   "id": "rancho-pulgas",
+   "field": "era",
+   "correction": "interim",
+   "reason": "errata entry is not a clean value: unknown field"
+  },
+  {
+   "id": "u-6",
+   "field": "land case",
+   "correction": "SD 218",
+   "reason": "errata entry is not a clean value: unknown field"
+  },
+  {
+   "id": "u-77",
+   "field": "land case",
+   "correction": "ND 381",
+   "reason": "errata entry is not a clean value: unknown field"
   }
  ],
  "tally": {
   "applied": 171,
   "errata: applied": 162,
-  "errata: already so": 50,
+  "errata: already so": 140,
   "scotus citation added": 27,
   "errata: overrides an earlier staged value": 21,
   "deferred: correction is prose, not a value": 16,
   "grantor office recorded": 14,
   "dependent field change": 4,
+  "errata: deferred (unknown field)": 4,
   "scotus citation added, page corrected against the reports": 2
  }
 }

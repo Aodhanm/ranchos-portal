@@ -1703,6 +1703,852 @@
    "now": "47,323.08",
    "source": "GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands … City of San Diego … Patented April 10, 1874 … 47,323.08\"; Corrected Report of Spanish and Mexican Grants in California, complete to February 25, 1886, p. 15 (archive.org item correctedreporto00cali): \"San Diego, pueblo land … City of San Diego … 47,323.08 … Patented April 10, 1874\". The register's own patent_acres is 47,323.08. On 475 of 483 patented rows the acres field equals the patent area.",
    "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-agua-caliente-1",
+   "name": "rancho-agua-caliente-1",
+   "field": "grant year",
+   "was": "1836",
+   "now": "1840",
+   "source": "Bancroft land case file ND 153: District Court decree (transcript p150, PDF p159): '...being the same land which was granted to Lazaro Pena by Governor Alvarado; reference being had for a more particular description, to the Petition of Lazaro Pena, dated 14th October 1839, the decree of concession by Governor Alvarado, dated 13th July 1840, the Map in the Expediente, and the Approval of the Departmental Assembly.' Alvarado deposition (transcript p142, PDF p151, sworn 28 May 1859): 'I did make a grant to the said Pena for the lands known by the na …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-animas",
+   "name": "rancho-animas",
+   "field": "grant year",
+   "was": "1803",
+   "now": "1802",
+   "source": "Bancroft land case file ND 136: The file dates the viceregal concession to 1802, not 1803. Exhibit B (sworn translation of the expediente), caption at PDF p76 (transcript p72): 'Rancho de las Las Animas granted under the name of Sitio de La Brea to Mariano de Castro, 1802'. Translated summary of the expediente, PDF p78 (transcript p74): 'On the 5th day of July of 1802 Mariano Castro who was in Mexico presented to the Viceroy a petition praying for the tract of La Brea which was referred to the Royal Tribunal of accounts ... …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-arroyo-chico",
+   "name": "rancho-arroyo-chico",
+   "field": "grantee",
+   "was": "John Bidwell",
+   "now": "William Dickey",
+   "source": "Bancroft land case file ND 038: THE REGISTER RECORDS THE U.S.-ERA CLAIMANT, NOT THE MEXICAN GRANTEE. The grant decree (PDF p14, PAGE 9) declares 'á D. Guillermo Dickey mejicano por naturalizacion dueño en propiedad de un parage situado en el Rio de Sacramento'; the title itself (PDF p15, PAGE 10) recites 'Por cuanto D. Guillermo Dickey mejicano por naturalizacion ha pretendido para su beneficio personal y el de su familia cinco sitios de ganado mayor, entre las margenes del Rio Sacramento ... he venido en concederle provisionalmente dho. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-arroyo-seco-1",
+   "name": "rancho-arroyo-seco-1",
+   "field": "grant year",
+   "was": "1841",
+   "now": "1840",
+   "source": "Bancroft land case file ND 199: THE GRANT IS 1840, NOT 1841; HOFFMAN AGREES WITH THE CASE FILE AGAINST THE REGISTER. (1) The expediente is headed 'Año de 1840' (PDF p24, PAGE 20). (2) The concession decree (PDF p26, PAGE 22): 'Monterey Mayo 6 de 1840. Vista el informe que antecede de la prefectura del primer distrito con todo lo demas que se ha tenido presente respecto á la solicitud de Dn. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "name": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "field": "grantee",
+   "was": "John B. R. Cooper",
+   "now": "Jose Joaquin de la Torre",
+   "source": "Bancroft land case file SD 007: Original grantee = Jose Joaquin de la Torre, 'Cadete de la Compania de Caballeria de este Imperial Presidio de Monterey' (petition + Sola's decree, transcript p9-11, PDF p13-15). John B. R. Cooper was the PURCHASER: de la Torre sold him the rancho by escritura of Oct 2, 1829 before alcalde Jose Tiburcio Castro (transcript p12-15, PDF p16-19), and Cooper acquired Milligan's half from executor Hartnell Aug 21, 1834 (transcript p16-17, PDF p20-21). Hoffman's 'F. Tico' is also wrong.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-brea",
+   "name": "rancho-brea",
+   "field": "granting governor",
+   "was": "Echeandía",
+   "now": "Jose Antonio Carrillo (alcalde)",
+   "source": "Bancroft land case file SD 287: Carrillo's own deposition identifies his genuine signature on the permission to occupy dated 8 April 1828 and states the office he then held. Bancroft's Pioneer Register has him alcalde of Los Angeles across 1827 and 1828, and his narrative shows 'Alcalde Carrillo of Los Angeles' acting in documents of June to August 1828. Hoffman's appendix independently prints the grantor as 'Jose Antonio Carrillo'. … Office as stated: \"I was at the time First Alcalde and Judge of the First Instance... I was President of the Ayuntamiento\" (Carrillo deposition, transcript pp.9-10)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-cachil-dehe-rancheria",
+   "name": "rancho-cachil-dehe-rancheria",
+   "field": "grantee",
+   "was": "Thomas O. Larkin and John S. Missroon",
+   "now": "Manuel Jimeno",
+   "source": "Bancroft land case file ND 023: The grantee was Don Manuel Jimeno, not the claimants. Grant translation, PDF p30 (case p24): 'Whereas Don Manuel Jimeno has petitioned for his personal benefit for the tract of land which is unoccupied between the Ranch which has been granted to the children of Don Tomas O. Larkin, the River Sacramento ... I have just granted to him the said land'. Expediente decree PDF p25 (case p19): 'declaro a D. Manuel Jimeno dueño de once sitios de ganado mayor'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-cachil-dehe-rancheria",
+   "name": "rancho-cachil-dehe-rancheria",
+   "field": "name",
+   "was": "Cachil Dehe Rancheria",
+   "now": "Jimeno Rancho",
+   "source": "Bancroft land case file ND 023: The file never uses 'Cachil Dehe'. PDF p1 red label: 'CASE No. 23 / NORTHERN DISTRICT / JIMENO RANCHO GRANT / THOMAS O. LARKIN ET AL CLAIMANT'. Transcript title page (PDF p5): 'for the place named \"Jimeno Rancho\"'. Board secretary's transmittal, San Francisco April 13, 1854 (PDF p147, stamped case p142): 'for the place known by the name of \"Jimeno Rancho\"'. District Court caption (PDF p145, case p140): 'Thomas O. Larkin and John S. Missroon, Appellees & Claimants for \"Rancho de Jimeno\"'.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-canada-guadalupe",
+   "name": "rancho-canada-guadalupe",
+   "field": "grantee",
+   "was": "Robert E. Eaton",
+   "now": "Jacob P. Leese",
+   "source": "Bancroft land case file ND 237: Grant decree transcript p.20 (PDF p24): 'declaro a Dn Jacobo P. Leese dueno en propiedad del terreno'; translation p.24: 'I do declare Jacob P. Leese owner in full property'. Register's 'Robert E. Eaton' is the CLAIMANT, not the grantee, and the transcript title (PDF p5) and red label give him as Robert S. Eaton. Hoffman (Jacob P. Leese) agrees with the case file.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-canada-osos-pecho-islay",
+   "name": "rancho-canada-osos-pecho-islay",
+   "field": "grantee",
+   "was": "Victor Linares",
+   "now": "James Scott and John Wilson",
+   "source": "Bancroft land case file SD 028: The 24 Sept 1845 Pico grant runs to 'los Senores Dn Diego Scott y Dn Juan Wilson' (James Scott and John Wilson), transcript p.23 (PDF p29); assembly approval likewise 'en favor de los Senores Dn Diego Scott y Dn Juan Wilson' of 7.5 sitios (transcript p.24). Victor Linares was grantee only of the 1842 Alvarado grant of Canada de los Osos (4 sitios, transcript pp.10-11), which he sold to Wilson 30 Sept 1843/29 May 1844 (exhibit E, transcript pp.21-22). …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-canada-pala",
+   "name": "rancho-canada-pala",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Jose Castro (prefect)",
+   "source": "Bancroft land case file ND 373: The grant instrument of 10 August 1839 is issued and signed by Castro as Prefect of the First District, under the authority delegated to prefects by the Ley Reglamentaria of 1837; the Board opinion at transcript p.28 restates it. Hoffman prints 'Jose Castro'. Bancroft corroborates the office, the tenure, the district and the attesting secretary. … Office as stated: \"The Same Dn Jose Castro Prefect of the 1st District that orders decrees and signs which I attest\" (grant instrument, transcript p.27)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-canada-pinos-college",
+   "name": "rancho-canada-pinos-college",
+   "field": "grantee",
+   "was": "Bishop S. Alemany",
+   "now": "Bishop Francisco Garcia Diego",
+   "source": "Bancroft land case file SD 388: Jimeno dep. stamped p.90: Exhibit No 3 A.F. is 'the title to the six sitios de ganado mayor... and at the end the acceptance by the Bishop Francisco Garcia Diego'; p.91: the second title's acceptance was by Padre Gonzalez acting for the bishopric after Garcia Diego's death. The original 1844 grantee was Bishop Francisco Garcia Diego (for the ecclesiastical college), NOT Joseph S. Alemany, who is the U.S.-era claimant (red label image 1: 'JOSEPH S. ALEMANY CLAIMANT') and later patentee. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-canada-san-miguelito",
+   "name": "rancho-canada-san-miguelito",
+   "field": "grantee",
+   "was": "Juana Tico de Rodríguez",
+   "now": "Ramon Rodriguez",
+   "source": "Bancroft land case file SD 057: Grant decree PDF p20 (transcript p15): 'se declara al Ciudadano RAMON RODRIGUEZ dueno en propiedad del parage'; titulo PDF p21: 'Por cuanto el Ciudadano Ramon Rodriguez ha pretendido para su beneficio personal y el de su familia el terreno nombrado Canada de San Miguelito'. Halleck affidavit PDF p12 (transcript p7): 'Ramon Rodrigues the Grantee in this case was killed in the service of the United States near Santa Barbara in 1848'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-carbonera",
+   "name": "rancho-carbonera",
+   "field": "grant year",
+   "was": "1839",
+   "now": "1838",
+   "source": "Bancroft land case file ND 255: The grant is FEBRUARY 1838, not 1839. Alcalde Antonio Rodriguez's provisional marginal decree, PDF p17 (Spanish): 'Villa de Branciforte Febrero 2 de 1838. Se le concede el terreno que solicita al interesado por hallarse baldio para los fines que indica en la presente instancia...'. Governor's decree, PDF p19 (Spanish): 'Monterey Feb.o 3 de 1838. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-chualar",
+   "name": "rancho-chualar",
+   "field": "grantee",
+   "was": "Mariano Malarin",
+   "now": "Juan Malarin",
+   "source": "Bancroft land case file SD 110: Grant (stamped p14): 'Por cuanto Dn. Juan Malarin ha pretendido... he venido en concederle el mencionado terreno del Chualar'; Junta approval quote (stamped p16): 'en la persona de D. Juan Malarin'; DC opinion (stamped p171): grant 'to Juan Malarin'. Mariano Malarin was Juan's son and executor, the CLAIMANT (red label: 'MARIANO MALARIN, EXR.'). Hoffman agrees with the case file.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-cienegas",
+   "name": "rancho-cienegas",
+   "field": "grant year",
+   "was": "1843",
+   "now": "1822",
+   "source": "Bancroft land case file SD 353: Board opinion PDF p47 (stamped PAGE 39): the grant 'was dated in 1822 or 1823'; decree of confirmation PDF p49: land 'held by the present claimants and their ancestors ever since the year 1823'. Register's 1843 is the year of the Sanchez boundary arbitration, not of any grant: opinion PDF p48 (PAGE 40) says of the 1843 application to Micheltorena 'no formal action was ever had upon it'",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-conejo",
+   "name": "rancho-conejo",
+   "field": "grant year",
+   "was": "1803",
+   "now": "1822",
+   "source": "Bancroft land case file SD 107: The claimant de la Guerra's own title = 1822, NOT 1803. Petition (img 23390, transcript p5): 'That on the 10th day of October A.D. 1822, Pablo Vicente de Sola, Governor of California... granted to the petitioner one undivided half of the tract of land known by the name of Conejo.' Supplementary petition (img 23392, transcript p7): 'a new one [title] was issued to said Jose de la Guerra y Noriega in 1822 by Governor Sola for one half of said tract.' No 1803 date appears anywhere in the file. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-corte-madera-novato",
+   "name": "rancho-corte-madera-novato",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Manuel Jimeno",
+   "source": "Bancroft land case file ND 134: The grant itself is signed by Manuel Jimeno, not Alvarado. Sworn translation, PDF p31 (stamped PAGE 24): 'Given in Monterey the sixteenth day of October Eighteen hundred and thirty nine / Manuel Jimeno / Francisco Arce, First Official'. The petition, PDF p9 (stamped PAGE 4), likewise says 'a decree issued on the same day under the signature of Manuel Jimeno, first Vocal of the Departmental Assembly declaring your petitioner the lawful Owner of said land'. Alvarado's name appears nowhere in the pages read",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-coyotes",
+   "name": "rancho-coyotes",
+   "field": "grantee",
+   "was": "Manuel Nieto",
+   "now": "Juan Jose Nieto",
+   "source": "Bancroft land case file SD 372: The 1834 Figueroa grant of Los Coyotes ran to JUAN JOSE NIETO, not to Manuel Nieto. Board opinion stamped p119: 'The portion called \"Los Coyotes\" ... was assigned to Juan Jose Nieto and the grant made to him of the same by Governor Jose Figueroa bearing the date of May 22nd 1834'. Board decree of confirmation stamped p122: 'being the same premises granted to Don Juan Jose Nieto, reference for more particular description thereof to be had to the said grant'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-estero-americano",
+   "name": "rancho-estero-americano",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Manuel Jimeno (acting governor)",
+   "source": "Bancroft land case file ND 041: The petition at PDF p.11 and the James Black deposition at PDF p.13 both name Jimeno as the officer who granted, on 4 September 1839. Hoffman prints 'Manuel Jimeno'. Alvarado was the constitutional governor and the departmental junta's approval of 22 May 1840 fell in his term, which is the likely source of the register's error; the concession itself is Jimeno's. Office as stated: \"Manuel Jimeno Governor of California by virtue of authority in him vested\" (petition, PDF p.11 / transcript p.5)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-estero-americano",
+   "name": "rancho-estero-americano",
+   "field": "grantee",
+   "was": "Jasper O'Farrell",
+   "now": "Edward Manuel McIntosh",
+   "source": "Bancroft land case file ND 041: The grant was to Edward Manuel McIntosh, NOT Jasper O'Farrell. Petition (PDF p11, transcript p5): '...Manuel Jimeno Governor of California... granted to Edward Manuel McIntosh, the tract of land called \"Estero Americano\"'; James Black deposition (PDF p13): 'it was first occupied in 1836 or 1837 by Edwardo Manuel McIntosh... he sold it to O'Farrell, the present claimant, in 1848.' O'Farrell was the CLAIMANT/purchaser: petition (PDF p11): 'on the 16th day of October A.D. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-fernandez",
+   "name": "rancho-fernandez",
+   "field": "grantee",
+   "was": "Dionisio Z. Fernandez, Máximo Z. Fernandez, Josiah Belden, and William R. Basham",
+   "now": "Maximo Zenon Fernandez and Dionisio Zenon Fernandez only",
+   "source": "Bancroft land case file ND 377: Grant (Doc. B, stamped p16) names only 'Maximo y Dionisio Zenon Hernandez [Fernandez]'; index p39: 'grant by Governor Pico to Maximo & D.Z. Fernandez'. Josiah Belden and William R. Basham were NOT grantees: they took an undivided 2/3 by deed of 16 Aug 1850 (stamped p19, 'Deed to Belden &c') and joined as claimants",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-gatos-santa-rita",
+   "name": "rancho-gatos-santa-rita",
+   "field": "grantee",
+   "was": "Fermin Espinoza de Perez",
+   "now": "Jose Trinidad Espinosa",
+   "source": "Bancroft land case file SD 276: Grantee was JOSE TRINIDAD ESPINOSA: expediente petition and decree (stamped p16/p20-21), Board opinion stamped p34 ('granted... to Jose Trinidad Espinosa the father of the petitioner about the year 1824', regranted 1837), District Court decree stamped p51 ('to Jose Trinidad Espinosa'). 'Fermina Espinosa de Perez' was the CLAIMANT, the grantee's daughter (Hartnell deposition stamped p7: 'She is the grantee's daughter'); register also garbles her given name to masculine 'Fermin'",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-guadalupe-llanitos-correos",
+   "name": "rancho-guadalupe-llanitos-correos",
+   "field": "grantee",
+   "was": "Mariano Malarin",
+   "now": "Juan Malarin",
+   "source": "Bancroft land case file SD 109: The register records the U.S.-era CLAIMANT, not the Mexican grantee. The grantee was JUAN Malarin; Mariano Malarin was his son, the executor of his estate, and the man who filed the U.S. claim in 1852. Grant, stamped p.9: 'Por cuanto Dn. Juan Malarin segundo teniente honorario de la Armada Nacional ha pretendido pa. su beneficio personal y el de su familia el terreno conocido con el nombre de Llanito de los Correos en ampliacion del parage de Guadalupe qe. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-guajome",
+   "name": "rancho-guajome",
+   "field": "grantee",
+   "was": "Andrés, Solmé and Catarina",
+   "now": "Andres and Jose Manuel",
+   "source": "Bancroft land case file SD 145: The register records the U.S.-era CLAIMANTS, not the Mexican grantees. The grant names exactly two grantees, both Indians: 'Por cuanto los Indigenas de la Mision de Sn. Luis Rey ANDRES Y JOSE MANUEL, han pretendido para su beneficio y el de sus familias las tierras y aguaje del parage de Guajome que hace tiempo ocupan y cultivan ... he venido en concederles las espresadas tierras y el manantial que contienen' (stamped p.10); …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-huecos",
+   "name": "rancho-huecos",
+   "field": "grantee",
+   "was": "John Roland and J. L. Hornsby",
+   "now": "Luis Arenas and Juan Roland",
+   "source": "Bancroft land case file ND 221: The grant ran to LUIS ARENAS and JUAN (JOHN) ROLAND, not to Roland and Hornsby. Spanish decree, 6 May 1846 (PDF p12, transcript p7): 'declarar á los Señores Dn Luis Arenas y Dn Juan Roland, dueños en propiedad de los terrenos sobrantes que hay en el terreno de las Animas y rancho de Pala, hasta el numero de nueve sitios de ganado mayor'. Expediente caption (PDF p11, transcript p6): 'Los huecos ó sobrantes del terreno... …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-jesus-maria",
+   "name": "rancho-jesus-maria",
+   "field": "grantee",
+   "was": "Luis T. Burton and José Carrillo",
+   "now": "Lucas Olivera",
+   "source": "Bancroft land case file SD 268: Petition transcript p3: the grant of 8 April 1837 was 'to Lucas Olivera, Antonio Olivera, and Jose Antonio Olivera' (the three Olivera brothers). Register 'Luis T. Burton and Jose Carrillo' were the CLAIMANTS/purchasers via mesne conveyances (petition p3-p5: Burton acquired two undivided thirds, Jose Carrillo one third). Red label p1 lists 'LEWIS BURTON, ET AL' as CLAIMANT.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-laguna-2",
+   "name": "rancho-laguna-2",
+   "field": "grantee",
+   "was": "Miguel Abila",
+   "now": "Octaviano Gutierrez",
+   "source": "Bancroft land case file SD 021: The grantee is OCTAVIANO GUTIERREZ, not Miguel Abila, and BOTH title instruments say so. Pico's definitive title, stamped PAGE 19 (and archive copy stamped PAGE 16): 'Por cuanto D.n Octaviano Gutierrez ha pretendido para su beneficio personal y el de su familia el terreno conocido con el nombre de \"La Laguna\", el diseno que acompano a su solicitud...' Micheltorena's earlier provisional title, stamped PAGE 12: 'Por cuanto D.n Octaviano Gutierrez ha pretendido para su beneficio personal y el de su familia se le conce …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-llano-buena-vista",
+   "name": "rancho-llano-buena-vista",
+   "field": "granting governor",
+   "was": "a Spanish governor",
+   "now": "Luis Antonio Arguello",
+   "source": "Bancroft land case file SD 151: PDF p9 (transcript p5): 'The Original Title was derived of Governor Don Luis Antonio Arguello in 1823'; PDF p16 (transcript p12) David Spence's own deposition: 'the Rancho Llano de Buenavista had been granted to the said Jose Mariano Estrada by Don Luis Arguello Governor of Upper California in the year 1823'; PDF p10 (transcript p6) Guadalupe Cantua: 'It was granted to said Estrada by Luis Arguello Governor in 1823'; …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-lomerias-muertas",
+   "name": "rancho-lomerias-muertas",
+   "field": "grantee",
+   "was": "José M. Sanchez and, on his death, Vicente Sanchez",
+   "now": "Jose Antonio Castro",
+   "source": "Bancroft land case file SD 105: Grant titulo, PDF p21 (transcript p13): 'Por cuanto el Ciudadano Jose Antº Castro ha pretendido para su beneficio personal y el de su familia Las Lomerias muertas ... a nombre de la Nacion Mejicana he venido en concederle el terreno mencionado declarandole la propiedad de el por las presentes letras'. The espediente cover, PDF p17 (transcript p9), reads 'Espediente Promovido por el Ciudadano Jose Antonio Castro en solicitud del terreno que se espresa. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-mallacomes-moristul",
+   "name": "rancho-mallacomes-moristul",
+   "field": "grant year",
+   "was": "1841",
+   "now": "1843",
+   "source": "Bancroft land case file ND 375: Grant dated October 9, 1843, not 1841. Indenture/Exhibit A recital (transcript p10): rancho 'granted to said Jose Berreyesa by and from Micheltorena, Governor of California, dated at Monterey October ninth AD 1843'; Castañada depo (transcript p16): 'presenting to be a grant to Jose Berreyesa dated October 9th 1843'; petition (transcript p4): '...October...1843'. 1841 also impossible under Micheltorena (gov. Dec 1842-1845).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-molinos",
+   "name": "rancho-molinos",
+   "field": "granting governor",
+   "was": "Jose Figueroa",
+   "now": "Jose Figueroa; Nicolas Gutierrez (governor; acting governor)",
+   "source": "Bancroft land case file ND 227: The register named Figueroa alone against a year of 1836, and Figueroa died on 29 September 1835. Hoffman's entry (193, 227 N.D.) prints BOTH instruments: 'granted December 31st, 1833, by Jose Figueroa, and February 24th, 1836, by Nicolas Gutierrez, to J. B. R. Cooper'. The compound keeps what the court's own reporter recorded rather than choosing between them. … Office as stated: \"Nicolas Gutierez Governor of California by virtue of authority in him vested\" (petition, transcript p.4)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-nogales",
+   "name": "rancho-nogales",
+   "field": "grant year",
+   "was": "1838",
+   "now": "1840",
+   "source": "Bancroft land case file SD 088: The grant is dated March 13, 1840, not 1838. Concession decree (transcript p13): 'Monterey 13 de Marzo de 1840... declaro al Ciudno José de la Luz Linares dueño en propiedad del paraje... de los Nogales... Alvarado'; formal título (transcript p16): 'Dado en Monterey á trece de Marzo de mil ochocientos cuarenta'; June 11 1840 note (transcript p14) 'en confirmación del terreno Nogales que obtuvo en trece de Marzo del presente año.' Junta approved May 25/26 1840. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-not-determined",
+   "name": "rancho-not-determined",
+   "field": "grantee",
+   "was": "James Enright",
+   "now": "Francisco Garcia",
+   "source": "Bancroft land case file ND 143: The grantee was FRANCISCO GARCIA, not James Enright. Petition (transcript p6): 'said Governor granted the same to the said Garcia as asked for'; (transcript p7) 'some time in the year 1847 the said Garcia sold and conveyed said land to your Petitioner [Enright]... another conveyance... executed... by said Garcia on the 16th day of November 1848.' Enright is the purchaser/claimant. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-nuestra-senora-refugio",
+   "name": "rancho-nuestra-senora-refugio",
+   "field": "granting governor",
+   "was": "a Spanish governor",
+   "now": "Jose Figueroa",
+   "source": "Bancroft land case file SD 154: PDF p27 (PAGE 21): 'El Senor Don Jose Figueroa, general de Brigada, Comandante general, Inspector y Jefe Superior Politico del Territorio de la Alta California asi lo mando, decreto y firmo' (signed Jose Figueroa / Agustin V. Zamorano Srio.); PDF p29-30 (PAGES 23-24) titulo issued in Figueroa's name. Not a Spanish governor: the grant is Mexican-era.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-nuestra-senora-refugio",
+   "name": "rancho-nuestra-senora-refugio",
+   "field": "grant year",
+   "was": "1794",
+   "now": "1834",
+   "source": "Bancroft land case file SD 154: PDF p27 (stamped 154 SD PAGE 21), Figueroa's concession decree: 'Monterey Julio 3 de 1834 ... se declara a D. Antonio Maria Ortega y a Da. Maria Magdalena Cota de Ortega duenos en propiedad del terreno conocido con el nombre del Refugio'. PDF p30 (PAGE 24), the titulo closes: 'Dado en Monterey a 1o de Agosto de 1834 = Jose Figueroa = Agustin V. Zamorano - Srio.' English decree PDF p71 (PAGE 77): 'the grant of said lands made by Jose Figueroa dated August 1st 1834'. Register's 1794 is nowhere the grant year.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-petaluma",
+   "name": "rancho-petaluma",
+   "field": "era",
+   "was": "figueroa",
+   "now": "micheltorena",
+   "source": "Follows from the corrected granting officer: Micheltorena was not governor in 1834. Correcting the grantor without the year would leave the row contradicting itself. Hoffman and the case file both date the operative grant to October 1843, which falls in Micheltorena's administration, so era moves with it.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-petaluma",
+   "name": "rancho-petaluma",
+   "field": "granting governor",
+   "was": "Figueroa",
+   "now": "Micheltorena (governor)",
+   "source": "Bancroft land case file ND 321: No Figueroa document appears anywhere in the expediente; the only granting officer of record is Micheltorena, by the marginal decree at p.45 and the order at p.46, both signed at Monterey in October 1843. Hoffman's entry (250, 321 N.D.) gives '10 square leagues, in Sonoma county, granted October 22d, 1843, by Manuel Micheltorena to M. G. Vallejo', and names no other grantor. … Office as stated: \"In conformity with the report, let the title be issued with the conditions of the law. (signed) Micheltorena\" (decree, Monterey, October 1843, p.46)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-petaluma",
+   "name": "rancho-petaluma",
+   "field": "grant year",
+   "was": "1834",
+   "now": "1843",
+   "source": "Bancroft land case file ND 321: Expediente translation, Assembly committee report p47: 'They approve the grant made by the Superior Departmental Government in title issued Oct 22d 1843 in favor of Citizen Mariano G. Vallejo, for ten square leagues of land in the place known by the name [of Petaluma]'. Governor's decree p46: 'Monterey Oct 22, 1843. Having seen the petition with which the expediente commences, the foregoing report... I declare Colonel Mariano G. Vallejo owner of the place named Petaluma'. NO 1834 decree exists in the file; …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-pinole",
+   "name": "rancho-pinole",
+   "field": "grantee",
+   "was": "María Antonia Martínez de Richardson",
+   "now": "Ignacio Martinez",
+   "source": "Bancroft land case file ND 205: WRONG PERSON -- the register recorded the U.S.-era lead CLAIMANT/patentee instead of the Mexican grantee. The grant runs to IGNACIO MARTINEZ. Título, stamped 205 ND PAGE 31-32 (vol A imgs 39-40): 'Por Cuanto el teniente D.n Ignacio Martinez ha pretendido para su beneficio personal y el de su familia el terreno conocido con el nombre de \"Pinole\" ... he venido en concederle el terreno mencionado declarandole la propiedad de el por las presentes letras'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-positas",
+   "name": "rancho-positas",
+   "field": "grantee",
+   "was": "Salvio Pacheco",
+   "now": "Jose Noriega and Robert Livermore",
+   "source": "Bancroft land case file ND 135: The grant decree names two men and neither is Pacheco. Spanish stamped p6: 'Por cuanto D. Jose Noriega y D. Roberto Livermor han pretendido para sus beneficios personales y el de sus familias, el parage conocido con el nombre de las Pocitas ... he venido en concederles el parage mencionado declarandoles la propriedad de el'. Sworn translation stamped p12: 'Whereas Don Jose Noriega & Don Robert Livermor have petitioned ... …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "name": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "grant year",
+   "was": "1838",
+   "now": "1842",
+   "source": "Bancroft land case file SD 383: Board decree stamped p75: 'the grant made by Jose Bolcoff and Manuel Jimeno to Jose Arena on the 15th of August 1842'. For the Buelna tract no dated grant survives: petition p6 alleges only 'some time previous to the years 1838'; Bolcoff dep. p100: title from Micheltorena to Buelna 'was dated in 1842, 1843, or 1844'; Buelna dep. (per opinion p71) says title received 1842. Register's 1838 matches no grant document in the file",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-pulgas",
+   "name": "rancho-pulgas",
+   "field": "era",
+   "was": "spanish",
+   "now": "interim",
+   "source": "Follows from the corrected granting officer: The register carried year 1820 and era 'spanish' on the strength of the phrase 'a Spanish governor', which this correction retires. Leaving either would go on asserting a Spanish-period grant after the operative title has been established as Mexican. Hoffman's printed year is 1835, and Castro's acting governorship of September 1835 to January 1836 is the register's 'interim' era.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-pulgas",
+   "name": "rancho-pulgas",
+   "field": "granting governor",
+   "was": "a Spanish governor",
+   "now": "Jose Castro (acting governor)",
+   "source": "Bancroft land case file ND 054: The operative documents are of 1835, the Mexican period, not Spanish. The claimants' petition at PDF p.19 names the granting officer: the decree in their favour 'was made on the 3rd day of October 1835 by Don Jose Castro who was on that day the Political Chief or Governor of Alta California', and it was 'the said Governor or Political Chief' who issued the decree of concession on 26 November 1835. … Office as stated: \"the Political Chief or Governor of Alta California\", and of the decree of concession of 26 November 1835, \"the said Governor or Political Chief\" (claimants' petition, PDF p.19)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-pulgas",
+   "name": "rancho-pulgas",
+   "field": "grant year",
+   "was": "1820",
+   "now": "1835",
+   "source": "Bancroft land case file ND 054: Opinion of the majority of the Board (Com. Alpheus Felch), PDF p429 (stamped p383): 'Applying these views to the case under consideration we conclude that the title of the land did not pass to the heirs of Arguello by virtue of the Order of Concession of NOV. 26, 1835 nor by the approval of the Territorial Deputation, and that it could pass only by final title papers under the 8th Art. of the Regulation of 1828 which it is not claimed was issued. We also conclude that the conditional document of the 27th Nov. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-punta-pinos",
+   "name": "rancho-punta-pinos",
+   "field": "grant year",
+   "was": "1844",
+   "now": "1833",
+   "source": "Bancroft land case file SD 169: Board's opinion, PDF p48 (stamped p42): 'The documentary evidence filed with case consists of an ORIGINAL GRANT made to Jose Maria Armenta by Governor Figueroa on 24th of May 1833, duly approved by the Territorial Deputation.' Decree of confirmation PDF p50 (stamped p44): 'being the same which was granted to Jose Maria Armenta by Governor Figueroa on the 24th of May 1833 and re-granted and confirmed to Don Jose Abrego by Governor Micheltorena on the 4th of October 1844.' The expediente itself is headed 'Jurisdiccio …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "name": "rancho-punta-reyes",
+   "field": "grantee",
+   "was": "James Richard Berry",
+   "now": "Jose Francisco Snook",
+   "source": "Bancroft land case file ND 385: Board decree p61: the confirmed land is 'the same land granted to Jose Francisco Snook by Governor Alvarado on the 8th day of June 1839'. Berry (register's grantee) was the 1836 grantee of the surrounding tract who expressly released these 2 leagues to Snook (petition p5, p8-9); title chain confirmed: Snook -> Osio (28 Sept 1839) -> Randall (8 Jan 1852) (opinion p59)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "name": "rancho-punta-reyes",
+   "field": "grant year",
+   "was": "1836",
+   "now": "1839",
+   "source": "Bancroft land case file ND 385: Board decree p61: 'being the same land granted to Jose Francisco Snook by Governor Alvarado on the 8th day of June 1839'. The register's 1836 is the date of the EARLIER 8-league grant to Berry: petition p5, 'on the 17th of March 1836 Nicolas Gutierrez then Governor of California by due form of law ceded a tract of Land to one James Richard Berry' - not the grant confirmed here",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-putas",
+   "name": "rancho-putas",
+   "field": "grantee",
+   "was": "María Anastasia Higuera de Berreyesa",
+   "now": "Jose de Jesus Berreyesa and Sisto Berreyesa",
+   "source": "Bancroft land case file ND 175: Board's opinion PDF p69 (stamped p58): the grant was 'made by Governor Manuel Micheltorena TO THE BROTHERS JOSE DE JESUS AND SISTO BERRYESA'. PDF p72 (stamped p61) is explicit about the register's confusion: 'Among the documentary evidence introduced into this case are two deeds of the premises claimed, one from Jose de Jesus Berryesa to Anastasia Higuera, HIS WIFE, and the other from Sisto Berryesa to Nicolasa Higuera HIS WIFE. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rincon-esteros",
+   "name": "rancho-rincon-esteros",
+   "field": "grantee",
+   "was": "Francisco Berreyesa",
+   "now": "Ygnacio Alviso",
+   "source": "Bancroft land case file ND 239: Board's DECREE, PDF p52 (stamped p44): the premises 'were ORIGINALLY GRANTED SAID YGNACIO ALVISA'. Opinion PDF p51 (stamped p43): 'The Claimants are the children of Guadalupe Berryesa and Dolores Alviso his wife, both of whom died in the Autumn of 1857. The petitioners claim the property by inheritance from the Mother as her heirs at Law. HER TITLE WAS DERIVED UNDER THE WILL OF HER FATHER YGNACIO ALVISO... …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rincon-esteros-2",
+   "name": "rancho-rincon-esteros-2",
+   "field": "grantee",
+   "was": "Ellen E. White",
+   "now": "Ygnacio Alviso",
+   "source": "Bancroft land case file ND 238: Board's opinion PDF p65 (stamped p58): the tract 'was GRANTED TO YGNACIO ALVISO by Governor Juan B. Alvarado February 10, 1838'; decree PDF p67 (stamped p60): the lands confirmed 'are a part of the place called Rincon de los Esteros in Santa Clara County FORMERLY OCCUPIED BY YGNACIO ALVISO'. Ellen E. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-rio-putos",
+   "name": "rancho-rio-putos",
+   "field": "grantee",
+   "was": "Francisco Guerrero",
+   "now": "Guillermo Wolfskill",
+   "source": "Bancroft land case file ND 232: grant title, stamped p.69 (image 74): 'Por cuanto D.n Guillermo Wolfskill Mejicano por naturalizacion ha pretendido para su beneficio personal y el de su familia el parage conocido con el nombre de los Putos'; concession decree stamped p.61 (image 66) declares 'a D.n Guillermo Wolfskill dueno'; Mexican archive Index of Titles, stamped pp.143-144 (images 159-160): 'Rio de los Putos Conced.o a D. Guillermo Wolfskill 281' / 'Rio de Los Putos ceded to Don Guillermo Wolfskill'. Register says 'Francisco Guerrero'; …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-antonio-1",
+   "name": "rancho-san-antonio-1",
+   "field": "grantee",
+   "was": "Ignacio Peralta",
+   "now": "Luis Maria Peralta",
+   "source": "Bancroft land case file ND 099: the register names the U.S.-era CLAIMANT, not the Mexican grantee. Stamped p64 (img 71), District Court brief: 'The whole Rancho was claimed by the Sons of the original Grantee, who claimed under their Father's Will, by virtue of a Grant by the Spanish Government'; stamped p65 (img 72): 'Lewis Peralta applied for the Land June 20th 1820'; stamped p9 (img 14): 'the original grant from Governor Sola ... to Luis Peralta'; …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-antonio-5",
+   "name": "rancho-san-antonio-5",
+   "field": "grantee",
+   "was": "Vicente and Domingo Peralta",
+   "now": "Luis Peralta",
+   "source": "Bancroft land case file ND 021: Every grant instrument in the file runs to LUIS PERALTA, the father: Sola 1820 possession 'puse en posesion... al nombrado Luis Peralta' (stamped p.18); Micheltorena 13 Feb 1844 title declares 'D. Luis Peralta dueno en propiedad' (p.28); petitions pp.191/200: granted 1820 'to the father of this petitioner the late Don Luis Peralta'. Vicente and Domingo Peralta are the U.S.-era CLAIMANTS of the northern part (by their father's division and his will, exhibit M stamped pp.31-33), not the grantees. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-jacinto-nuevo-potrero",
+   "name": "rancho-san-jacinto-nuevo-potrero",
+   "field": "grantee",
+   "was": "T. W. Sutherland, guardian",
+   "now": "Miguel de Pedrorena",
+   "source": "Bancroft land case file SD 082: The grant decree names MIGUEL DE PEDRORENA, not Sutherland. PDF p19 (transcript p13): 'Por cuanto D.n Miguel de Pedrorena ha pretendido para su beneficio personal y el de su familia el terreno nombrado ... y Potrero del mismo nombre ... …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-jose-addition",
+   "name": "rancho-san-jose-addition",
+   "field": "grant year",
+   "was": "1837",
+   "now": "1840",
+   "source": "Bancroft land case file SD 128: THE ONE HARD YEAR PROBLEM IN THIS CHUNK. The register pairs year 1837 with grantee 'R. Vejar, Ignacio Palomares and Luis Arenas'. Per MARC 520$a those two facts belong to different grants: '(1) Apl. 15, 1837, to Ricardo Vijar and Ignacio Palomares, about 1.5 leagues, by name, and (2) Mar. 14, 1840, to Ricardo Vijar, Ignacio Palomares and Luis Arenas, the above grant and an augmentation of 1 league'. Luis Arenas enters only in 1840, and the AUGMENTATION - which is what 'Addition' names - is the 1840 act. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-jose-buenos-ayres",
+   "name": "rancho-san-jose-buenos-ayres",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Manuel Micheltorena",
+   "source": "Bancroft land case file SD 305: The grant decree is Micheltorena's, not Alvarado's. PDF p18 (transcript p14): 'Manuel Michelttorena Gobernador Comandante General e Ynspector de ambas Californias. Por cuanto el Ciudadano Maximo Alaniz, ha pretendido para su beneficio personal i el de su familia el parage conocido con el nombre de San Jose Buenos Ayres'; signed PDF p19 'Man.l Michellt.a'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-jose-buenos-ayres",
+   "name": "rancho-san-jose-buenos-ayres",
+   "field": "grantee",
+   "was": "Antonio del Valle",
+   "now": "Maximo Alanis",
+   "source": "Bancroft land case file SD 305: The grantee is MAXIMO ALANIS. Grant decree PDF p18 (transcript p14): 'Por cuanto el Ciudadano Maximo Alaniz, ha pretendido para su beneficio personal i el de su familia el parage conocido con el nombre de San Jose Buenos Ayres ... he venido en concederle el terreno mencionado declarandole la propiedad de el por las presentes letras'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-julian",
+   "name": "rancho-san-julian",
+   "field": "grantee",
+   "was": "George Rock",
+   "now": "Jose de la Guerra y Noriega",
+   "source": "Bancroft land case file SD 010: NO PDF PAGE READ - I cannot cite a stamped transcript page, and the re-read must still quote the decree - but the register's 'George Rock' is wrong at the entity level on four independent lines of evidence. (1) The Bancroft's relator-coded authority heading for THIS case file, MARC 700$a 'Guerra y Noriega, José de la, 1779-1858' with 700$e 'Grantee'. There is no George Rock anywhere in record 266051. (2) The Bowman abstract of THIS file, MARC 520$a: 'Granted by Alvarado Apl. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-lorenzo",
+   "name": "rancho-san-lorenzo",
+   "field": "grantee",
+   "was": "Barbara Soto",
+   "now": "Francisco Soto",
+   "source": "Bancroft land case file ND 300: The grantee was FRANCISCO SOTO; Barbara Soto is his widow and the U.S.-era claimant, suing for his heirs. Board decree caption PDF p129 (transcript p112): 'Barbara Soto et al in trust for the Heirs of Francisco Soto dec.d vs The United States.' Petition PDF p11 (transcript p5): 'said land was granted to Francisco Soto ... Said Francisco Soto died prior to the filing of this petition and about seven years ago, leaving the said D.a Barbara his widow, and the said other claimants his Children and only heirs'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-lorenzo",
+   "name": "rancho-san-lorenzo",
+   "field": "grant year",
+   "was": "1841",
+   "now": "1842",
+   "source": "Bancroft land case file ND 300: Sworn petition, PDF p11 (transcript p5): 'A portion of said lands, to wit, One league or Sitio thereof, a little more or less was granted to Francisco Soto On the 16th of October 1842 by D.n Juan B Alvarado Constitutional Governor of California And the remainder thereof, to wit, the additional quantity of one half league or Sitio, was granted On the 20th January 1844 to the same grantee by D.n Manuel Michelttorena then Governor of California.' Corroborated by Guillermo Castro, PDF p13 (transcript p6): 'Francesco So …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-lorenzo-2",
+   "name": "rancho-san-lorenzo-2",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Manuel Micheltorena",
+   "source": "Bancroft land case file ND 029: Micheltorena granted the rancho. Title heading PDF p15 (transcript p9): 'Manuel Micheltorena, General de Brigada del Ejercito Mejicano, Ayudante Gral de la Plana Mayor y Comandante Gral y Gobernador del Departam.to de las Californias. Por cuanto D.n Guillermo Castro ha pretendido para su beneficio personal y el de su familia el terreno conocido con el nombre de San Lorenzo ... he venido en concederle el terreno mencionado, declarandole la propiedad de el por las presentes letras'; …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-lorenzo-2",
+   "name": "rancho-san-lorenzo-2",
+   "field": "grant year",
+   "was": "1841",
+   "now": "1843",
+   "source": "Bancroft land case file ND 029: The rancho grant is dated 25 October 1843, not 1841. Micheltorena's concession decree, Spanish, PDF p17 (transcript p11): 'Monterey 25 de Octubre de 1843. Vista la peticion con que da principio este espediente, los informes que preceden ... declaro a D. Guillermo Castro, dueño en propiedad del parage nombrado San Lorenzo, colindante con el Rancho de S.r Amador, con el de San Ramon, con el del S.r Moraga, con el de los Peraltas, con el del S.r Estudillo, con el del S.r Vallejo, y con el de D. Fran.co Soto'; …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-miguel-1",
+   "name": "rancho-san-miguel-1",
+   "field": "grantee",
+   "was": "P. Apis",
+   "now": "Raimundo Olivas and Felipe Lorenzana",
+   "source": "Bancroft land case file SD 065: Grant decree PDF p13 (transcript p8): 'Por cuanto los ciudadanos Reimundo Olivas y Felipe Lorenzana han pretendido para sus beneficios personales y el de sus familias, el terreno que media al Sur con el Rio de Santa Clara...he venido en concederles el terreno mencionado'; translation PDF p15 (transcript p10): 'Whereas the citizens Raimundo Olivas & Felipe Lorenzana have asked for their benefit...'. Register 'P. Apis' appears nowhere in the file.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-miguelito-1",
+   "name": "rancho-san-miguelito-1",
+   "field": "grant year",
+   "was": "1839",
+   "now": "1841",
+   "source": "Bancroft land case file SD 018: Concession decree, stamped p16: 'Monterrey 24 de Julio de 1841. Vista la peticion... declaro a Dn Jose Rafael Gonzalez dueno en propiedad del parage conocido con el nombre de San Miguelito... en estension de cinco Sitios de ganado mayor' (p17); expediente cover stamped p14: 'San Miguelito ano de 1841'; petition dated 'Monterrey, Mayo primero de mil ochocientos cuarenta y uno' (stamped p15). Register says 1839; the grant is 1841.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-ramon",
+   "name": "rancho-san-ramon",
+   "field": "grantee",
+   "was": "José Domingo Peralta",
+   "now": "Bartolome Pacheco and Mariano Castro",
+   "source": "Bancroft land case file ND 322: The decree names two grantees, neither of them Peralta: transcript p43 (PDF p49) 'se declara a Bartolome Pacheco y a Mariano Castro dueños en propiedad del terreno'; Diputacion approval transcript p27 (PDF p31) 'Se aprueba la Concesion hecha a los ciudadanos Bartolo Pacheco y Mariano Castro del paraje nombrado San Ramon concedido en diez de Junio de mil ochocientos treinta y tres'; …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-ramon-norris",
+   "name": "rancho-san-ramon-norris",
+   "field": "grant year",
+   "was": "1835",
+   "now": "1834",
+   "source": "Bancroft land case file ND 287: The title is dated 1834, not 1835. Titulo, transcript p31 (PDF p37): 'Dado en Monterrey a primero de Agosto de mil ocho cientos treinta y cuatro' (1 August 1834). Its recitals, transcript p29 (PDF p35): 'de conformidad con el acuerdo de la Exma Diputacion Territorial del dia 31 de Julio ppdo aprobando la concesion del citado terreno de San Ramon hecha en decreto de 22 de Enero del presente año al referido Ciudno Jose Maria Amador'. Expediente proceedings run 1833-34: cover 'Año de 1833' (transcript p19, PDF p25); …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-simeon",
+   "name": "rancho-san-simeon",
+   "field": "grantee",
+   "was": "José Miguel Gomez",
+   "now": "Jose Ramon Estrada",
+   "source": "Bancroft land case file SD 320: The grantee was Jose Ramon Estrada, not Gomez. Petition transcript p4 (PDF p8): 'Juan B. Alvarado Governor of California...granted to Jose Ramon Estrada the tract of land called \"San Simeon\"...That the said Jose Ramon Estrada died in Monterey California in the year 1844 and that his testamentary executor on the 24th day of June AD 1844 sold and conveyed the said tract of land to Thomas B. Park'; Alvarado, transcript p10 (PDF p14): 'I made a grant to Jose Ramon Estrada of the Rancho of San Simeon'; …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-vicente",
+   "name": "rancho-san-vicente",
+   "field": "grantee",
+   "was": "María Z. Berreyesa",
+   "now": "Jose Reyes Berreyesa",
+   "source": "Bancroft land case file ND 363: The grant runs to JOSE REYES BERREYESA, not to Maria Z. Berreyesa. Titulo, stamped 363 ND PAGE 79 (img84): 'Por cuanto el Ciudadano Jose Reyes Berreyesa ha pretendido para su beneficio personal y el de su familia una parte del parage nombrado Canada de los Capitancillos'. Concession decree, stamped PAGE 78 (img83): 'declaro en conformidad a las leyes respectivas dueno en propiedad al ciudadano Jose R. Berreyesa'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-vicente-1",
+   "name": "rancho-san-vicente-1",
+   "field": "grantee",
+   "was": "Concepción Munras",
+   "now": "Francisco Maria Soto",
+   "source": "Bancroft land case file SD 005: No instrument in the file grants to Concepcion Munras. The original grantee is Francisco Maria Soto: expediente A No. 1, transcript p19 (PDF p25) 'A Record of Proceedings on the location named San Vicente solicited for by the Serjeant Francisco Soto'; his petition 'El ciudadano Franco Ma Soto, Sargto de la compañia de caballeria Presidial de Monterey' (transcript p10A, PDF p289); title 'by Jose Castro to Francisco Soto' (transcript p114A, PDF p290). …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-ysidro",
+   "name": "rancho-san-ysidro",
+   "field": "grantee",
+   "was": "Quintin Ortega",
+   "now": "Maria Clara Ortega",
+   "source": "Bancroft land case file ND 216: THE BOARD EXPRESSLY DENIED QUINTIN ORTEGA'S CLAIM IN THIS VERY CASE. Opinion, stamped 216 ND PAGE 42 (img49): 'The Rancho known by the name of San Isidro was long occupied by Ignacio Ortega and on his death his children Quinton, Maria Isabel and Maria Clara obtained a division of the property and separate grants to each for their respective portions. The land which was thus granted to Quinton Ortega HAS ALREADY BEEN CONFIRMED TO HIM IN ANOTHER CASE by this Commission. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "name": "rancho-santa-gertrudes",
+   "field": "granting governor",
+   "was": "Figueroa",
+   "now": "Pío Pico",
+   "source": "Bancroft land case file SD 272: Grantor is Pío Pico, not Figueroa. Stamped PAGE 11 (image 15) and stamped PAGE 18 (image 21): 'Pio Pico Gobernador Constitucional del Departamento de las Californias'; countersigned 'José Mathias Moreno, Srio. Int.o'. Figueroa's name does not appear anywhere in the pages read. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "name": "rancho-santa-gertrudes",
+   "field": "grant year",
+   "was": "1834",
+   "now": "1846",
+   "source": "Bancroft land case file SD 272: The ONLY Mexican concession decree in this file is dated 1846, not 1834. Stamped PAGE 11 (image 15): 'Angeles Junio 9. de 1846. Vista la peticion con que da principio este Espediente ... declaro al ciudadano Tomas Sanchez dueño en propiedad del terreno que resulta baldio entre los linderos que espresa el diseño ... …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-margarita",
+   "name": "rancho-santa-margarita",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Manuel Jimeno (acting governor)",
+   "source": "Bancroft land case file SD 149: The titulo at stamped pp.15 and 16, given at Monterey 27 September 1841, is signed 'Man'l Jimeno'; the Board opinion at p.19 calls him '1st Vocal ... exercising the functions of Governor'. Bancroft places Jimeno in the executive from 21 September to 31 December 1841, so the grant falls six days inside that window. The 'Alvarado' in this file is the custom-house stamp-paper habilitation signature for 1839 and 1840. … Office as stated: \"1st Regular Vocal of the Most Excellent Departmental Junta in exercise of the Government of the same\" (titulo, sworn translation, stamped p.15)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "name": "rancho-santa-paula-saticoy",
+   "field": "granting governor",
+   "was": "Micheltorena",
+   "now": "Juan B. Alvarado",
+   "source": "Bancroft land case file SD 328: The granting governor is Juan B. Alvarado, not Micheltorena. Stamped PAGE 18 (image 23): 'El Sor. D. Juan B. Alvarado, Gobernador Constitucional del Departamento de las Californias asi lo mando decretó y firmó'; titulo heading, stamped PAGE 22 (image 27): 'Juan B. Alvarado, Gobernador constitucional del Departamento de las Californias ... he venido en concederle el terreno mencionado con sus aguas y maderas, declarandole la propiedad de él por las presentes letras'; …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "name": "rancho-santa-paula-saticoy",
+   "field": "grant year",
+   "was": "1843",
+   "now": "1840",
+   "source": "Bancroft land case file SD 328: The concession decree is dated 1840, not 1843. Spanish expediente, stamped PAGE 18 (image 23): 'Monterrey abril 28 de 1840. Vista la peticion con que da principio este Espediente, la constancia que acredita en el espediente abandonado el parage que se habia concedido á Don Joaquin Ortega del Potrero de Sta Paula ... …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-rosa-1",
+   "name": "rancho-santa-rosa-1",
+   "field": "granting governor",
+   "was": "Alvarado",
+   "now": "Manuel Jimeno (acting governor)",
+   "source": "Bancroft land case file SD 294: The grant decree at transcript p.24 reads 'El Senor Don Manuel Jimeno Casarin Gobernador Interino del Departamento de las Californias asi lo mando, decreto y firmo'. The United States court decree at transcript pp.89-90 names 'Manuel Jimeno, acting governor of said department, on the 30th day of July, 1839'. Bancroft places Alvarado incapacitated by illness and out of the executive chair in that month. … Office as stated: \"Gobernador Interino del Departamento de las Californias\" (grant decree, transcript p.24)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-rosa-1",
+   "name": "rancho-santa-rosa-1",
+   "field": "grantee",
+   "was": "Maria Jesus Olivera de Cota",
+   "now": "Francisco Cota",
+   "source": "Bancroft land case file SD 294: Register holds the U.S.-era CLAIMANT, not the Mexican grantee. Transcript p18, stipulation of J. J. Warner: 'he was acquainted with Don Francisco Cota the original grantee in the above entitled cause ... the present claimant Dona Maria Jesus Olivera de Cota is the widow of the said original grantee'. Grant decree p24: 'se declaro a Don Francisco Cota dueno en propiedad del terreno'. Expediente cover, transcript p20: 'Expediente sobre el Paraje nombrado Santa Rosa. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-rosa-island",
+   "name": "rancho-santa-rosa-island",
+   "field": "granting governor",
+   "was": "Alvarado; Micheltorena",
+   "now": "Manuel Micheltorena",
+   "source": "Bancroft land case file SD 056: The only granting officer in the file is Micheltorena. Transcript p8: 'Manuel Micheltorena General de Brigada del Ejercito Mejicano Gobernador y Comandante General del departamento de ambas Californias ... he venido en concederle exclusivte. la Isla mencionada declarandoles la propriedad de ella por las presentes letras'. Translation p15: 'Manuel Micheltorena General of Brigade of the Mexican Army Governor & commanding General of the Department of Both Californias ... …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-rosa-island",
+   "name": "rancho-santa-rosa-island",
+   "field": "grantee",
+   "was": "Manuela Carrillo de Jones",
+   "now": "Jose Antonio Carrillo and Carlos Carrillo",
+   "source": "Bancroft land case file SD 056: Register holds the PURCHASER/claimant. Grant, transcript p8: 'Por Cuanto Dn. Jose Antonio y D. Carlos Carillo, han pretendido para su beneficios personales y el de sus familias la Isla nombrada Santa Rosa'. Translation p15: 'Whereas Don Jose Antonio & Don Carlos Carillo have for their own personal benefit and that of their families petitioned for the Island called Santa Rosa'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santa-teresa",
+   "name": "rancho-santa-teresa",
+   "field": "grantee",
+   "was": "Agustín Bernal",
+   "now": "Joaquin Bernal",
+   "source": "Bancroft land case file ND 181: Original grantee was JOAQUIN BERNAL, the claimant's father: petition stamped p5 ('Jose Figueroa Governor... granted to the said Joaquin Bernal the said lands or Rancho of Santa Teresa'); Galindo deposition stamped p6 and Hernandez deposition stamped p10-11 both call him 'Joaquin Bernal the Original Grantee'; Pico stamped p9: 'Augustin Bernal is the son of Joaquin Bernal and acted as the heir of the family'. Register records the U.S.-era claimant Agustin Bernal instead of the Mexican grantee.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-santiago-santa-ana",
+   "name": "rancho-santiago-santa-ana",
+   "field": "grantee",
+   "was": "Bernardo, Teodoro and Ramón Yorba",
+   "now": "Antonio Yorba and Juan Pablo Peralta",
+   "source": "Bancroft land case file SD 346: Register holds the U.S.-era claimants. Petition, transcript p5: 'The Petition of the Heirs and Legal representatives of Antonio Yorba deceased and Juan Pablo Peralta deceased'. Stipulation with the U.S. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-soulajule",
+   "name": "rancho-soulajule",
+   "field": "grantee",
+   "was": "George Cornwell",
+   "now": "Jose Ramon Mesa",
+   "source": "Bancroft land case file ND 328: Register holds the U.S.-era purchaser. The grantee is Jose Ramon Mesa. Petition, transcript p4: 'a grant made to Jose Ramon Mesa ... the said grantee on the sixth day of December 1849 transferred his rights in said land to your Petitioner jointly with one Lewis D. Watkins who on the sixth day of August 1850 conveyed all his rights in said land to your Petitioner'. Mesa's own District Court deposition, transcript p62: 'Q2. Was the Ranch granted to you? A. It was. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-soulajule-1",
+   "name": "rancho-soulajule-1",
+   "field": "grantee",
+   "was": "Luis D. Watkins",
+   "now": "Jose Ramon Mesa",
+   "source": "Bancroft land case file ND 352: Register holds the U.S.-era purchaser. Grant, transcript p15: 'Por Cuanto el Ciudadano Ramon Mesa ha pretendido para su beneficio personal y el de su familia el parage conocido con el nombre de Soulajulle colindante con la Laguna de San Antonio, con el terreno nombrado de Nicacio y con el Rancho de D. Juan Martin'. Translation, transcript p17: 'Whereas the Citizen Ramon Mesa has petitioned for his own personal use and that of his family, for the land known by the name of \"Soulajulle\"'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-temascal",
+   "name": "rancho-temascal",
+   "field": "grantee",
+   "was": "Manuel Anguisola",
+   "now": "Francisco Lopez and Jose Arellanes",
+   "source": "Bancroft land case file SD 153: Register holds the U.S.-era purchaser. Concession decree, transcript p10/p15: the grantees are 'el ciudadano Franc.co Lopez y Jose Arreyanes' / 'the citizens Francisco Lopez and Jose Arellanes'. Expediente cover, transcript p12: 'instituted by the citizens Francisco Lopez and Jose Arellanes residents of Santa Barbara for the land called Temascal'; their joint petition is signed 'Franco Lopez. Signed by me at the request of Jose Arellanes who does not know how to Sign. Fco Lopez' (transcript p13). …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-tomales-baulines-1",
+   "name": "rancho-tomales-baulines-1",
+   "field": "grantee",
+   "was": "Bethuel Phelps",
+   "now": "James Richard Berry",
+   "source": "Bancroft land case file ND 418: Dominant error class: register records the U.S. claimant, not the Mexican grantee. Petition stamped p6: granted 17 March 1836 'to James Richard Berry', conveyed by Berry to Stephen Smith 14 Feb 1844 and by Smith to Phelps 25 Sept 1845; Cooper dep stamped p12: 'the Rancho claimed in this Case and granted to James Richard Berry'; Black dep stamped p15: 'originally claimed by said Berry and now claimed by Bethuel Phelps'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-topanga-malibu-sequit",
+   "name": "rancho-topanga-malibu-sequit",
+   "field": "grantee",
+   "was": "Leon V. Prudhomme",
+   "now": "Jose Bartolome Tapia",
+   "source": "Bancroft land case file SD 147: PDF p15/p18: the 1805 petition and decree run to 'Jose Bartolome Tapia'. Leon V. Prudhomme is the U.S.-era CLAIMANT (PDF p1 red label 'LEON V. PRUDHOMME CLAIMANT'; PDF p9 petition), who bought the rancho from Tapia's widow Maria Francisca Mauricia Villalobos by deed of 24 Jan 1848 (Spanish deed PDF p19, translation PDF p21)",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-tularcitos",
+   "name": "rancho-tularcitos",
+   "field": "grantee",
+   "was": "The",
+   "now": "Jose Higuera",
+   "source": "Bancroft land case file ND 228: Register's grantee field holds the single word 'The' - a truncated fragment, not a name. The grantee is JOSE HIGUERA: PDF p431 (228 ND p.404) 'possession of the place called Los Tularcitos be given to the invalid soldier, Jose Higuera'; Board opinion PDF p59 (228 ND p.45) 'said Jose Higuera applied to Governor Sola for a grant of the premises called Los Tularcitos'; PDF p1 red label 'THE HEIRS OF JOSE HIGUERA CLAIMANT'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-yajome",
+   "name": "rancho-yajome",
+   "field": "grantee",
+   "was": "Tomaso A. Rodriguez",
+   "now": "Damaso Antonio Rodriguez",
+   "source": "Bancroft land case file ND 039: The grantee is DAMASO Antonio Rodriguez, not 'Tomaso'. Exhibit A wrapper, stamped p11: 'Espediente instruido por Dn Damaso Antonio Rodriguez del Sitio llamado Llajome'; decree stamped p13: 'declaro a Dn Damaso A. Rodrigz dueno en propiedad del parage'; titulo stamped p15: 'Por Cuanto Dn Damaso Antonio Rodriguez'; petition signed 'Dam. A. Rodrigz' (stamped p14); translation stamped p19: 'I declare Don Damaso A. Rodrigues owner in fee'.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-zayanta",
+   "name": "rancho-zayanta",
+   "field": "grantee",
+   "was": "Isaac Graham and William Ware",
+   "now": "Joseph L. Majors",
+   "source": "Bancroft land case file ND 342: The grantee of record is JOSEPH L. MAJORS, the grant running in his Mexican baptismal name. PDF p11 (342 ND p.7), John Parrott: 'the same man to whom the grant of land was made by Governor Alvarado on the 22d April 1841 in the name of Juan Jose Chrisostomo Major... he is the same man to whom the grant was originally made'. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-zayanta",
+   "name": "rancho-zayanta",
+   "field": "grant year",
+   "was": "1834",
+   "now": "1841",
+   "source": "Bancroft land case file ND 342: The grant is of 1841, not 1834. Printed brief of the settlers, PDF p385 (342 ND p.369): 'As we have seen, the grant was dated 22d April, 1841, and the measurement made and possession given in the same year. It appears from the espediente just mentioned, that in September, 1843, two years afterwards, Graham petitioned Governor Micheltorena, for a grant of the vacant land adjoining Zayante on the west'. Petition, PDF p9 (342 ND p.5): 'That on the 22d day of April 1841, Joseph L. …",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "u-6",
+   "name": "u-6",
+   "field": "land case",
+   "was": "",
+   "now": "SD 218",
+   "source": "Bancroft land case file SD 218: Register blank, but a docket exists: red label p1 'CASE No. 218 SOUTHERN DISTRICT'; transcript cover stamped PAGE 1 'Case No. 254' (Land Commission); D.C. cover (stamped PAGE 69 area): 'U.S. District Court, Southern District... No. 218... In Case No. 254'.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "u-77",
+   "name": "u-77",
+   "field": "land case",
+   "was": "",
+   "now": "ND 381",
+   "source": "Bancroft land case file ND 381: Register blank, but a docket exists: red label (image 1) 'CASE No. 381 NORTHERN DISTRICT'; filename cubanc_lcf_nd381; D.C. caption stamped PAGE 200: 'D.C. 381. L.C. 101.'; Land Commission docket No. 101 (transcript stamped PAGE 2).",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "u-77",
+   "name": "u-77",
+   "field": "adjudication outcome",
+   "was": "",
+   "now": "Rejected",
+   "source": "Bancroft land case file ND 381: Register blank, but the claim was finally REJECTED. Commission confirmed 6 Nov 1855 (decree stamped PAGE 195, Felch/Thompson/Farwell); U.S. appealed (AG notice 11 Feb 1856, stamped PAGE 198); District Court decree 19 Feb 1862 reversed and rejected, quoted in the SCOTUS mandate stamped PAGE 377: 'there is error in the decree of the said board of Commissioners, and the said decree is hereby reversed... the claim of the appellees Josefa de Haro et al, is invalid and the same is hereby rejected, and the petition... …",
+   "date": "2026-12-21"
   }
  ]
 }
