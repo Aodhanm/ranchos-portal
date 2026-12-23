@@ -2642,13 +2642,14 @@
  "tally": {
   "errata: applied": 175,
   "applied": 171,
-  "errata: already so": 140,
+  "errata: already so": 146,
   "scotus citation added": 27,
   "errata: overrides an earlier staged value": 21,
   "deferred: correction is prose, not a value": 16,
   "grantor office recorded": 14,
   "dependent field change": 4,
   "errata: deferred (unknown field)": 4,
-  "scotus citation added, page corrected against the reports": 2
+  "scotus citation added, page corrected against the reports": 2,
+  "docket_relation: share_of_grant no longer holds -> unresolved": 2
  }
 }

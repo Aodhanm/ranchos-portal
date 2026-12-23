@@ -1,6 +1,6 @@
 {
  "title": "Errata",
- "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. IMPORTANT: these corrections are DISCLOSED here but are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json remain byte-identical to the Zenodo v1.0 deposit so that the published DOI keeps resolving to exactly the data that was deposited; the corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its erroneous value in the table and in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
+ "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. IMPORTANT: these corrections are DISCLOSED here but are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json carry the values of the Zenodo v1.0 deposit, with two exceptions: the San Diego pueblo patent, added to two rows on 2026-10-25 and listed below, and the JSON file's header, which now carries the DOI and the published title. The deposit itself cannot change, so the DOI still resolves to exactly the data that was deposited. The corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its erroneous value in the table and in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
  "updated": "2026-12-22",
  "entries": [
   {
@@ -2665,6 +2665,24 @@
    "was": "130",
    "now": "129",
    "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 544: \"San Antonio (do) A. M. Peralta\", map 129, patented June 25, 1874; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 14: \"129 San Antonio, part of … A. M[…] … June 25, 1874\". No. 130 is Ygnacio Peralta's part (patented Feb. 3, 1858): Bowman's note on ND 099 and the 1886 report.",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "pueblo-pueblo-san-diego",
+   "name": "pueblo-pueblo-san-diego",
+   "field": "patent",
+   "was": "(blank)",
+   "now": "the City of San Diego; Apl. 10, 1874; 47,323.08 acres",
+   "source": "GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands\", map 526, 47,323.08 acres, patented 1874-04-10; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886), p. 15 (archive.org item correctedreporto00cali): \"526 San Diego, pueblo land … 47,323.08 Patented April 10, 1874\". The row carried map no. 526 but no patent; the Bancroft case file for SD 390 does not mention the patent. Already carried in this site's download since 2026-10-25 (commit 09f9f75); blank in the Zenodo v1.0 deposit.",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "u-67",
+   "name": "u-67",
+   "field": "patent",
+   "was": "(blank)",
+   "now": "the City of San Diego; Apl. 10, 1874; 47,323.08 acres",
+   "source": "GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands\", map 526, 47,323.08 acres, patented 1874-04-10; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886), p. 15 (archive.org item correctedreporto00cali): \"526 San Diego, pueblo land … 47,323.08 Patented April 10, 1874\". The row carried map no. 526 but no patent; the Bancroft case file for SD 390 does not mention the patent. Already carried in this site's download since 2026-10-25 (commit 09f9f75); blank in the Zenodo v1.0 deposit.",
    "date": "2026-12-22"
   }
  ]

@@ -1,12 +1,15 @@
 # Ranchos register v1.1: release candidate
 
-*Built 2026-12-21, rebuilt 2026-12-22, by `scripts/build_v11_candidate.py`. Nothing here is published: data/ranchos-register.* stays byte-identical to the Zenodo v1.0 deposit until v1.1 is cut.*
+*Built 2026-12-21, rebuilt 2026-12-22, by `scripts/build_v11_candidate.py`. Nothing here is published. data/ranchos-register.* carries the v1.0 values apart from the San Diego pueblo patent (2 rows, 2026-10-25, now disclosed in errata) and the JSON header.*
 
 ## What the candidate contains
 - **672 rows**, the same as v1.0. Five rows are marked `docket_relation = duplicate` and none is removed: the four byte-identical pairs, plus San Joaquín ND 003, which is the same claim as SD 178.
 - **348 values changed on 228 rows.** Every one except the new `scotus_cite` column is listed on the errata page (296 entries; `UNDISCLOSED-CORRECTIONS.json` count 0).
 - Values changed by field: grantee 124, year 55, acres 41, patent_acres 37, patent_date 18, governor 16, glo_patent_no 16, governor+grantor_office 14, name 9, leagues 6, outcome 3, land_case 2, scotus_cite 2, era 2, patent_to 2, docket_relation 1.
-- **New columns:** `scotus_cite` (Supreme Court citations from Hoffman; two page numbers corrected against the official reports), `grantor_office` and `grantor_office_verbatim` (14 grants made by someone other than a governor), and `docket_relation`.
+- **Against the v1.0 deposit itself** (the bytes on Zenodo, not data/): **352 values differ in 250 rows**. That count includes the 6 San Diego pueblo values that data/ already carried. Listed one per line, with evidence, in the bundle's `CHANGES-v1.0-to-v1.1.csv`.
+- **New columns:** `grantor_office` and `grantor_office_verbatim` (14 grants made by someone other than a governor), and `docket_relation`. `scotus_cite` is NOT new: v1.0 had it on 14 rows, and v1.1 adds 29 citations from Hoffman (two page numbers corrected against the official reports).
+- **JSON types follow v1.0:** `acres` is an integer and empty optional fields are `null` (fixed 2026-12-22; the builder had been writing every value as text).
+- **`docket_relation` is re-checked against the final values:** La Laguna and the College Rancho (SD 388) no longer repeat one acreage, so both are `unresolved`.
 - The per-change record, with the evidence for each change, is in `CHANGES.json`.
 
 ## Checks run on the candidate
@@ -26,4 +29,4 @@
   - **Las Vírgenes stays open:** Bowman 8,878.76 (the register) against the 1886 report's 8,885.04. There is no plat in the case file, and the land office's annual reports give only counts.
 
 ## To cut the release (Aodhan)
-Copy `audit/v1.1-candidate/ranchos-register.{csv,json}` over `data/`, bump the version in `CITATION.cff` and the README, upload to Zenodo as a new version of DOI 10.5281/zenodo.22185500, and update the errata page so it says the corrections are applied in v1.1.
+The deposit bundle is built: `~/vault/06 Main Notes/Research Projects/ranchos-portal/_releases/ranchos-register-v1.1/` (six files; rebuild with `python3 scripts/make_release_bundle.py <v1.0 bundle dir> <out dir> <date>` if the upload is on a later day). The step-by-step is the vault note `ranchos-portal/v1.1-zenodo-new-version-2026-12-22.md`: Zenodo record 22185501, **New version**, swap in the six files, version 1.1.0, three description edits, publish. After publishing, the bundle's CSV and JSON go into data/ (so the site's download is again byte-identical to the deposit), CITATION.cff and LICENSE.md come from the bundle, and the errata page says the corrections are applied.

@@ -313,12 +313,47 @@ def main():
             deferred.append({"id": rid, "field": fld, "correction": now,
                              "reason": "errata entry is not a clean value: " + str(why)})
 
+    # 6. Re-check docket_relation against the FINAL values (2026-12-22). The column was
+    # proposed from the v1.0 values; 'share_of_grant' means every row on the docket
+    # repeats one patent acreage. Where the corrections above broke that (La Laguna's
+    # patent figures were blanked as the College Rancho's), the label no longer holds,
+    # so those rows fall back to 'unresolved', which is what the proposing script's own
+    # rule gives on these values.
+    def dkey(r):
+        m = re.match(r"\s*([NS])\.?\s*D\.?\s*0*(\d+)", r.get("land_case") or "")
+        return (m.group(1), int(m.group(2))) if m else None
+    groups = {}
+    for r in rows:
+        groups.setdefault(dkey(r), []).append(r)
+    broken = []   # decide every group first, then relabel, so order cannot matter
+    for r in rows:
+        if r["docket_relation"] == "share_of_grant":
+            g = [o for o in groups[dkey(r)] if o["docket_relation"] == "share_of_grant"]
+            if len({(o.get("patent_acres") or "") for o in g}) != 1 or not (r.get("patent_acres") or ""):
+                broken.extend(g)
+    for r in {id(o): o for o in broken}.values():
+        r["docket_relation"] = "unresolved"
+        tally["docket_relation: share_of_grant no longer holds -> unresolved"] += 1
+
     OUT.mkdir(parents=True, exist_ok=True)
     with open(OUT / "ranchos-register.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=hdr)
         w.writeheader()
         for r in rows:
             w.writerow(r)
+    # 2026-12-22: keep the JSON conventions of the v1.0 deposit, so v1.1 does not change
+    # any field's type under a reuser: acres is an integer (null when blank), and the
+    # optional fields that v1.0 wrote as null when empty stay null. The CSV is unaffected.
+    NULL_WHEN_EMPTY = ("patent_to", "patent_date", "patent_acres", "glo_patent_no",
+                       "bancroft_scan_url", "grantor_office", "grantor_office_verbatim")
+    def typed(r):
+        o = dict(r)
+        a = (o.get("acres") or "").replace(",", "").strip()
+        o["acres"] = int(a) if a else None
+        for f in NULL_WHEN_EMPTY:
+            if f in o and not (o[f] or "").strip():
+                o[f] = None
+        return o
     (OUT / "ranchos-register.json").write_text(json.dumps(
         {"title": "Ranchos of California: A Register of the Land Grants of Alta California",
          "version": "1.1-candidate", "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -328,7 +363,7 @@ def main():
                   "docket_relation added. The four byte-identical duplicate rows are MARKED, "
                   "not removed: whether the register holds 672 rows or 668 is an editorial "
                   "ruling, not a mechanical de-duplication."),
-         "count": len(rows), "records": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
+         "count": len(rows), "records": [typed(r) for r in rows]}, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "CHANGES.json").write_text(json.dumps(
         {"applied": applied, "deferred_for_a_human": deferred,
          "tally": dict(tally.most_common())}, ensure_ascii=False, indent=1), encoding="utf-8")

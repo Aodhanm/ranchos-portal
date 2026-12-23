@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 296,
+ "count": 298,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -1777,6 +1777,18 @@
    "field": "glo_patent_no",
    "from": "130",
    "to_note": "129 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "pueblo-pueblo-san-diego",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "(blank in the Zenodo v1.0 deposit)",
+   "to_note": "the City of San Diego; Apl. 10, 1874; 47,323.08 (already in data/ since 2026-10-25, commit 09f9f75; disclosed 2026-12-22)."
+  },
+  {
+   "id": "u-67",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "(blank in the Zenodo v1.0 deposit)",
+   "to_note": "the City of San Diego; Apl. 10, 1874; 47,323.08 (already in data/ since 2026-10-25, commit 09f9f75; disclosed 2026-12-22)."
   }
  ]
 }
