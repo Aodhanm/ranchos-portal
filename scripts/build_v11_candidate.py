@@ -178,7 +178,8 @@ def main():
                             "evidence": pc["why"][:220]})
             tally["scotus citation added, page corrected against the reports"] += 1
         else:
-            r["scotus_cite"] = s["hoffman_scotus_cite"]
+            # Hoffman prints "23 Howard, 273"; the register's own style (v1.0) is "23 How. 273".
+            r["scotus_cite"] = re.sub(r"\bHoward\b,?", "How.", s["hoffman_scotus_cite"]).replace("How. .", "How.")
             tally["scotus citation added"] += 1
 
     # The granting officer and his office. An EMPTY grantor_office is not a claim
@@ -236,7 +237,10 @@ def main():
     FIELD = {"grantee": "grantee", "grant year": "year", "granting governor": "governor",
              "adjudication outcome": "outcome", "acres": "acres", "patent acres": "patent_acres",
              "patent date": "patent_date", "name": "name", "leagues": "leagues",
-             "glo patent no": "glo_patent_no"}
+             "glo patent no": "glo_patent_no",
+             # 2026-12-23: these two were "unknown field" and deferred, which only
+             # worked because the September path had staged the same values
+             "era": "era", "land case": "land_case", "county": "county"}
     NUM = re.compile(r"^\s*([\d,]+(?:\.\d+)?)\s*$")
     def put(rid, f, v, e):
         r = idx[rid]

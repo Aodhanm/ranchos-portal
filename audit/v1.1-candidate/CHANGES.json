@@ -2435,6 +2435,223 @@
    "from": "130",
    "to": "129",
    "evidence": "errata 2026-12-22: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 544: \"San Antonio (do) A. M. Peralta\", map 129, patented June 25, 1874; State Surveyor-General, Corrected Report of "
+  },
+  {
+   "id": "rancho-nuestra-senora-refugio",
+   "field": "era",
+   "from": "spanish",
+   "to": "figueroa",
+   "evidence": "errata 2026-12-23: Follows from this row's corrected grant year and granting officer (errata of 2026-12-21): the grant was made in 1834 by Jose Figueroa, and `era` labels the administration in which a grant was made. The"
+  },
+  {
+   "id": "rancho-san-pascual",
+   "field": "era",
+   "from": "figueroa",
+   "to": "alvarado",
+   "evidence": "errata 2026-12-23: Follows from this row's corrected grant year and granting officer (errata of 2026-09-02): the grant was made in 1838 by Juan B. Alvarado, and `era` labels the administration in which a grant was made. "
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "field": "era",
+   "from": "interim",
+   "to": "alvarado",
+   "evidence": "errata 2026-12-23: Follows from this row's corrected grant year (erratum of 2026-12-21): the grant was made in 1839 by Alvarado, and `era` labels the administration in which a grant was made. The register's legend dates "
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "field": "era",
+   "from": "micheltorena",
+   "to": "alvarado",
+   "evidence": "errata 2026-12-23: Follows from this row's corrected grant year and granting officer (errata of 2026-12-21): the grant was made in 1840 by Juan B. Alvarado, and `era` labels the administration in which a grant was made. "
+  },
+  {
+   "id": "rancho-laguna-palos-colorados",
+   "field": "era",
+   "from": "interim",
+   "to": "alvarado",
+   "evidence": "errata 2026-12-23: Follows from this row's corrected grant year (erratum of 2026-11-26): the grant was made in 1841 by Alvarado, and `era` labels the administration in which a grant was made. The register's legend dates "
+  },
+  {
+   "id": "rancho-san-lorenzo-2",
+   "field": "era",
+   "from": "alvarado",
+   "to": "micheltorena",
+   "evidence": "errata 2026-12-23: Follows from this row's corrected grant year and granting officer (errata of 2026-12-21): the grant was made in 1843 by Manuel Micheltorena, and `era` labels the administration in which a grant was mad"
+  },
+  {
+   "id": "rancho-san-luis-conzaga",
+   "field": "era",
+   "from": "alvarado",
+   "to": "micheltorena",
+   "evidence": "errata 2026-12-23: Follows from this row's corrected grant year (erratum of 2026-09-02): the grant was made in 1843 by Micheltorena, and `era` labels the administration in which a grant was made. The register's legend da"
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "field": "era",
+   "from": "figueroa",
+   "to": "pico",
+   "evidence": "errata 2026-12-23: Follows from this row's corrected grant year and granting officer (errata of 2026-12-21): the grant was made in 1846 by Pío Pico, and `era` labels the administration in which a grant was made. The regi"
+  },
+  {
+   "id": "rancho-cienegas",
+   "field": "governor",
+   "from": "Micheltorena",
+   "to": "",
+   "evidence": "errata 2026-12-23: Bancroft land case file SD 353 (the source of this row's year erratum of 2026-12-21): the Board found the grant \"was dated in 1822 or 1823\", and of the 1843 application to Micheltorena that \"no formal "
+  },
+  {
+   "id": "rancho-cienegas",
+   "field": "era",
+   "from": "micheltorena",
+   "to": "unattributed",
+   "evidence": "errata 2026-12-23: Bancroft land case file SD 353 (the source of this row's year erratum of 2026-12-21): the Board found the grant \"was dated in 1822 or 1823\", and of the 1843 application to Micheltorena that \"no formal "
+  },
+  {
+   "id": "rancho-san-ysidro",
+   "field": "patent_to",
+   "from": "John Gilroy and Julian",
+   "to": "John Gilroy and Julian Martin",
+   "evidence": "errata 2026-12-23: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265808): \"Patent issued to John Gilroy and Julian Martin Sept. 27, 1867, for 4,460.67 acres\"; GLO Annual Report FY18"
+  },
+  {
+   "id": "rancho-san-ysidro",
+   "field": "patent_date",
+   "from": "Martin Sept. 27, 1867",
+   "to": "Sept. 27, 1867",
+   "evidence": "errata 2026-12-23: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265808): \"Patent issued to John Gilroy and Julian Martin Sept. 27, 1867, for 4,460.67 acres\"; GLO Annual Report FY18"
+  },
+  {
+   "id": "rancho-corte-madera-novato",
+   "field": "patent_to",
+   "from": "Juan",
+   "to": "Juan Martin",
+   "evidence": "errata 2026-12-23: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265494): \"Patent issued to Juan Martin May 23, 1862, for 8,878.82 acres\"; GLO Annual Report FY1881, table H H (archi"
+  },
+  {
+   "id": "rancho-corte-madera-novato",
+   "field": "patent_date",
+   "from": "Martin May 23, 1862",
+   "to": "May 23, 1862",
+   "evidence": "errata 2026-12-23: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265494): \"Patent issued to Juan Martin May 23, 1862, for 8,878.82 acres\"; GLO Annual Report FY1881, table H H (archi"
+  },
+  {
+   "id": "rancho-agua-hedionda",
+   "field": "patent_to",
+   "from": "Juan M.",
+   "to": "Juan M. Marron",
+   "evidence": "errata 2026-12-23: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267579): \"Patent issued to Juan M. Marron Dec. 12, 1872, for 13,311.01 acres\"; GLO Annual Report FY1881, table H H ("
+  },
+  {
+   "id": "rancho-agua-hedionda",
+   "field": "patent_date",
+   "from": "Marron Dec. 12, 1872",
+   "to": "Dec. 12, 1872",
+   "evidence": "errata 2026-12-23: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267579): \"Patent issued to Juan M. Marron Dec. 12, 1872, for 13,311.01 acres\"; GLO Annual Report FY1881, table H H ("
+  },
+  {
+   "id": "rancho-meganos",
+   "field": "patent_to",
+   "from": "Alice",
+   "to": "Alice Marsh",
+   "evidence": "errata 2026-12-23: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265467): \"Patent issued to Alice Marsh Aug. 19, 1867, for 13,316.00 acres\"; GLO Annual Report FY1881, table H H (arc"
+  },
+  {
+   "id": "rancho-meganos",
+   "field": "patent_date",
+   "from": "Marsh Aug. 19, 1867",
+   "to": "Aug. 19, 1867",
+   "evidence": "errata 2026-12-23: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265467): \"Patent issued to Alice Marsh Aug. 19, 1867, for 13,316.00 acres\"; GLO Annual Report FY1881, table H H (arc"
+  },
+  {
+   "id": "rancho-huichica",
+   "field": "patent_date",
+   "from": "Aug 3. 1859",
+   "to": "Aug. 3, 1859",
+   "evidence": "errata 2026-12-23: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 538: map 72, Huichica, 18,704.04 acres, patented 1859-08-03; State Surveyor-General, Corrected Report (1886), p. 8: "
+  },
+  {
+   "id": "rancho-coches",
+   "field": "patent_to",
+   "from": "Antonio Su\\u00f1ol, Paula Su\\u00f1ol de Sainsevain, and Henry M. Naglee",
+   "to": "Antonio Suñol, Paula Suñol de Sainsevain, and Henry M. Naglee",
+   "evidence": "errata 2026-12-23: Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded."
+  },
+  {
+   "id": "rancho-tularcitos",
+   "field": "patent_to",
+   "from": "the heirs of Jos\\u00e9 Higuera",
+   "to": "the heirs of José Higuera",
+   "evidence": "errata 2026-12-23: Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded."
+  },
+  {
+   "id": "rancho-san-leandro",
+   "field": "patent_to",
+   "from": "Jos\\u00e9 Joaqu\\u00edn Estudillo",
+   "to": "José Joaquín Estudillo",
+   "evidence": "errata 2026-12-23: Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded."
+  },
+  {
+   "id": "rancho-canada-verde-arroyo-purisima",
+   "field": "patent_to",
+   "from": "Jos\\u00e9 Antonio Alviso",
+   "to": "José Antonio Alviso",
+   "evidence": "errata 2026-12-23: Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded."
+  },
+  {
+   "id": "rancho-laguna-seca-1",
+   "field": "patent_to",
+   "from": "Liberta Cese\\u00f1a Bull et al",
+   "to": "Liberta Ceseña Bull et al",
+   "evidence": "errata 2026-12-23: Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded."
+  },
+  {
+   "id": "rancho-pulgas",
+   "field": "patent_to",
+   "from": "Mar\\u00eda de la Soledad Ortega de Arg\\u00fcello et al",
+   "to": "María de la Soledad Ortega de Argüello et al",
+   "evidence": "errata 2026-12-23: Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded."
+  },
+  {
+   "id": "rancho-san-pablo",
+   "field": "patent_to",
+   "from": "Joaqu\\u00edn Isidro Castro",
+   "to": "Joaquín Isidro Castro",
+   "evidence": "errata 2026-12-23: Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded."
+  },
+  {
+   "id": "pueblo-pueblo-san-jose",
+   "field": "patent_to",
+   "from": "the City of San Jos\\u00e9",
+   "to": "the City of San José",
+   "evidence": "errata 2026-12-23: Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded."
+  },
+  {
+   "id": "rancho-san-francisquito",
+   "field": "county",
+   "from": "",
+   "to": "Monterey",
+   "evidence": "errata 2026-12-23: Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267588): \"San Francisquito [Monterey County] José Abrego, Claimant. Case no. 247, Southern District\". The county ha"
+  },
+  {
+   "id": "rancho-san-francisquito-2",
+   "field": "county",
+   "from": "Monterey",
+   "to": "Santa Clara",
+   "evidence": "errata 2026-12-23: Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265799): \"San Francisquito, part (also called San Francisquito Palo Alto or Land in Santa Clara County) [Santa Clar"
+  },
+  {
+   "id": "rancho-san-joaquin-1",
+   "field": "county",
+   "from": "San Benito",
+   "to": "Orange",
+   "evidence": "errata 2026-12-23: Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268897): \"San Joaquín (also called \"Bolsa de San Joaquín\" or \"Cienegra de las Ranas\") [Orange County] José Sepulved"
+  },
+  {
+   "id": "rancho-san-joaquin-2",
+   "field": "county",
+   "from": "",
+   "to": "San Benito",
+   "evidence": "errata 2026-12-23: Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264495): \"San Joaquín (also called \"Rosa Morada\") [San Benito County] Cruz Cervantes, Claimant. Case no. 178\". The "
   }
  ],
  "deferred_for_a_human": [
@@ -2613,42 +2830,17 @@
    "in_v11_staged": false,
    "in_errata": false,
    "reason": "no unambiguous replacement value"
-  },
-  {
-   "id": "rancho-petaluma",
-   "field": "era",
-   "correction": "micheltorena",
-   "reason": "errata entry is not a clean value: unknown field"
-  },
-  {
-   "id": "rancho-pulgas",
-   "field": "era",
-   "correction": "interim",
-   "reason": "errata entry is not a clean value: unknown field"
-  },
-  {
-   "id": "u-6",
-   "field": "land case",
-   "correction": "SD 218",
-   "reason": "errata entry is not a clean value: unknown field"
-  },
-  {
-   "id": "u-77",
-   "field": "land case",
-   "correction": "ND 381",
-   "reason": "errata entry is not a clean value: unknown field"
   }
  ],
  "tally": {
-  "errata: applied": 175,
+  "errata: applied": 206,
   "applied": 171,
-  "errata: already so": 146,
+  "errata: already so": 170,
   "scotus citation added": 27,
   "errata: overrides an earlier staged value": 21,
   "deferred: correction is prose, not a value": 16,
   "grantor office recorded": 14,
   "dependent field change": 4,
-  "errata: deferred (unknown field)": 4,
   "scotus citation added, page corrected against the reports": 2,
   "docket_relation: share_of_grant no longer holds -> unresolved": 2
  }

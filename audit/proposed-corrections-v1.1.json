@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 298,
+ "count": 325,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -1789,6 +1789,168 @@
    "field": "patent_to/patent_date/patent_acres",
    "from": "(blank in the Zenodo v1.0 deposit)",
    "to_note": "the City of San Diego; Apl. 10, 1874; 47,323.08 (already in data/ since 2026-10-25, commit 09f9f75; disclosed 2026-12-22)."
+  },
+  {
+   "id": "rancho-nuestra-senora-refugio",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "figueroa (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-pascual",
+   "field": "era",
+   "from": "figueroa",
+   "to_note": "alvarado (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-punta-reyes",
+   "field": "era",
+   "from": "interim",
+   "to_note": "alvarado (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-santa-paula-saticoy",
+   "field": "era",
+   "from": "micheltorena",
+   "to_note": "alvarado (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-laguna-palos-colorados",
+   "field": "era",
+   "from": "interim",
+   "to_note": "alvarado (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-lorenzo-2",
+   "field": "era",
+   "from": "alvarado",
+   "to_note": "micheltorena (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-luis-conzaga",
+   "field": "era",
+   "from": "alvarado",
+   "to_note": "micheltorena (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "field": "era",
+   "from": "figueroa",
+   "to_note": "pico (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-cienegas",
+   "field": "governor",
+   "from": "Micheltorena",
+   "to_note": "(not established) (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-cienegas",
+   "field": "era",
+   "from": "micheltorena",
+   "to_note": "unattributed (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-ysidro",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "John Gilroy and Julian; Martin Sept. 27, 1867; 4,460.67 acres",
+   "to_note": "John Gilroy and Julian Martin; Sept. 27, 1867; 4,460.67 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-corte-madera-novato",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "Juan; Martin May 23, 1862; 8,878.82 acres",
+   "to_note": "Juan Martin; May 23, 1862; 8,878.82 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-agua-hedionda",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "Juan M.; Marron Dec. 12, 1872; 13,311.01 acres",
+   "to_note": "Juan M. Marron; Dec. 12, 1872; 13,311.01 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-meganos",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "Alice; Marsh Aug. 19, 1867; 13,316.00 acres",
+   "to_note": "Alice Marsh; Aug. 19, 1867; 13,316.00 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-huichica",
+   "field": "patent_date",
+   "from": "Aug 3. 1859",
+   "to_note": "Aug. 3, 1859 (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-coches",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "Antonio Su\\u00f1ol, Paula Su\\u00f1ol de Sainsevain, and Henry M. Naglee; Dec. 31, 1857; 2,219.34 acres",
+   "to_note": "Antonio Suñol, Paula Suñol de Sainsevain, and Henry M. Naglee; Dec. 31, 1857; 2,219.34 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-tularcitos",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "the heirs of Jos\\u00e9 Higuera; July 8, 1870; 4,394.35 acres",
+   "to_note": "the heirs of José Higuera; July 8, 1870; 4,394.35 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-leandro",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "Jos\\u00e9 Joaqu\\u00edn Estudillo; July 15, 1863; 6,829.58 acres",
+   "to_note": "José Joaquín Estudillo; July 15, 1863; 6,829.58 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-canada-verde-arroyo-purisima",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "Jos\\u00e9 Antonio Alviso; Dec. 15, 1865; 8,905.58 acres",
+   "to_note": "José Antonio Alviso; Dec. 15, 1865; 8,905.58 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-laguna-seca-1",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "Liberta Cese\\u00f1a Bull et al; Nov. 24, 1865; 19,972.92 acres",
+   "to_note": "Liberta Ceseña Bull et al; Nov. 24, 1865; 19,972.92 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-pulgas",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "Mar\\u00eda de la Soledad Ortega de Arg\\u00fcello et al; Oct. 2, 1857; 35,240.47 acres",
+   "to_note": "María de la Soledad Ortega de Argüello et al; Oct. 2, 1857; 35,240.47 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-pablo",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "Joaqu\\u00edn Isidro Castro; Jan. 31, 1873; 17,938.59 acres",
+   "to_note": "Joaquín Isidro Castro; Jan. 31, 1873; 17,938.59 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "pueblo-pueblo-san-jose",
+   "field": "patent_to/patent_date/patent_acres",
+   "from": "the City of San Jos\\u00e9; June 4, 1884; 55,891.77 acres",
+   "to_note": "the City of San José; June 4, 1884; 55,891.77 acres (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-francisquito",
+   "field": "county",
+   "from": "",
+   "to_note": "Monterey (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-francisquito-2",
+   "field": "county",
+   "from": "Monterey",
+   "to_note": "Santa Clara (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-joaquin-1",
+   "field": "county",
+   "from": "San Benito",
+   "to_note": "Orange (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-san-joaquin-2",
+   "field": "county",
+   "from": "",
+   "to_note": "San Benito (2026-12-23). Added 2026-12-23."
   }
  ]
 }

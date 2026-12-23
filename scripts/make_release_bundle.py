@@ -169,6 +169,10 @@ row was added or removed. By field: {fields_line}.
   land case files.
 - **Supreme Court citations:** {added_scotus} added from Hoffman (1862); two of Hoffman's page
   numbers were corrected against the official reports.
+- **Other fixes:** eras brought into line with corrected years and granting
+  officers; four counties that had followed misplaced map polygons; four patentee
+  names that had been split across the patentee and date fields; eight names stored
+  with escape codes instead of accented letters.
 - **Duplicate rows are marked, not removed** (`docket_relation` = `duplicate`).
 
 Every correction is listed, with its source, on the errata page above.

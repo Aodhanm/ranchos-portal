@@ -408,7 +408,7 @@
       '<span class="era" style="background:'+hexA(c,.2)+';color:'+c+'">'+esc(eraLabel[r.era]||'')+'</span>'+
       '<h2>'+esc(r.name)+'</h2><p class="sub">'+esc(r.county?r.county+' County':'Alta California')+' &middot; U.S. land case '+esc(r.land_case||'not recorded')+'</p>'+
       (r.summary?'<p class="summ">'+esc(r.summary)+'</p>':'')+
-      '<dl><dt>Granted</dt><dd>'+esc(r.year||'not recorded')+(r.governor?' by Gov. '+esc(r.governor):'')+'</dd>'+
+      '<dl><dt>Granted</dt><dd>'+esc(r.year||'not recorded')+(r.governor?' by '+((r.grantor_office&&r.grantor_office.toLowerCase()!=='governor')?esc(r.grantor_office):'Gov.')+' '+esc(r.governor):'')+'</dd>'+
       '<dt>Grantee</dt><dd>'+esc(r.grantee||'not recorded')+'</dd><dt>Size</dt><dd>'+(r.acres?'<b>'+fmt(r.acres)+'</b> acres':'not recorded')+(r.leagues?', '+esc(r.leagues)+' sq. leagues':'')+'</dd>'+
       '<dt>Outcome</dt><dd><b style="color:'+(rej?'#e79079':'#8FA06A')+'">'+esc(r.outcome||'not recorded')+'</b></dd></dl>'+
       (r.mapped?'<button class="mapbtn" onclick="__mapSearch(\''+esc(r.name).replace(/\\/g,'')+'\')">Show on the map &rarr;</button>'

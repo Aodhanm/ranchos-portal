@@ -4,9 +4,9 @@
 
 ## What the candidate contains
 - **672 rows**, the same as v1.0. Five rows are marked `docket_relation = duplicate` and none is removed: the four byte-identical pairs, plus San Joaquín ND 003, which is the same claim as SD 178.
-- **348 values changed on 228 rows.** Every one except the new `scotus_cite` column is listed on the errata page (296 entries; `UNDISCLOSED-CORRECTIONS.json` count 0).
-- Values changed by field: grantee 124, year 55, acres 41, patent_acres 37, patent_date 18, governor 16, glo_patent_no 16, governor+grantor_office 14, name 9, leagues 6, outcome 3, land_case 2, scotus_cite 2, era 2, patent_to 2, docket_relation 1.
-- **Against the v1.0 deposit itself** (the bytes on Zenodo, not data/): **352 values differ in 250 rows**. That count includes the 6 San Diego pueblo values that data/ already carried. Listed one per line, with evidence, in the bundle's `CHANGES-v1.0-to-v1.1.csv`.
+- **379 values changed on 239 rows** by the builder (its own count, against data/). Every one except the new `scotus_cite` values is on the errata page (325 entries; `UNDISCLOSED-CORRECTIONS.json` count 0).
+- Values changed by field: grantee 124, year 55, acres 41, patent_acres 37, patent_date 23, governor 17, glo_patent_no 16, governor+grantor_office 14, patent_to 14, era 11, name 9, leagues 6, county 4, outcome 3, land_case 2, scotus_cite 2, docket_relation 1.
+- **Against the v1.0 deposit itself** (the bytes on Zenodo, not data/): **383 values differ in 260 rows** (rebuilt 2026-12-23). That count includes the 6 San Diego pueblo values that data/ already carried. Listed one per line, with evidence, in the bundle's `CHANGES-v1.0-to-v1.1.csv`.
 - **New columns:** `grantor_office` and `grantor_office_verbatim` (14 grants made by someone other than a governor), and `docket_relation`. `scotus_cite` is NOT new: v1.0 had it on 14 rows, and v1.1 adds 29 citations from Hoffman (two page numbers corrected against the official reports).
 - **JSON types follow v1.0:** `acres` is an integer and empty optional fields are `null` (fixed 2026-12-22; the builder had been writing every value as text).
 - **`docket_relation` is re-checked against the final values:** La Laguna and the College Rancho (SD 388) no longer repeat one acreage, so both are `unresolved`.
@@ -27,6 +27,14 @@
   - **El Sobrante, Vallecitos de San Marcos, Las Cruces:** the 1886 figures are the 1881 table's pre-patent figures carried forward to the cent. Bowman's patent figure, which the register carries, is the only witness to the patent area.
   - **Arroyo Seco (Torre)** agrees to the acre everywhere; the tables differ only in the cents (.75 / .35). **Lomas de la Purificación** differs only in the cents (.39 / .30 / .38).
   - **Las Vírgenes stays open:** Bowman 8,878.76 (the register) against the 1886 report's 8,885.04. There is no plat in the case file, and the land office's annual reports give only counts.
+
+## Settled 2026-12-23
+- **Eras that never followed a corrected year or grantor (9):** era errata posted, e.g. San Pascual, now 1838 by Alvarado, was still `figueroa`. Ciénegas: the Board found the grant "dated in 1822 or 1823" and no action by Micheltorena, so governor is blank and era `unattributed`. 18 rows still fail an era-versus-year check: the 1822-24 (Argüello, Solá) and 1831 (Victoria) grants, which the era vocabulary has no class for, compound grantors, and u-121. That is a vocabulary ruling, not applied.
+- **Patentee names split by the import (4):** Bowman's "Patent issued to Juan Martin May 23, 1862" had been split at the first "Mar" (Martin, Marron, Marsh). Fixed from Bowman and the 1881 table; Huichica's "Aug 3. 1859" too.
+- **Escape codes in 8 patentee names** ("Jos\u00e9"): decoded.
+- **Four counties** that had followed the San Francisquito and San Joaquín polygons, which the 2026-12-21 swap put back without the county field.
+- **Supreme Court citation style:** the 27 taken from Hoffman now read "How." like the rest.
+- **The site now shows v1.1's values** (scripts/sync_portal_to_v11.py into ranchos-data.js; every page rebuilt). Only the download keeps v1.0 until the deposit.
 
 ## To cut the release (Aodhan)
 The deposit bundle is built: `~/vault/06 Main Notes/Research Projects/ranchos-portal/_releases/ranchos-register-v1.1/` (six files; rebuild with `python3 scripts/make_release_bundle.py <v1.0 bundle dir> <out dir> <date>` if the upload is on a later day). The step-by-step is the vault note `ranchos-portal/v1.1-zenodo-new-version-2026-12-22.md`: Zenodo record 22185501, **New version**, swap in the six files, version 1.1.0, three description edits, publish. After publishing, the bundle's CSV and JSON go into data/ (so the site's download is again byte-identical to the deposit), CITATION.cff and LICENSE.md come from the bundle, and the errata page says the corrections are applied.

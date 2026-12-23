@@ -352,7 +352,7 @@ def main():
             if pt.get('acres'):
                 bits.append(f"{esc(pt['acres'])} acres")
             if pt.get('glo'):
-                bits.append(f"General Land Office patent no. {esc(pt['glo'])}")
+                bits.append(f"General Land Office map no. {esc(pt['glo'])}")
             if bits:
                 src = f' <span class="kicker" style="display:inline">({esc(pt["source"])})</span>' if pt.get('source') else ''
                 facts.append(('U.S. patent', ', '.join(bits) + src))
@@ -481,7 +481,7 @@ def main():
              '<p class="kicker">Download the full dataset: '
              '<a href="/data/ranchos-register.csv">CSV</a> &middot; '
              '<a href="/data/ranchos-register.json">JSON</a> &middot; CC BY 4.0. '
-             'Every field below, plus the U.S. patent, GLO patent number, land-case scan and Supreme Court citation.</p>'
+             'Every field below, plus the U.S. patent, GLO map number, land-case scan and Supreme Court citation.</p>'
              f'<p class="summ">Every grant and claim we hold: <b>{c["total"]}</b> records across '
              f'{c["counties"]} counties, of which <b>{c["mapped"]}</b> have a mapped boundary and their own '
              'page. The remaining ' + str(c['unmapped']) + ' are claims recorded in the United States land '

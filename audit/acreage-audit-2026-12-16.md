@@ -120,4 +120,12 @@ Left as they are: La Habra (462: Bowman and 1886; 1881 prints 452), San Antonio 
 
 **How to catch it:** within each catalogue record, compare the associated-numbers line with Bowman's note; where they differ, the tables decide. Also flag any map number that two different grants share.
 
+## 2026-12-23: the site brought up to v1.1, and what that turned up
+The grant pages, the register table and the map read `DATA` in ranchos-data.js, which still carried the v1.0 values; only the errata page showed the corrections. `scripts/sync_portal_to_v11.py` now applies exactly the v1.0 → v1.1 delta (a field changes only where DATA still holds the v1.0 value; summaries are patched only at the fixed phrase, once). Doing it exposed:
+- **Eras not following corrected years or grantors** (9 errata; Ciénegas's grantor blanked, see the release notes).
+- **Patentee names split at "Mar"** (Martin, Marron, Marsh: 4 errata from Bowman and the 1881 table) and Huichica's date.
+- **Escape codes in 8 patentee names**, shown raw on the pages.
+- **Counties left behind by the 2026-12-21 polygon swap** (4 errata). The swap had moved the polygons and the county sentence but not the `county` field, and the grant pages had not been rebuilt since, so they still showed the old county.
+- **Open, not fixed:** compared with the Bancroft catalogue titles, about 35 u-rows carry the county of the time (Monterey for San Benito, Los Angeles for Orange) although the field promises the modern county; about six single-county rows disagree (e.g. San Pedro ND 82 Marin vs the catalogue's San Mateo; Los Cerritos SD 17 Orange vs Los Angeles); 143 rows are blank where the catalogue names a county. Suisun's citation "17 How. 524" has no case beginning on that page in the Library of Congress set.
+
 **Gate fix (2026-12-21):** `acreage_gate.py` used to treat a row as disclosed if it had *any* erratum, so a grantee correction could hide an acreage flag. It now counts only errata on acreage, leagues, patent, name or duplicate fields, plus the accepted list.

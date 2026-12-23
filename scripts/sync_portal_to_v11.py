@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Carry the v1.0 -> v1.1 register corrections into the portal's DATA object.
+
+Usage:
+  python3 scripts/sync_portal_to_v11.py DEPOSIT_V10_DIR            # dry run: report only
+  python3 scripts/sync_portal_to_v11.py DEPOSIT_V10_DIR --write    # rewrite ranchos-data.js
+
+Every page and the map read DATA in ranchos-data.js, which until now carried the
+v1.0 values, so the grant pages showed figures the errata page says are wrong.
+This applies exactly the delta between the v1.0 deposit and the v1.1 candidate:
+  * a field is changed only where DATA still holds the v1.0 value (anything else
+    is reported as a conflict and left alone);
+  * the prose summary is patched only by replacing the exact old value, once;
+    a summary where the old value is absent or ambiguous is reported, not guessed;
+  * grantor_office / grantor_office_verbatim are added where v1.1 has them, so a
+    grant made by an alcalde or acting governor is not shown as "Gov.";
+  * new Supreme Court citations get their Library of Congress U.S. Reports PDF.
+Nothing outside the DATA object changes; DATA round-trips byte for byte.
+"""
+import json, re, sys
+from pathlib import Path
+
+sys.path.insert(0, "/Users/aodhan/vault-harness/scripts")
+import harness_safety as hs
+
+REPO = Path(__file__).resolve().parent.parent
+JS = REPO / "ranchos-data.js"
+SIMPLE = ["name", "year", "era", "governor", "grantee", "acres", "leagues", "county", "land_case", "outcome"]
+PATENT = {"patent_to": "to", "patent_date": "date", "patent_acres": "acres", "glo_patent_no": "glo"}
+
+
+def n(v):
+    return "" if v is None else str(v).strip()
+
+
+def loc_url(cite):
+    """Library of Congress PDF for a Howard / Wallace / U.S. citation, else None."""
+    m = re.match(r"(\d+) (How\.|Wall\.|U\.S\.) (\d+)$", cite.strip())
+    if not m:
+        return None
+    v, rep, p = int(m.group(1)), m.group(2), int(m.group(3))
+    vol = v + 41 if rep == "How." else v + 67 if rep == "Wall." else v
+    return (f"https://tile.loc.gov/storage-services/service/ll/usrep/usrep{vol:03d}/"
+            f"usrep{vol:03d}{p:03d}/usrep{vol:03d}{p:03d}.pdf")
+
+
+def main(dep_dir, write):
+    s = JS.read_text(encoding="utf-8")
+    m = re.search(r"const\s+DATA\s*=\s*", s)
+    i = s.index("{", m.end())
+    D, j = json.JSONDecoder().raw_decode(s[i:])
+    assert json.dumps(D, ensure_ascii=False, separators=(",", ":")) == s[i:i + j], "DATA does not round-trip"
+    P = {r["id"]: r for r in D["records"]}
+    color = {l["id"]: l["color"] for l in D["legend"]}
+    V0 = {r["id"]: r for r in json.load(open(Path(dep_dir) / "ranchos-register.json", encoding="utf-8"))["records"]}
+    V1 = {r["id"]: r for r in json.load(open(REPO / "audit/v1.1-candidate/ranchos-register.json", encoding="utf-8"))["records"]}
+
+    applied, conflicts, summ_todo, url_todo = [], [], [], []
+    for rid, new in V1.items():
+        r, old = P.get(rid), V0[rid]
+        if r is None:
+            continue
+        summ = r.get("summary") or ""
+        # ---- simple fields ----
+        for f in SIMPLE:
+            if n(old.get(f)) == n(new.get(f)):
+                continue
+            if n(r.get(f)) == n(new.get(f)):
+                continue  # already carries the v1.1 value
+            if n(r.get(f)) != n(old.get(f)):
+                conflicts.append((rid, f, n(r.get(f)), n(old.get(f)), n(new.get(f))))
+                continue
+            r[f] = new.get(f) if f != "acres" else new.get("acres")
+            applied.append((rid, f, n(old.get(f)), n(new.get(f))))
+            if f == "era":
+                r["color"] = color[new["era"]]
+            # summary: replace the old value only in its fixed position in the sentence,
+            # and only if that phrase occurs exactly once; otherwise report it
+            o, w = n(old.get(f)), n(new.get(f))
+            if f in ("era", "leagues", "name", "county") or not o:
+                continue
+            form = {"year": ("Granted {}", "Granted {}"), "governor": ("by Gov. {}", "\x00GOV\x00"),
+                    "grantee": (" to {}.", " to {}."), "land_case": ("land case {}", "land case {}"),
+                    "outcome": (": {}.", ": {}."), "acres": ("{} acres", "{} acres")}[f]
+            if f == "acres":
+                o = f"{old['acres']:,}"
+                w = f"{new['acres']:,}" if new.get("acres") is not None else ""
+            phrase = form[0].format(o)
+            # the other fixed forms some summaries use
+            if summ.count(phrase) != 1:
+                alt = {"governor": "by {}", "grantee": "Grantee: {}."}.get(f)
+                if alt and summ.count(alt.format(o)) == 1:
+                    phrase = alt.format(o)
+                    if f == "grantee":
+                        form = (alt, alt)
+            cnt = summ.count(phrase)
+            if cnt == 1 and f == "governor" and not w:
+                summ = summ.replace(" " + phrase, "", 1)   # grantor no longer established
+            elif cnt == 1 and (w or f == "governor"):
+                summ = summ.replace(phrase, form[1].format(w) if f != "governor" else form[1])
+            elif o in summ:
+                summ_todo.append((rid, f, o, w, r.get("summary")))
+        # ---- granting officer ----
+        off = n(new.get("grantor_office"))
+        if off:
+            r["grantor_office"] = off
+            if n(new.get("grantor_office_verbatim")):
+                r["grantor_office_verbatim"] = n(new.get("grantor_office_verbatim"))
+            applied.append((rid, "grantor_office", "", off))
+        if "\x00GOV\x00" in summ:
+            title = "Gov." if (not off or off.lower() == "governor") else off
+            summ = summ.replace("\x00GOV\x00", f"by {title} {n(new.get('governor'))}")
+        if summ != (r.get("summary") or ""):
+            r["summary"] = summ
+        # ---- patent ----
+        for f, k in PATENT.items():
+            if n(old.get(f)) == n(new.get(f)):
+                continue
+            pt = r.get("patent") or {}
+            if n(pt.get(k)) == n(new.get(f)):
+                continue  # already carries the v1.1 value
+            if n(pt.get(k)) != n(old.get(f)):
+                conflicts.append((rid, f, n(pt.get(k)), n(old.get(f)), n(new.get(f))))
+                continue
+            if n(new.get(f)):
+                pt[k] = n(new.get(f))
+            else:
+                pt.pop(k, None)
+            if pt:
+                r["patent"] = pt
+            else:
+                r.pop("patent", None)
+            applied.append((rid, f, n(old.get(f)), n(new.get(f))))
+        # ---- Supreme Court citation ----
+        if n(old.get("scotus_cite")) != n(new.get("scotus_cite")):
+            have = "; ".join(c.get("cite", "") for c in (r.get("scotus") or []))
+            if n(have) == n(new.get("scotus_cite")):
+                pass  # already carries the v1.1 value
+            elif n(have) != n(old.get("scotus_cite")):
+                conflicts.append((rid, "scotus_cite", have, n(old.get("scotus_cite")), n(new.get("scotus_cite"))))
+            else:
+                lst = []
+                for c in n(new.get("scotus_cite")).split(";"):
+                    c = c.strip()
+                    u = loc_url(c)
+                    if not u:
+                        url_todo.append((rid, c))
+                    lst.append({"cite": c, "url": u})
+                r["scotus"] = lst
+                applied.append((rid, "scotus_cite", n(old.get("scotus_cite")), n(new.get("scotus_cite"))))
+
+    print(f"applied {len(applied)} field changes on {len({a[0] for a in applied})} records")
+    print(f"conflicts (DATA no longer holds the v1.0 value; left alone): {len(conflicts)}")
+    for c in conflicts:
+        print("   ", c)
+    print(f"summaries not patched cleanly: {len(summ_todo)}")
+    for t in summ_todo:
+        print("   ", t)
+    print(f"citations without a Library of Congress link: {url_todo}")
+    if write:
+        out = s[:i] + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + s[i + j:]
+        hs.check_not_frozen()
+        hs.safe_write(JS, out, verify=lambda p: p.read_text(encoding="utf-8") == out)
+        print("wrote", JS)
+    return applied
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    main(sys.argv[1], "--write" in sys.argv)
