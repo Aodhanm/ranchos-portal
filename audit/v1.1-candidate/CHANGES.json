@@ -2344,6 +2344,97 @@
    "from": "48556",
    "to": "47323",
    "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands … City of San Diego … Patented April 10, 1874 … 47,323.08\"; Corrected Report of Spanis"
+  },
+  {
+   "id": "rancho-san-gabriel",
+   "field": "glo_patent_no",
+   "from": "453",
+   "to": "417",
+   "evidence": "errata 2026-12-22: Bowman, as quoted in the Bancroft catalogue record for the case file (digicoll.lib.berkeley.edu/record/266098): \"No. 417 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item "
+  },
+  {
+   "id": "rancho-san-gabriel-2",
+   "field": "glo_patent_no",
+   "from": "415",
+   "to": "416",
+   "evidence": "errata 2026-12-22: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267526): \"No. 416 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00"
+  },
+  {
+   "id": "rancho-san-benito",
+   "field": "glo_patent_no",
+   "from": "303",
+   "to": "304",
+   "evidence": "errata 2026-12-22: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265818): \"No. 304 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00"
+  },
+  {
+   "id": "rancho-san-bernardo",
+   "field": "glo_patent_no",
+   "from": "306",
+   "to": "326",
+   "evidence": "errata 2026-12-22: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/266078): \"No. 326 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00"
+  },
+  {
+   "id": "rancho-alisal-1",
+   "field": "glo_patent_no",
+   "from": "267",
+   "to": "265",
+   "evidence": "errata 2026-12-22: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268906): \"No. 265 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00"
+  },
+  {
+   "id": "rancho-santa-rita",
+   "field": "glo_patent_no",
+   "from": "323",
+   "to": "371",
+   "evidence": "errata 2026-12-22: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267561): \"No. 371 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00"
+  },
+  {
+   "id": "rancho-castac",
+   "field": "glo_patent_no",
+   "from": "346",
+   "to": "345",
+   "evidence": "errata 2026-12-22: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268971): \"No. 345 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00"
+  },
+  {
+   "id": "rancho-vallecitos-san-marcos",
+   "field": "glo_patent_no",
+   "from": "200",
+   "to": "517",
+   "evidence": "errata 2026-12-22: Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264215): \"No. 517 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00"
+  },
+  {
+   "id": "rancho-lompoc",
+   "field": "glo_patent_no",
+   "from": "239",
+   "to": "374",
+   "evidence": "errata 2026-12-22: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 539: map 374, Lompoc, 42,085.44 acres, Nov. 3, 1873; State Surveyor-General, Corrected Report of Spanish and Mexican"
+  },
+  {
+   "id": "rancho-san-miguelito",
+   "field": "glo_patent_no",
+   "from": "335",
+   "to": "309",
+   "evidence": "errata 2026-12-22: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 546: map 309, San Miguelito (Miguel Avila), 14,198.20 acres, Feb. 23, 1877; State Surveyor-General, Corrected Report"
+  },
+  {
+   "id": "rancho-san-miguelito-1",
+   "field": "glo_patent_no",
+   "from": "",
+   "to": "335",
+   "evidence": "errata 2026-12-22: State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 16: \"335 San Miguelito … August 8, 1867\". GLO Annual Report FY1881, table H H"
+  },
+  {
+   "id": "rancho-san-antonio-2",
+   "field": "glo_patent_no",
+   "from": "130",
+   "to": "129",
+   "evidence": "errata 2026-12-22: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 544: \"San Antonio (do) A. M. Peralta\", map 129, patented June 25, 1874; State Surveyor-General, Corrected Report of "
+  },
+  {
+   "id": "rancho-san-antonio-3",
+   "field": "glo_patent_no",
+   "from": "130",
+   "to": "129",
+   "evidence": "errata 2026-12-22: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 544: \"San Antonio (do) A. M. Peralta\", map 129, patented June 25, 1874; State Surveyor-General, Corrected Report of "
   }
  ],
  "deferred_for_a_human": [
@@ -2549,8 +2640,8 @@
   }
  ],
  "tally": {
+  "errata: applied": 175,
   "applied": 171,
-  "errata: applied": 162,
   "errata: already so": 140,
   "scotus citation added": 27,
   "errata: overrides an earlier staged value": 21,

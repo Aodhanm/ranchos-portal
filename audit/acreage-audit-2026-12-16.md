@@ -90,4 +90,34 @@ Each ruling rests on the Bancroft Library's catalogue record for the land-case f
 
 All three are in `audit/gate-accepted.json` with their sources. The gate now flags nothing on the register or on the v1.1 candidate. Redrawing the New Helvetia boundary or splitting Tucho would need a survey plat.
 
+## 2026-12-22: the seven held acreages, and map numbers
+All 610 Bancroft catalogue records the register links to were fetched and compared with the v1.1 candidate.
+
+**Bowman is not an independent witness for the register.** In 22 rows Bowman's patent acreage, as quoted in the catalogue, differs from the corrected v1.1 value. In all 22 the register originally carried Bowman's figure, and both government tables corrected it (for example Suey 43,834.27 for 48,834.27, Chimiles 762.44 for 17,762.44). The same holds for 15 patent dates. So where Bowman agrees with the register, that is often one source counted twice. No new acreage or date errors were found.
+
+**The seven acreages held on 2026-12-21 (no change to any):**
+- **Caymus (ND 32), 11,814.52: right.** Both tables print 11,886.63 (1881 misprints .53). That is the 1857 survey's area. The plat (Bancroft Land Case Map E-69, digicoll record 79414) reads "Containing 11,886 63/100 Acres", then "Area as above 11886.63 Acres / Cut off 72.11 / Leaving in Survey 11,814.52 Acres" (two strips of 32.31 and 39.80 acres), and is labelled "Attached to Decree approving Survey, filed Aug 14, 1861". The 1863 patent is for the reduced area.
+- **El Sobrante (ND 403), Vallecitos de San Marcos (SD 192), Las Cruces (ND 430):** the 1886 areas (20,565.42; 8,975.17; 8,888.00) equal the 1881 table's to the cent, and the 1881 table lists all three as unpatented. So 1886 carried the pre-patent figure forward and added the 1883 patent date. It is not a witness to the patent area. The register follows Bowman's patent figures, the only witness found. The 1879 claim survey of Las Cruces (Land Case Map E-935) gives 8,144.86, which is neither figure.
+- **Arroyo Seco (Torre, SD 40):** the register and Bowman have 16,523; 1881 has 16,523.75; 1886 has 16,523.35. They agree to the acre.
+- **Lomas de la Purificación (SD 115):** the register and Bowman have 13,341.39; 1881 has .30; 1886 has .38 (re-read at full zoom). The difference is in the cents only.
+- **Las Vírgenes (SD 265): still open.** Bowman (the register) has 8,878.76; 1886 has 8,885.04; 1881 has no row. The case file holds only diseños, and the GLO annual reports for FY1883 and FY1884 give counts, not names. Settling it needs the patent or its record.
+
+**Map numbers: 13 corrections (errata, 2026-12-22).** The register's `glo_patent_no` came from the "Associated Case Numbers: GLO N" line of the catalogue record. In these rows that line carries another grant's number, often a neighbouring one. Bowman's own note in the same record ("No. N General Land Office map") and both tables give the right one:
+- San Gabriel SD 063: 453 → 417
+- San Gabriel SD 139: 415 → 416
+- San Benito: 303 → 304
+- San Bernardo (Cane): 306 → 326
+- El Alisal (Bernal): 267 → 265
+- Santa Rita (Malo): 323 → 371
+- Castac: 346 → 345
+- Vallecitos de San Marcos: 200 → 517 (200 is Las Uvas)
+- Lompoc: 239 → 374 (239 is Lomerías Muertas)
+- San Miguelito (Ábila, SD 037): 335 → 309
+- San Miguelito (Gonzales, SD 018): blank → 335 (1886; 1881 prints 35, read as a dropped digit)
+- San Antonio, A. M. Peralta's part (two ND 098 rows): 130 → 129
+
+Left as they are: La Habra (462: Bowman and 1886; 1881 prints 452), San Antonio (Ygnacio Peralta) 130, and Sausal 264 (the 1881 table's 129 and 284 are slips). Boca de la Cañada del Pinole 125, Ausaymas y San Felipe 233 and Los Putos 88 are right; Bowman's notes (225, 223, 68) are the slips. San Gabriel 452 is the two Sexton tracts, listed jointly in 1881 (1886 prints "452 } 418" without saying which is which).
+
+**How to catch it:** within each catalogue record, compare the associated-numbers line with Bowman's note; where they differ, the tables decide. Also flag any map number that two different grants share.
+
 **Gate fix (2026-12-21):** `acreage_gate.py` used to treat a row as disclosed if it had *any* erratum, so a grantee correction could hide an acreage flag. It now counts only errata on acreage, leagues, patent, name or duplicate fields, plus the accepted list.

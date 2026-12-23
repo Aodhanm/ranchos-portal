@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 283,
+ "count": 296,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -1699,6 +1699,84 @@
    "field": "outcome",
    "from": "",
    "to_note": "Rejected (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
+  },
+  {
+   "id": "rancho-san-gabriel",
+   "field": "glo_patent_no",
+   "from": "453",
+   "to_note": "417 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-san-gabriel-2",
+   "field": "glo_patent_no",
+   "from": "415",
+   "to_note": "416 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-san-benito",
+   "field": "glo_patent_no",
+   "from": "303",
+   "to_note": "304 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-san-bernardo",
+   "field": "glo_patent_no",
+   "from": "306",
+   "to_note": "326 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-alisal-1",
+   "field": "glo_patent_no",
+   "from": "267",
+   "to_note": "265 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-santa-rita",
+   "field": "glo_patent_no",
+   "from": "323",
+   "to_note": "371 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-castac",
+   "field": "glo_patent_no",
+   "from": "346",
+   "to_note": "345 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-vallecitos-san-marcos",
+   "field": "glo_patent_no",
+   "from": "200",
+   "to_note": "517 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-lompoc",
+   "field": "glo_patent_no",
+   "from": "239",
+   "to_note": "374 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-san-miguelito",
+   "field": "glo_patent_no",
+   "from": "335",
+   "to_note": "309 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-san-miguelito-1",
+   "field": "glo_patent_no",
+   "from": "",
+   "to_note": "335 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-san-antonio-2",
+   "field": "glo_patent_no",
+   "from": "130",
+   "to_note": "129 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
+  },
+  {
+   "id": "rancho-san-antonio-3",
+   "field": "glo_patent_no",
+   "from": "130",
+   "to_note": "129 (ruling of 2026-12-22; see audit/acreage-audit-2026-12-16.md, section 2026-12-22). Added 2026-12-22."
   }
  ]
 }

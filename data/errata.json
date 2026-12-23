@@ -1,7 +1,7 @@
 {
  "title": "Errata",
  "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. IMPORTANT: these corrections are DISCLOSED here but are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json remain byte-identical to the Zenodo v1.0 deposit so that the published DOI keeps resolving to exactly the data that was deposited; the corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its erroneous value in the table and in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "entries": [
   {
    "id": "rancho-atascadero",
@@ -2549,6 +2549,123 @@
    "now": "Rejected",
    "source": "Bancroft land case file ND 381: Register blank, but the claim was finally REJECTED. Commission confirmed 6 Nov 1855 (decree stamped PAGE 195, Felch/Thompson/Farwell); U.S. appealed (AG notice 11 Feb 1856, stamped PAGE 198); District Court decree 19 Feb 1862 reversed and rejected, quoted in the SCOTUS mandate stamped PAGE 377: 'there is error in the decree of the said board of Commissioners, and the said decree is hereby reversed... the claim of the appellees Josefa de Haro et al, is invalid and the same is hereby rejected, and the petition... …",
    "date": "2026-12-21"
+  },
+  {
+   "id": "rancho-san-gabriel",
+   "name": "rancho-san-gabriel",
+   "field": "glo patent no",
+   "was": "453",
+   "now": "417",
+   "source": "Bowman, as quoted in the Bancroft catalogue record for the case file (digicoll.lib.berkeley.edu/record/266098): \"No. 417 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 545: map 417, San Gabriel tract (Ledesma), 22.21 acres, patented June 20, 1871; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 15: 417, patented June 20, 1871. No. 453 is the Domingo tract near San Gabriel (22.34 acres, Aug. 23, 1871; the register row for SD 058).",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-san-gabriel-2",
+   "name": "rancho-san-gabriel-2",
+   "field": "glo patent no",
+   "was": "415",
+   "now": "416",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267526): \"No. 416 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 545: map 416, San Gabriel tract (Courtney), 49.29 acres, June 20, 1871; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 15: 416. No. 415 is San Pascual (Garfias).",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-san-benito",
+   "name": "rancho-san-benito",
+   "field": "glo patent no",
+   "was": "303",
+   "now": "304",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265818): \"No. 304 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 544: map 304, San Benito, 6,671.08 acres, Sept. 6, 1869; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 14: 304, patented September 6, 1869. No. 303 is San Bernabé.",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-san-bernardo",
+   "name": "rancho-san-bernardo",
+   "field": "glo patent no",
+   "was": "306",
+   "now": "326",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/266078): \"No. 326 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 544: map 326, San Bernardo (Cantua), 4,379.42 acres, Apr. 1, 1865; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 14: 326, patented April 1, 1865. No. 306 is San Bernardo (Soberanes).",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-alisal-1",
+   "name": "rancho-alisal-1",
+   "field": "glo patent no",
+   "was": "267",
+   "now": "265",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268906): \"No. 265 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 533: map 265, El Alisal, 5,941.12 acres, Aug. 9, 1866; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 3: 265, 5,941.12. No. 267 is the other Alisal tract (2,971.26; Hartnell).",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-santa-rita",
+   "name": "rancho-santa-rita",
+   "field": "glo patent no",
+   "was": "323",
+   "now": "371",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267561): \"No. 371 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 547: map 371, Santa Rita (Malo), 13,316.05 acres, June 25, 1875. No. 323 is Santa Rosa (Estrada).",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-castac",
+   "name": "rancho-castac",
+   "field": "glo patent no",
+   "was": "346",
+   "now": "345",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268971): \"No. 345 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 536: map 345, \"Castec\", 22,178.28 acres, Nov. 27, 1866. No. 346 is Los Álamos y Agua Caliente (State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 3).",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-vallecitos-san-marcos",
+   "name": "rancho-vallecitos-san-marcos",
+   "field": "glo patent no",
+   "was": "200",
+   "now": "517",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264215): \"No. 517 General Land Office map\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 548: map 517, Vallecitos de San Marcos; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 19: 517, patented March 1, 1883. No. 200 is Las Uvas (11,079.93 acres, 1860), which the register also numbers 200.",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-lompoc",
+   "name": "rancho-lompoc",
+   "field": "glo patent no",
+   "was": "239",
+   "now": "374",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 539: map 374, Lompoc, 42,085.44 acres, Nov. 3, 1873; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 9: \"374 Lompoc … Patented November 3, 1873\". No. 239 is Lomerías Muertas in both tables, and in Bowman's note on that grant. Bowman gives no map number for Lompoc.",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-san-miguelito",
+   "name": "rancho-san-miguelito",
+   "field": "glo patent no",
+   "was": "335",
+   "now": "309",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 546: map 309, San Miguelito (Miguel Avila), 14,198.20 acres, Feb. 23, 1877; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 16: \"309 San Miguelito … February 23, 1877\". No. 335 is the other San Miguelito, Gonzales's 1867 patent (SD 018).",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-san-miguelito-1",
+   "name": "rancho-san-miguelito-1",
+   "field": "glo patent no",
+   "was": "(blank)",
+   "now": "335",
+   "source": "State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 16: \"335 San Miguelito … August 8, 1867\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 546, prints 35 for this grant (Mariana Gonzales, 22,135.89 acres, Aug. 8, 1867); every other San Luis Obispo grant on these pages is numbered in the 300s, so the 1881 figure is read as a dropped digit (an inference). Bowman's note on this case (digicoll.lib.berkeley.edu/record/266059) gives \"No. 309\", which both tables assign to Avila's 1877 grant.",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-san-antonio-2",
+   "name": "rancho-san-antonio-2",
+   "field": "glo patent no",
+   "was": "130",
+   "now": "129",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 544: \"San Antonio (do) A. M. Peralta\", map 129, patented June 25, 1874; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 14: \"129 San Antonio, part of … A. M[…] … June 25, 1874\". No. 130 is Ygnacio Peralta's part (patented Feb. 3, 1858): Bowman's note on ND 099 and the 1886 report.",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "rancho-san-antonio-3",
+   "name": "rancho-san-antonio-3",
+   "field": "glo patent no",
+   "was": "130",
+   "now": "129",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 544: \"San Antonio (do) A. M. Peralta\", map 129, patented June 25, 1874; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 14: \"129 San Antonio, part of … A. M[…] … June 25, 1874\". No. 130 is Ygnacio Peralta's part (patented Feb. 3, 1858): Bowman's note on ND 099 and the 1886 report.",
+   "date": "2026-12-22"
   }
  ]
 }
