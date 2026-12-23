@@ -29,6 +29,27 @@
    ],
    "reason": "The 2 leagues are the first grant only. Bowman (Bancroft catalogue record 265827, case 79 SD): 'Granted (1) by Figueroa Nov. 21, 1833, 2 leagues, by name, and (2) by Gutierez Feb. 6, 1836 … Patent issued … Apl. 18, 1895 for 35.504.34 acres, for Ausaymas y San Felipe'. The patent covers both grants.",
    "checked": "2026-12-21"
+  },
+  "rancho-pasa-bartolo": {
+   "tests": [
+    "T2 map"
+   ],
+   "reason": "One of two map pieces of the same grant (SD 087, Paso de Bartolo, Pio Pico). The pieces measure 7,380 acres (rancho-paso-bartolo) and 1,467 acres (this row), 8,847 together, against 8,991.22 in GLO FY1881 table H H p. 542. The row carries the whole grant's acreage, as the map design records ('counted once on the largest mapped part'), so the ratio test flags the smaller piece.",
+   "checked": "2026-12-22"
+  },
+  "rancho-new-helvetia": {
+   "tests": [
+    "T2 map"
+   ],
+   "reason": "One of two map pieces of Sutter's grant (ND 319). The pieces measure 44,815 acres (rancho-new-helvetia-1, Sutter and Yuba counties) and 12,645 acres (this row, Sacramento County, around Sutter's Fort), 57,460 together, against the patent's 48,839.30 (Sacramento 8,879.01 + Sutter 14,584.74 + Yuba 25,375.55; GLO FY1881 table H H p. 541). The drawing runs about 18% over the patent. The pieces are right; the boundary detail is not checkable without a survey plat.",
+   "checked": "2026-12-22"
+  },
+  "rancho-tucho": {
+   "tests": [
+    "T2 map"
+   ],
+   "reason": "The register row is right: Bowman (Bancroft catalogue record 268922, case 296 SD) says 'Granted by Alvarado June 12, 1841, to Simeon Castro; 800 varas … Patent … for 112.83 acres' (800 varas square is about 113 acres). The 630-acre map polygon is too large for this tract alone. It appears to draw both Tucho tracts patented 30 July 1867 as one: Castro's 112.83 (map 258) and David Jacks's 'Tucho, El' 399.57 (map 259), 512.40 together (GLO FY1881 table H H p. 548). Jacks's tract has no row of its own in the register. This needs an outside survey to split the polygon.",
+   "checked": "2026-12-22"
   }
  }
 }

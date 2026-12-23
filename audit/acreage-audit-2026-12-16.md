@@ -83,6 +83,11 @@ Each ruling rests on the Bancroft Library's catalogue record for the land-case f
    - Nogales (1 league, patented 1,003.67);
    - Alcatraz (the Limantour claim: islands of 365.76 acres plus a league at Tiburón).
 
-**Still open, held on purpose:** the map shapes of Tucho (630 vs 112.83), Paso de Bartolo (1,467 vs 8,991) and New Helvetia (12,645 vs 48,839). None is a swap, and settling them needs a GIS reference. The gate flags only these three.
+**The three held map shapes, settled 2026-12-22.** None is a misplaced polygon:
+- **Paso de Bartolo** is drawn in two pieces, 7,380 + 1,467 = 8,847 acres, against 8,991.22.
+- **New Helvetia** is drawn in two pieces, 44,815 + 12,645 = 57,460 acres, against the patent's 48,839.30, about 18% over.
+- **Tucho**'s 630-acre polygon draws both 1867 Tucho tracts as one: Castro's 112.83 (the register row, an 800-vara grant) and David Jacks's 399.57, which has no row of its own.
+
+All three are in `audit/gate-accepted.json` with their sources. The gate now flags nothing on the register or on the v1.1 candidate. Redrawing the New Helvetia boundary or splitting Tucho would need a survey plat.
 
 **Gate fix (2026-12-21):** `acreage_gate.py` used to treat a row as disclosed if it had *any* erratum, so a grantee correction could hide an acreage flag. It now counts only errata on acreage, leagues, patent, name or duplicate fields, plus the accepted list.

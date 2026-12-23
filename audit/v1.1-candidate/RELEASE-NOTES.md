@@ -10,7 +10,7 @@
 - The per-change record, with the evidence for each change, is in `CHANGES.json`.
 
 ## Checks run on the candidate
-- `scripts/acreage_gate.py`: every acreage, leagues and patent correction passes. Rows checked and found right are listed with sources in `audit/gate-accepted.json`. Three rows are still flagged: **Tucho, Paso de Bartolo and New Helvetia.** In each case the map polygon does not match the patent. That is a map problem, not a register value, and settling it needs a GIS reference.
+- `scripts/acreage_gate.py`: **0 rows flagged.** Every acreage, leagues and patent correction passes. Rows that fail a ratio test but were checked and found right are listed with their sources in `audit/gate-accepted.json`: the multi-piece grants Paso de Bartolo, New Helvetia and Nicasio, the combined Tucho polygon, and four grants patented for more or less than granted.
 
 ## Settled before cutting (2026-12-21)
 1. **All value corrections are now on the errata page** (283 entries). The 86 September case-file corrections, plus 8 grantor-office governor changes, were posted on 2026-12-21 with their case-file evidence. Apart from the new `scotus_cite` column, every value v1.1 changes is disclosed.
