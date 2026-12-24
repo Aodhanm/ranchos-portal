@@ -240,7 +240,8 @@ def main():
              "glo patent no": "glo_patent_no",
              # 2026-12-23: these two were "unknown field" and deferred, which only
              # worked because the September path had staged the same values
-             "era": "era", "land case": "land_case", "county": "county"}
+             "era": "era", "land case": "land_case", "county": "county",
+             "supreme court citation": "scotus_cite"}
     NUM = re.compile(r"^\s*([\d,]+(?:\.\d+)?)\s*$")
     def put(rid, f, v, e):
         r = idx[rid]

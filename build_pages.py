@@ -28,11 +28,11 @@ SITE = 'https://ranchos.archivesofcalifornia.com'
 TODAY = datetime.date.today().isoformat()
 
 CITE = ('Coyne, Aodhan. <i>Ranchos of California: A Register of the Land Grants of Alta '
-        'California</i>. Version 1.0.0, 2026. '
+        'California</i>. 2026. '
         '<a href="https://doi.org/10.5281/zenodo.22185500">doi:10.5281/zenodo.22185500</a>.')
 CONTACT = 'aodhancoyne@gmail.com'
 CITE_TEXT = ('Coyne, Aodhan. Ranchos of California: A Register of the Land Grants of Alta '
-             'California. Version 1.0.0, 2026. doi:10.5281/zenodo.22185500')
+             'California. 2026. doi:10.5281/zenodo.22185500')
 DOI = '10.5281/zenodo.22185500'
 
 
@@ -288,12 +288,15 @@ def main():
         # title comes from grantor_office where the record carries one. An empty
         # grantor_office keeps the register's default, a gubernatorial grant.
         office = (r.get('grantor_office') or '').strip()
-        gov_title = (office.title() if office and office.lower() != 'governor'
+        gov_title = (office.title() if office and office.lower() != 'governor' and ';' not in office
                      else 'Governor')
+        _compound_gov = gov and (';' in gov or ' and ' in gov)
+        # A phrase, not a name ("a Spanish governor", "the interim government"): no title before it.
+        _phrase_gov = bool(re.match(r'(a|an|the) ', gov, re.I))
         desc = (r.get('summary') or
                 f'{title}, a land grant of {county or "Alta California"}'
                 + (f' granted {year}' if year else '')
-                + (f' by {gov_title} {gov}' if gov else '')
+                + ((f' by {gov}' if (_phrase_gov or _compound_gov) else f' by {gov_title} {gov}') if gov else '')
                 + (f' to {grantee}' if grantee else '') + '.')[:300]
 
         facts = []
@@ -301,7 +304,6 @@ def main():
         # grant's life (e.g. "Sola; Arguello; Micheltorena" spans 1820 to 1845).
         # Rendering "Granted <year> by Governor <all of them>" asserts they all
         # granted it in that one year, which is false. Split it.
-        _compound_gov = gov and (';' in gov or ' and ' in gov)
         # A claim rejected as a forgery never was a grant. Its year and its
         # governor are the forger's assertions, so the record must report them
         # as claimed, never state them as fact.
@@ -312,13 +314,18 @@ def main():
         elif year and _compound_gov:
             facts.append((_lab, esc(year)))
             facts.append(('Granting authorities', esc(gov)))
+        elif year and _phrase_gov:
+            facts.append((_lab, esc(year) + ' by ' + esc(gov)))
         elif year:
             facts.append((_lab, esc(year) + (f' under a grant purportedly by {gov_title} {esc(gov)}'
                                              if ground else f' by {gov_title} {esc(gov)}')))
         if office and office.lower() != 'governor':
             vb = (r.get('grantor_office_verbatim') or '').strip()
+            _names, _offs = [x.strip() for x in gov.split(';')], [x.strip() for x in office.split(';')]
+            _who = ('; '.join(f'{esc(n)} ({esc(o)})' for n, o in zip(_names, _offs))
+                    if ';' in office and len(_names) == len(_offs) else f'{esc(gov)}, {esc(office)}')
             facts.append(('Granting officer',
-                          f'{esc(gov)}, {esc(office)}'
+                          _who
                           + (f' <span class="kicker" style="display:inline">'
                              f'({esc(vb)} in the case file)</span>' if vb else '')))
         if grantee:
@@ -692,13 +699,16 @@ def main():
     w.writeheader()
     for rr in rows_:
         w.writerow(rr)
-    write('data/ranchos-register.csv', buf.getvalue())
-    write('data/ranchos-register.json', json.dumps(
-        {'title': 'Ranchos of California: A Register of the Land Grants of Alta California',
-         'license': 'https://creativecommons.org/licenses/by/4.0/',
-         'doi': DOI, 'source': SITE + '/', 'cite': CITE_TEXT,
-         'generated': TODAY, 'count': len(rows_), 'records': rows_},
-        ensure_ascii=False, indent=1))
+    # 2026-12-23: the download is the deposited dataset, not a by-product of a page build.
+    # Rebuilding pages must never change it silently; write it only when asked to.
+    if os.environ.get('RANCHOS_WRITE_DOWNLOAD') == '1':
+        write('data/ranchos-register.csv', buf.getvalue())
+        write('data/ranchos-register.json', json.dumps(
+            {'title': 'Ranchos of California: A Register of the Land Grants of Alta California',
+             'license': 'https://creativecommons.org/licenses/by/4.0/',
+             'doi': DOI, 'source': SITE + '/', 'cite': CITE_TEXT,
+             'generated': TODAY, 'count': len(rows_), 'records': rows_},
+            ensure_ascii=False, indent=1))
 
     write('assets/css/pages.css', CSS)
     write('sitemap.xml',

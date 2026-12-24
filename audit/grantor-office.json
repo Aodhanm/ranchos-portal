@@ -1,5 +1,5 @@
 {
- "note": "Granting officers who were NOT the governor the register named, each read from the Bancroft land case file, cross-checked against Bancroft's History of California and against Hoffman's 1862 printed appendix. STAGED: data/ranchos-register.* stays byte-identical to the Zenodo v1.0 deposit. Consumed by scripts/build_v11_candidate.py.",
+ "note": "Granting officers who were NOT the governor the register named, each read from the Bancroft land case file, cross-checked against Bancroft's History of California and against Hoffman's 1862 printed appendix. STAGED: data/ranchos-register.* stays byte-identical to the Zenodo v1.0 deposit. Consumed by scripts/build_v11_candidate.py. ADDED 2026-12-23: 27 records from Bowman's index notes and Bancroft's account of Jimeno's and Castro's offices (each record's confidence field says which); these were not put through the three-way verification of the first 14.",
  "column_definition": "grantor_office records the office under which the named person made the grant. An EMPTY value is NOT a claim that the office was checked: it is the register's standing assumption that the grant was gubernatorial, which holds for the great majority and has not been verified row by row. A value of 'governor' means the office WAS checked and the grantor was the governor. grantor_office_verbatim carries the office as the case file itself states it, in the original language where the source is Spanish.",
  "vocabulary": {
   "governor": "Governor of Alta California, verified as such for this grant.",
@@ -11,8 +11,8 @@
  },
  "era_rule": "The register's era column labels the ADMINISTRATION in which the grant was made, not the individual who signed. So the ten Jimeno rows keep era 'alvarado', because Jimeno held the executive ad interim inside Alvarado's governorship, and rancho-brea keeps era 'echeandia' although an alcalde made the grant. era moves only when the corrected year moves the grant into a different administration, which happens twice here.",
  "method": "Each of the 17 deferred office corrections was given to an independent verifier with the case-file quotations and the full local text of Bancroft's History of California, and instructed to try to REFUTE the correction. None was refuted. Every one was then cross-checked a third time against Hoffman's printed appendix, which is an independent source the verifiers did not have. 14 are applied here; 3 are held back because the sources disagree with each other or the row is compound.",
- "applied": 14,
- "deferred": 3,
+ "applied": 41,
+ "deferred": 2,
  "records": [
   {
    "id": "rancho-brea",
@@ -173,13 +173,306 @@
    "also_changes_why": "The register carried year 1820 and era 'spanish' on the strength of the phrase 'a Spanish governor', which this correction retires. Leaving either would go on asserting a Spanish-period grant after the operative title has been established as Mexican. Hoffman's printed year is 1835, and Castro's acting governorship of September 1835 to January 1836 is the register's 'interim' era.",
    "bancroft_supports": "partial",
    "confidence": "high"
+  },
+  {
+   "id": "rancho-san-gabriel-7",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267576): \"Granted by Jimeno Nov. 5, 1841, to Jose M. Ramirez\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-corral-tierra",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265527): \"Granted by Jimeno Oct. 5, 1839, to Tiburcio Vasquez\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-habra",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268977): \"Granted by Jimeno Oct. 22, 1839, to Mariano Reyes Roldan\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-boca-santa-monica",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265877): \"Granted by Jimeno June 19, 1839, to Isidro Reyes and Francisco Marqeuz\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-corral-tierra-2",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264436): \"Granted (1) by Jimeno Oct. 16, 1839, to Francisco Guerrero, by name, 1 league, and (2) by Micheltorena May 1, 1844, by description, 0.75 leagues to Francisco Guerrero y Palomares. Claim filed by Josefa De Haro de Guerrero et al, heirs, Apl. 6, 1852. Confirmed by the Board Apl. 22, 1853. Confirmed by the District Court Mar. 24, 1856\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-corte-madera-novato",
+   "grantor_name": "Manuel Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265494): \"Granted (1) by M.G. Vallejo provisionally Mar. 9, 1839, and (2) by Jimeno Oct. 16, 1839, to Juan Martin\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-cabeza-santa-rosa",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265484): \"Granted by Jimeno Sept. 30, 1841, to Maria Ignacia Lopez\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-rincon-salinas-potrero-viejo",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264398): \"Granted (1) by Jimeno Oct. 10, 1839, and (2) by Alvarado May 30, 1840, to Jose Cornelio Bernal\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-locoallomi",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265514): \"Granted by Jimeno Sept. 30, 1841, to Julian Pope\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-pismo",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265861): \"Granted by Jimeno Nov. 18, 1840, to Jose Ortega\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-canada-san-felipe-animas",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268955): \"Granted (1) by Jimeno Aug. 17, 1839, to Tómas Boun (Bowen) and Nathan Deli, and (2) by Micheltorena Aug. 1, 1844 (to settle a land dispute) to Francisco Garcia\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-huichica",
+   "grantor_name": "Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264437): \"Granted (1) by Jimeno Oct. 26, 1841, for 2 leagues, and (2) by Micheltorena July 6, 1844 both grants to Jacob P. Leese\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "u-89",
+   "grantor_name": "Manuel Jimeno",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267574): \"Granted by Jimeno Dec. 21, 1842, to Jose Antonio Estudillo\". Bancroft, History of California iv, on 1841: 'It was as 1st vocal of the dip. that Jimeno became acting gov.' (quoted in this file's vocabulary). Manuel Jimeno was never governor; a grant he signed was made as senior vocal exercising the governorship.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Jimeno's known role, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-canada-carpenteria",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267542): \"Granted (1) by Victoria Oct. 12, 1831, provisionally, and (2) by Castro Sept. 25, 1835, to Joaquin Soto\" (between 29 August 1835 and January 1836). Bancroft, History of California iii, ch. on 1835: 'On August 29th he [Figueroa] issued an order to José Castro as senior vocal to assume the office as acting gefe político'; Castro then succeeded him ad interim after his death (29 Sept. 1835) until Gutiérrez took over in January 1836.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Castro's tenure, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-san-francisquito",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267588): \"Granted by Castro Nov. 7, 1835, to Catalina M. de Munras\" (between 29 August 1835 and January 1836). Bancroft, History of California iii, ch. on 1835: 'On August 29th he [Figueroa] issued an order to José Castro as senior vocal to assume the office as acting gefe político'; Castro then succeeded him ad interim after his death (29 Sept. 1835) until Gutiérrez took over in January 1836.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Castro's tenure, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-noche-buena",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267578): \"Granted by Jose Castro Nov. 15, 1835, to Juan A. Munoz\" (between 29 August 1835 and January 1836). Bancroft, History of California iii, ch. on 1835: 'On August 29th he [Figueroa] issued an order to José Castro as senior vocal to assume the office as acting gefe político'; Castro then succeeded him ad interim after his death (29 Sept. 1835) until Gutiérrez took over in January 1836.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Castro's tenure, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-chamisal",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267563): \"Granted by Castro Nov. 17, 1835, to Felipe Vasquez\" (between 29 August 1835 and January 1836). Bancroft, History of California iii, ch. on 1835: 'On August 29th he [Figueroa] issued an order to José Castro as senior vocal to assume the office as acting gefe político'; Castro then succeeded him ad interim after his death (29 Sept. 1835) until Gutiérrez took over in January 1836.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Castro's tenure, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-pala",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/256567): \"Granted by Castro Nov. 5, 1835, to José Joaquin Higuera\" (between 29 August 1835 and January 1836). Bancroft, History of California iii, ch. on 1835: 'On August 29th he [Figueroa] issued an order to José Castro as senior vocal to assume the office as acting gefe político'; Castro then succeeded him ad interim after his death (29 Sept. 1835) until Gutiérrez took over in January 1836.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Castro's tenure, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-aromitas-agua-caliente",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265845): \"Granted by Jose Castro Oct. 12, 1835, to Juan M. Anzar\" (between 29 August 1835 and January 1836). Bancroft, History of California iii, ch. on 1835: 'On August 29th he [Figueroa] issued an order to José Castro as senior vocal to assume the office as acting gefe político'; Castro then succeeded him ad interim after his death (29 Sept. 1835) until Gutiérrez took over in January 1836.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Castro's tenure, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-meganos",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265467): \"Granted by Castro Oct. 13, 1835, to Jose Noriega\" (between 29 August 1835 and January 1836). Bancroft, History of California iii, ch. on 1835: 'On August 29th he [Figueroa] issued an order to José Castro as senior vocal to assume the office as acting gefe político'; Castro then succeeded him ad interim after his death (29 Sept. 1835) until Gutiérrez took over in January 1836.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Castro's tenure, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-llano-tequisquita",
+   "grantor_name": "Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265848): \"Granted by Jose Castro Oct. 10, 1835, to Jose M. Sanchez\" (between 29 August 1835 and January 1836). Bancroft, History of California iii, ch. on 1835: 'On August 29th he [Figueroa] issued an order to José Castro as senior vocal to assume the office as acting gefe político'; Castro then succeeded him ad interim after his death (29 Sept. 1835) until Gutiérrez took over in January 1836.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high: office from Castro's tenure, not from this case file (2026-12-23)"
+  },
+  {
+   "id": "rancho-vergeles",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/265852): \"Granted (1) by Figueroa Aug. 2, 1834, Real de Aguilas which he exchanged for Vergeles granted (2) by Castro Sept. 4, 1835, to Jose Joaquin Gomez\"; Hoffman (1862), claim 169: granted by José Figueroa, \"and September 4th, 1835, by Jose Castro\". The register's year (1835) is Castro's grant; Figueroa's was of another tract. Bancroft, History of California iii, ch. on 1835: 'On August 29th he [Figueroa] issued an order to José Castro as senior vocal to assume the office as acting gefe político'; Castro then succeeded him ad interim after his death (29 Sept. 1835) until Gutiérrez took over in January 1836.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-23)"
+  },
+  {
+   "id": "mission-near-san-juan-bautista",
+   "grantor_name": "Castro",
+   "office": "prefect",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268972): \"Granted by Jose Castro, prefect, May 19, 1839, to Mariano Castro\". (Bowman's word for the office: \"prefect\"; the case file was not read, so office_verbatim is left empty.)",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": null,
+   "confidence": "medium: from Bowman's note, case file not read (2026-12-23)"
+  },
+  {
+   "id": "u-18",
+   "grantor_name": "Jose Castro",
+   "office": "prefect",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268998): \"Granted by Jose Castro, prefect, Dec. 10, 1839, to Francisco Arias\". (Bowman's word for the office: \"prefect\"; the case file was not read, so office_verbatim is left empty.)",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": null,
+   "confidence": "medium: from Bowman's note, case file not read (2026-12-23)"
+  },
+  {
+   "id": "u-36",
+   "grantor_name": "Jose Castro",
+   "office": "military commandant",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267566): \"Granted by Jose Castro as commander in chief of the army July 29, 1846, to Luis Arenas\". (Bowman's word for the office: \"commander in chief of the army\"; the case file was not read, so office_verbatim is left empty.)",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": null,
+   "confidence": "medium: from Bowman's note, case file not read (2026-12-23)"
+  },
+  {
+   "id": "u-2",
+   "grantor_name": "Manuel Castro",
+   "office": "prefect",
+   "office_verbatim": "",
+   "evidence": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264240): \"Granted by Manuel Castro, prefect, May 2, 1846, to Toribio Tanfaran\". The register named 'Mariano Castro'; Bowman names Manuel Castro, prefect. (Bowman's word for the office: \"prefect\"; the case file was not read, so office_verbatim is left empty.)",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": null,
+   "confidence": "medium: from Bowman's note, case file not read (2026-12-23)"
+  },
+  {
+   "id": "rancho-cienegas",
+   "grantor_name": "Jose de la Guerra y Noriega",
+   "office": "military commandant",
+   "office_verbatim": "",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/268975): \"Granted (1) by Guerra y Noriega, comandante, 1822 or 1823, and (2) by Micheltorena, 1843, to Francisco Abila\"; Hoffman (1862), claim 172: \"granted in 1823, by José de la Guerra y Noriega and Manuel Micheltorena\". The Board opinion (case file SD 353, PDF p48) says no formal action was had on the 1843 application to Micheltorena; the register records the 1822-23 grant, whose year it carries. (Bowman's word for the office: \"comandante\"; the case file's own wording for the office was not read (the Board opinion in SD 353 was read, for the year), so office_verbatim is left empty.)",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": null,
+   "confidence": "medium: Bowman and Hoffman agree on the grantor; the Board and they differ on the 1843 grant (2026-12-23)"
   }
  ],
  "still_deferred": [
-  {
-   "id": "rancho-cienegas",
-   "why": "The case file's Board opinion at PDF p.47 states the grant was made by Jose de la Guerra y Noriega, then acting as military commandant of the southern portion of the Territory under Luis Arguello, who exercised the civil functions of Governor. Hoffman's entry for this docket was at first reported as missing; it was recovered on 2026-09-16 after an OCR speck at the start of the line was found to be hiding it from the parser, and it does NOT support simply replacing the register's value: '172, 353, S. D. Januario Abila, claimant for Las Cienegas, 1 square league, in Los Angeles county, granted in 1823, by Jose de la Guerra y Noriega AND Manuel Micheltorena to Francisco Abila'. So Hoffman names Micheltorena too, and the register's 'Micheltorena' is not simply wrong; it is half of a pairing. The acreage, 4,439.05, confirms this row is the Avila one-league tract and not the Sanchez La Cienega o Paso de la Tijera. Bancroft read the same docket, recorded the same pairing and could not explain it: 'As Micheltorena's name is mentioned with that of Guerra y Noriega, there may be a misprint of 1823 for 1843' (Hist. Cal. ii. 665 n.15). Three things therefore remain open: the year (1823 against the register's 1843), whether Micheltorena's 1843 act was a grant at all or the boundary referral the case file describes, and whether the Board's phrase 'military commandant of the southern portion of the Territory' names a real office, since San Diego presidio had its own commandant in 1823 and Bancroft supports only a Santa Barbara presidial commandancy. Note also that the Board opinion and Hoffman are two surfacings of one evidentiary stream, the land case record, not two independent witnesses. Needs a human ruling."
-  },
   {
    "id": "rancho-monte-cabestros",
    "why": "The titulo in the expediente at stamped pp.19 to 21 is issued and signed by Jose Maria Villavicencio as Prefecto interino of the First District on 30 July 1840, and Bancroft corroborates the office, the ad interim styling, the enabling law of 20 March 1837 and the secretary Francisco C. Arce. But Hoffman's printed entry for the same docket names Juan B. Alvarado as the grantor, agreeing with the register: '572, 298, S. D. Henry Cocks, claimant for one-fourth square league, in Monterey county, granted July 30th, 1840, by Juan B. Alvarado to Esteben Espinoza ... containing 1,106.03 acres.' The docket is certainly the right one: grantee, date and acreage all match the register row to the acre, so this is a genuine disagreement about the grantor and not a misassigned docket. Two primary sources conflict, and the question behind the conflict, whether a prefect's titulo is the operative grant or a provisional act perfected by the governor, is a legal one this audit has not settled. Needs a human ruling."

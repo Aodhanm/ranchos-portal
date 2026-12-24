@@ -393,9 +393,11 @@
   body.addEventListener('click',e=>{const tr=e.target.closest('tr[data-id]');if(tr)__openRec(tr.dataset.id);});
 
   /* ---- record ---- */
+  /* who made the grant: office where recorded; no title for a phrase ("a Spanish governor") or several grantors */
+  function grantBy(r,full){var g=(r.governor||'').trim();if(!g)return '';var o=(r.grantor_office||'').trim();if(/;| and /.test(g)||/^(a|an|the) /i.test(g))return ' by '+esc(g);if(o&&o.toLowerCase()!=='governor'&&o.indexOf(';')<0)return ' by '+esc(o.replace(/\b\w/g,function(c){return c.toUpperCase();}))+' '+esc(g);return ' by '+(full?'Governor ':'Gov. ')+esc(g);}
   window.__openRec=function(id){
     const r=recById[id]; if(!r)return; const c=eraColor[r.era]||'#8a8a8a', rej=/reject/i.test(r.outcome||'');
-    const steps=[{w:'Concession',d:'Granted '+(r.year||'not recorded')+(r.governor?' by Governor '+esc(r.governor):'')},
+    const steps=[{w:'Concession',d:'Granted '+(r.year||'not recorded')+grantBy(r,true)},
       {w:'Grantee',d:esc(r.grantee||'not recorded')+(r.leagues?', '+esc(r.leagues)+' square leagues':'')},
       {w:'U.S. land claim',d:'Case '+esc(r.land_case||'not recorded')+' before the Board of Land Commissioners, 1852'},
       {w:'Adjudication',d:esc(r.outcome||'not recorded')}];
@@ -408,7 +410,7 @@
       '<span class="era" style="background:'+hexA(c,.2)+';color:'+c+'">'+esc(eraLabel[r.era]||'')+'</span>'+
       '<h2>'+esc(r.name)+'</h2><p class="sub">'+esc(r.county?r.county+' County':'Alta California')+' &middot; U.S. land case '+esc(r.land_case||'not recorded')+'</p>'+
       (r.summary?'<p class="summ">'+esc(r.summary)+'</p>':'')+
-      '<dl><dt>Granted</dt><dd>'+esc(r.year||'not recorded')+(r.governor?' by '+((r.grantor_office&&r.grantor_office.toLowerCase()!=='governor')?esc(r.grantor_office):'Gov.')+' '+esc(r.governor):'')+'</dd>'+
+      '<dl><dt>Granted</dt><dd>'+esc(r.year||'not recorded')+grantBy(r,false)+'</dd>'+
       '<dt>Grantee</dt><dd>'+esc(r.grantee||'not recorded')+'</dd><dt>Size</dt><dd>'+(r.acres?'<b>'+fmt(r.acres)+'</b> acres':'not recorded')+(r.leagues?', '+esc(r.leagues)+' sq. leagues':'')+'</dd>'+
       '<dt>Outcome</dt><dd><b style="color:'+(rej?'#e79079':'#8FA06A')+'">'+esc(r.outcome||'not recorded')+'</b></dd></dl>'+
       (r.mapped?'<button class="mapbtn" onclick="__mapSearch(\''+esc(r.name).replace(/\\/g,'')+'\')">Show on the map &rarr;</button>'

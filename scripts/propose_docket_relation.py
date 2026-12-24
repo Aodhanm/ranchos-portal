@@ -38,8 +38,10 @@ PUEBLO_HINT = re.compile(r"\b(pueblo|city lands|mission)\b", re.I)
 
 
 def docket(r):
-    lc = (r.get("land_case") or "").strip().upper().replace(".", " ")
-    m = re.match(r"^(ND|SD)\s*0*(\d+)$", lc)
+    # 2026-12-23: "N.D. 23" and "ND 023" are the same docket. The old version turned the
+    # first into "N D  23", failed to match, and marked 59 shared-docket rows "sole".
+    lc = re.sub(r"[\s.]", "", (r.get("land_case") or "").strip().upper())
+    m = re.match(r"^(ND|SD)0*(\d+)$", lc)
     return f"{m.group(1)} {int(m.group(2)):03d}" if m else None
 
 

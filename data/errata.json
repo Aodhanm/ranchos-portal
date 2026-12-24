@@ -1,6 +1,6 @@
 {
  "title": "Errata",
- "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. Since 2026-12-23 these corrections are applied on the site: the grant pages, the register table and the map show the corrected values. They are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json carry the values of the Zenodo v1.0 deposit, with two exceptions: the San Diego pueblo patent, added to two rows on 2026-10-25 and listed below, and the JSON file's header, which now carries the DOI and the published title. The deposit itself cannot change, so the DOI still resolves to exactly the data that was deposited. The corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its old value in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
+ "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. Since 2026-12-23 these corrections are applied on the site: the grant pages, the register table and the map show the corrected values. They are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json carry the values of the Zenodo v1.0 deposit, with two exceptions: the San Diego pueblo patent, added to two rows on 2026-10-25 and listed below, and the JSON file's header, which now carries the DOI and the published title. The deposit itself cannot change: the v1.0 version DOI, 10.5281/zenodo.22185501, always resolves to exactly the data that was deposited (the concept DOI, 10.5281/zenodo.22185500, resolves to the newest version). The corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its old value in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
  "updated": "2026-12-23",
  "entries": [
   {
@@ -764,8 +764,8 @@
    "name": "rancho-posolmi",
    "field": "grantee",
    "was": "Robert Walkinshaw",
-   "now": "Lope Yñigo",
-   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 125: \"granted February 15th, 1844 by Juan B. Alvarado and Manuel Micheltorena to Lope Iñigo\"",
+   "now": "Lope Iñigo",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 125: \"granted February 15th, 1844 by Juan B. Alvarado and Manuel Micheltorena to Lope Iñigo\" (Value corrected 2026-12-23 to the cited source's spelling: it had been entered as \"Lope Yñigo\" with a non-breaking space. Bowman's note has \"Lupe Ynigo (or Iigno)\".)",
    "date": "2026-11-26"
   },
   {
@@ -2628,16 +2628,7 @@
    "field": "glo patent no",
    "was": "239",
    "now": "374",
-   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 539: map 374, Lompoc, 42,085.44 acres, Nov. 3, 1873; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 9: \"374 Lompoc … Patented November 3, 1873\". No. 239 is Lomerías Muertas in both tables, and in Bowman's note on that grant. Bowman gives no map number for Lompoc.",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "rancho-san-miguelito",
-   "name": "rancho-san-miguelito",
-   "field": "glo patent no",
-   "was": "335",
-   "now": "309",
-   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 546: map 309, San Miguelito (Miguel Avila), 14,198.20 acres, Feb. 23, 1877; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 16: \"309 San Miguelito … February 23, 1877\". No. 335 is the other San Miguelito, Gonzales's 1867 patent (SD 018).",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 539: map 374, Lompoc, 42,085.44 acres, Nov. 3, 1873; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 9: \"374 Lompoc … Patented November 3, 1873\". No. 239 is Lomerías Muertas in both tables, and in Bowman's note on that grant. Bowman's note in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/266056) also gives it: \"No 374 General Land Office map\".",
    "date": "2026-12-22"
   },
   {
@@ -2645,8 +2636,8 @@
    "name": "rancho-san-miguelito-1",
    "field": "glo patent no",
    "was": "(blank)",
-   "now": "335",
-   "source": "State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 16: \"335 San Miguelito … August 8, 1867\". GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 546, prints 35 for this grant (Mariana Gonzales, 22,135.89 acres, Aug. 8, 1867); every other San Luis Obispo grant on these pages is numbered in the 300s, so the 1881 figure is read as a dropped digit (an inference). Bowman's note on this case (digicoll.lib.berkeley.edu/record/266059) gives \"No. 309\", which both tables assign to Avila's 1877 grant.",
+   "now": "309",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/266059): \"No. 309 General Land Office map\". The GLO map numbers run north to south: 307 Milpitas, 308 Mission San Antonio, 310 El Piojo, 311 Los Ojitos, 312 Pleyto (Monterey County), then 315 onward in San Luis Obispo County. This grant (Monterey County, 35.94° N) sits between 307 and 310; Ávila's San Miguelito (SD 037, San Luis Obispo County, 35.18° N) sits between 334 Santa Fé and 336 Pismo, and his own catalogue record (digicoll.lib.berkeley.edu/record/256661) gives \"GLO 335\". Both government tables pair 309 with Ávila: GLO Annual Report FY1881, table H H, p. 546 (whose own county column nonetheless puts 309 in Monterey and 35, i.e. 335, in San Luis Obispo), and the State Surveyor-General's Corrected Report (1886), p. 16. Here the geography, the catalogue records and Bowman are preferred to the tables. CORRECTION OF AN ERRATUM: entries of 2026-12-22 had this backwards (309 to Ávila's SD 037, 335 to this row); withdrawn 2026-12-23 after an independent check. SD 037 keeps the register's 335.",
    "date": "2026-12-22"
   },
   {
@@ -2673,7 +2664,7 @@
    "field": "patent",
    "was": "(blank)",
    "now": "the City of San Diego; Apl. 10, 1874; 47,323.08 acres",
-   "source": "GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands\", map 526, 47,323.08 acres, patented 1874-04-10; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886), p. 15 (archive.org item correctedreporto00cali): \"526 San Diego, pueblo land … 47,323.08 Patented April 10, 1874\". The row carried map no. 526 but no patent; the Bancroft case file for SD 390 does not mention the patent. Already carried in this site's download since 2026-10-25 (commit 09f9f75); blank in the Zenodo v1.0 deposit.",
+   "source": "GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands\", map 526, 47,323.08 acres, patented 1874-04-10; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886), p. 15 (archive.org item correctedreporto00cali): \"526 San Diego, pueblo land … 47,323.08 Patented April 10, 1874\". The row carried map no. 526 but no patent; the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/102020) names the city as claimant for the same 47,323.08 acres. Already carried in this site's download since 2026-10-25 (commit 09f9f75); blank in the Zenodo v1.0 deposit.",
    "date": "2026-12-22"
   },
   {
@@ -2682,7 +2673,7 @@
    "field": "patent",
    "was": "(blank)",
    "now": "the City of San Diego; Apl. 10, 1874; 47,323.08 acres",
-   "source": "GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands\", map 526, 47,323.08 acres, patented 1874-04-10; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886), p. 15 (archive.org item correctedreporto00cali): \"526 San Diego, pueblo land … 47,323.08 Patented April 10, 1874\". The row carried map no. 526 but no patent; the Bancroft case file for SD 390 does not mention the patent. Already carried in this site's download since 2026-10-25 (commit 09f9f75); blank in the Zenodo v1.0 deposit.",
+   "source": "GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands\", map 526, 47,323.08 acres, patented 1874-04-10; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886), p. 15 (archive.org item correctedreporto00cali): \"526 San Diego, pueblo land … 47,323.08 Patented April 10, 1874\". The row carried map no. 526 but no patent; the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/102020) names the city as claimant for the same 47,323.08 acres. Already carried in this site's download since 2026-10-25 (commit 09f9f75); blank in the Zenodo v1.0 deposit.",
    "date": "2026-12-22"
   },
   {
@@ -2762,8 +2753,8 @@
    "name": "rancho-cienegas",
    "field": "granting governor",
    "was": "Micheltorena",
-   "now": "(not established)",
-   "source": "Bancroft land case file SD 353 (the source of this row's year erratum of 2026-12-21): the Board found the grant \"was dated in 1822 or 1823\", and of the 1843 application to Micheltorena that \"no formal action was ever had upon it\" (opinion, PDF p48, stamped PAGE 40). So Micheltorena did not make the grant. The 1822-23 grantor is not named in the pages read, so the field is left blank and the era unattributed, as for the register's other grants whose grantor is not established.",
+   "now": "Jose de la Guerra y Noriega (military commandant)",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268975): \"Granted (1) by Guerra y Noriega, comandante, 1822 or 1823, and (2) by Micheltorena, 1843, to Francisco Abila\"; Hoffman (1862), claim 172: \"granted in 1823, by José de la Guerra y Noriega and Manuel Micheltorena\". The Board opinion (case file SD 353, PDF p48, stamped PAGE 40) says of the 1843 application to Micheltorena that \"no formal action was ever had upon it\"; the register records the 1822-23 grant, whose year it carries. CORRECTION OF AN ERRATUM: the entry of 2026-12-23 said the grantor was not established; Bowman and Hoffman both name him.",
    "date": "2026-12-23"
   },
   {
@@ -2772,7 +2763,7 @@
    "field": "era",
    "was": "micheltorena",
    "now": "unattributed",
-   "source": "Bancroft land case file SD 353 (the source of this row's year erratum of 2026-12-21): the Board found the grant \"was dated in 1822 or 1823\", and of the 1843 application to Micheltorena that \"no formal action was ever had upon it\" (opinion, PDF p48, stamped PAGE 40). So Micheltorena did not make the grant. The 1822-23 grantor is not named in the pages read, so the field is left blank and the era unattributed, as for the register's other grants whose grantor is not established.",
+   "source": "The grant the register records was made in 1822 or 1823 by José de la Guerra y Noriega, comandante (Bowman; Hoffman claim 172), not by Micheltorena in 1843 (the Board found no formal action on that application). The era list has no class for 1822-1825 (Argüello's governorship); 'unattributed' is used until the list is extended. That is a pending decision, not a finding that the grantor is unknown.",
    "date": "2026-12-23"
   },
   {
@@ -2781,7 +2772,7 @@
    "field": "patent",
    "was": "John Gilroy and Julian; Martin Sept. 27, 1867; 4,460.67 acres",
    "now": "John Gilroy and Julian Martin; Sept. 27, 1867; 4,460.67 acres",
-   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265808): \"Patent issued to John Gilroy and Julian Martin Sept. 27, 1867, for 4,460.67 acres\"; GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 546, map 228, 4,460.67, 1867-09-27. The register had split Bowman's sentence at the first \"Mar\", so the patentee's surname ran into the date field (the same happened to Martin, Marron and Marsh; the cause is inferred from that pattern).",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265808): \"Patent issued to John Gilroy and Julian Martin Sept. 27, 1867, for 4,460.67 acres\"; GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 546, map 228, 4,460.67, 1867-09-27. The register had the patentee's surname in the date field. All four affected surnames begin \"Mar\" (Martin, Marron, Marsh), but other names beginning \"Mar\" were not split, so the cause is not established.",
    "date": "2026-12-23"
   },
   {
@@ -2790,7 +2781,7 @@
    "field": "patent",
    "was": "Juan; Martin May 23, 1862; 8,878.82 acres",
    "now": "Juan Martin; May 23, 1862; 8,878.82 acres",
-   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265494): \"Patent issued to Juan Martin May 23, 1862, for 8,878.82 acres\"; GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 537, map 47, 8,878.82, 1862-05-23. The register had split Bowman's sentence at the first \"Mar\", so the patentee's surname ran into the date field (the same happened to Martin, Marron and Marsh; the cause is inferred from that pattern).",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265494): \"Patent issued to Juan Martin May 23, 1862, for 8,878.82 acres\"; GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 537, map 47, 8,878.82, 1862-05-23. The register had the patentee's surname in the date field. All four affected surnames begin \"Mar\" (Martin, Marron, Marsh), but other names beginning \"Mar\" were not split, so the cause is not established.",
    "date": "2026-12-23"
   },
   {
@@ -2799,7 +2790,7 @@
    "field": "patent",
    "was": "Juan M.; Marron Dec. 12, 1872; 13,311.01 acres",
    "now": "Juan M. Marron; Dec. 12, 1872; 13,311.01 acres",
-   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267579): \"Patent issued to Juan M. Marron Dec. 12, 1872, for 13,311.01 acres\"; GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 533, map 521, 13,311.01, 1872-12-12. The register had split Bowman's sentence at the first \"Mar\", so the patentee's surname ran into the date field (the same happened to Martin, Marron and Marsh; the cause is inferred from that pattern).",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/267579): \"Patent issued to Juan M. Marron Dec. 12, 1872, for 13,311.01 acres\"; GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 533, map 521, 13,311.01, 1872-12-12. The register had the patentee's surname in the date field. All four affected surnames begin \"Mar\" (Martin, Marron, Marsh), but other names beginning \"Mar\" were not split, so the cause is not established.",
    "date": "2026-12-23"
   },
   {
@@ -2808,7 +2799,7 @@
    "field": "patent",
    "was": "Alice; Marsh Aug. 19, 1867; 13,316.00 acres",
    "now": "Alice Marsh; Aug. 19, 1867; 13,316.00 acres",
-   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265467): \"Patent issued to Alice Marsh Aug. 19, 1867, for 13,316.00 acres\"; GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 539, map 110, 13,316.00, 1867-08-19. The register had split Bowman's sentence at the first \"Mar\", so the patentee's surname ran into the date field (the same happened to Martin, Marron and Marsh; the cause is inferred from that pattern).",
+   "source": "Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/265467): \"Patent issued to Alice Marsh Aug. 19, 1867, for 13,316.00 acres\"; GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 539, map 110, 13,316.00, 1867-08-19. The register had the patentee's surname in the date field. All four affected surnames begin \"Mar\" (Martin, Marron, Marsh), but other names beginning \"Mar\" were not split, so the cause is not established.",
    "date": "2026-12-23"
   },
   {
@@ -2833,9 +2824,9 @@
    "id": "rancho-tularcitos",
    "name": "rancho-tularcitos",
    "field": "patent",
-   "was": "the heirs of Jos\\u00e9 Higuera; July 8, 1870; 4,394.35 acres",
+   "was": "the heirs of Jos\\u00e9 Higuera; July 8, 1870; 4,384.35 acres",
    "now": "the heirs of José Higuera; July 8, 1870; 4,394.35 acres",
-   "source": "Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded.",
+   "source": "Encoding fault, not a reading: the patentee's name was stored with literal escape codes (\\u00e9 for é, \\u00f1 for ñ) and the portal printed them. The name is unchanged; only its letters are decoded. (The acreage, 4,384.35 in v1.0, was corrected to 4,394.35 by the erratum of 2026-12-16; this entry changes only the name.)",
    "date": "2026-12-23"
   },
   {
@@ -2926,6 +2917,1842 @@
    "was": "(blank)",
    "now": "San Benito",
    "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264495): \"San Joaquín (also called \"Rosa Morada\") [San Benito County] Cruz Cervantes, Claimant. Case no. 178\". The county had followed the map polygon, and on 2026-12-21 the polygons of this pair were found swapped and put back (see the San Francisquito / San Joaquín rulings in the acreage audit); the county field was not moved with them.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-niguel",
+   "name": "rancho-niguel",
+   "field": "patent date",
+   "was": "Apl. 5, 1875",
+   "now": "Apl. 5, 1873",
+   "source": "Both government tables agree: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 541, map 501, \"Niguil, El\", 13,316.01, 1873-04-05; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 11: \"501 Niguil, El … Patented April 5, 1873\" (both read from the page images). The register followed Bowman's note (digicoll.lib.berkeley.edu/record/265869: \"Patent issued to Juan Abila et al Apl. 5, 1875, for 13,316.01 acres\"). Missed by the comparison of 2026-12-21; found by the independent check of 2026-12-23.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-arroyo-seco-1",
+   "name": "rancho-arroyo-seco-1",
+   "field": "patent date",
+   "was": "Apl. 29, 1865",
+   "now": "Aug. 29, 1863",
+   "source": "Both government tables agree: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 534, map 99, \"Arroyo Seco (do) Andres Pico\", 48,857.52, 1863-08-29; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 3: \"99 Arroyo Seco … Patented August 29, 1863\" (both read from the page images). The register followed Bowman's note (digicoll.lib.berkeley.edu/record/265793: \"Patent issued to Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on Apl. 29, 1865, for 48,857.52 acres\"). Missed by the comparison of 2026-12-21; found by the independent check of 2026-12-23.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-lomas-purificacion",
+   "name": "rancho-lomas-purificacion",
+   "field": "patent date",
+   "was": "Apl. 8, 1871",
+   "now": "Apl. 18, 1871",
+   "source": "Both government tables agree: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 539, map 366, 13,341.30, 1871-04-18; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 9: \"366 Lomas de la Purificacion … Patented April 18, 1871\" (both read from the page images). The register followed Bowman's note (digicoll.lib.berkeley.edu/record/265856: \"Patent issued to Augustin Yansens Apl. 8, 1871, for 13,341.39 acres\"). Missed by the comparison of 2026-12-21; found by the independent check of 2026-12-23.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-rio-americanos",
+   "name": "rancho-rio-americanos",
+   "field": "patent date",
+   "was": "Oct. 28, 1864",
+   "now": "Nov. 4, 1864",
+   "source": "Both government tables agree: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 544, map 98, \"Rio de los Americanos\", J. A. Folsom, 35,521.36, 1864-11-04; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 14: \"98 Rio de los Americanos … Patented November 4, 1864\" (both read from the page images). The register followed Bowman's note (digicoll.lib.berkeley.edu/record/264196: \"Patent issued to the executors of Joseph L. Folsom deceased, Henry W. Halleck, Archibald C. Peachey, Peter W. van Winkle Oct. 28, 1864, for 35,521.36 acres\"). Missed by the comparison of 2026-12-21; found by the independent check of 2026-12-23.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-sobrante-san-jacinto",
+   "name": "rancho-sobrante-san-jacinto",
+   "field": "patent date",
+   "was": "Oct. 26, 1867",
+   "now": "Oct. 25, 1867",
+   "source": "Both government tables agree: GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 547, map 486, 48,847.28, 1867-10-25; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 18: \"486 Sobrante de San Jacinto … Patented October 25, 1867\" (both read from the page images). The register followed Bowman's note (digicoll.lib.berkeley.edu/record/265828: \"Patent issued to Maria del Rosario Estudillo de Aguirre Oct. 26, 1867, for 48,847.28 acres\"). Missed by the comparison of 2026-12-21; found by the independent check of 2026-12-23.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-tucho",
+   "name": "rancho-tucho",
+   "field": "glo patent no",
+   "was": "(blank)",
+   "now": "258",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 548: \"Tucho\", map 258, 112.83, 1867-07-30 (and p. 540, \"Monterey County tract (do) Castro\", map 258, the same patent); Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268922): \"No. 258 General Land Office map\". The register had no map number for this grant.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-medanos",
+   "name": "rancho-medanos",
+   "field": "glo patent no",
+   "was": "(blank)",
+   "now": "111",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 539: \"Medanos, Los\", map 111, 8,858.83, 1872-10-08; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 9: \"111 Medanos, Los … Patented October 8, 1872\"; Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264201): \"No. 111 General Land Office map\". The register had no map number for this grant.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-santa-cruz-island",
+   "name": "rancho-santa-cruz-island",
+   "field": "glo patent no",
+   "was": "(blank)",
+   "now": "404",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 538: \"Island of Santa Cruz\", Andres Castillero, map 404, 52,760.33, Patented March 21, 1867; Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/268963): \"No. 404 General Land Office map\". The register had no map number for this grant.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-potrero-santa-clara",
+   "name": "rancho-potrero-santa-clara",
+   "field": "glo patent no",
+   "was": "(blank)",
+   "now": "178",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 543: \"Potrero de Santa Clara\", map 178, 1,939.03, 1861-12-30; Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264460): \"No. 178 General Land Office map\". The register had no map number for this grant.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-guadalasca",
+   "name": "rancho-guadalasca",
+   "field": "glo patent no",
+   "was": "(blank)",
+   "now": "406",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 537: \"Guadalasca\", map 406, 1873-09-01; Bowman, as quoted in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264214): \"No. 406 General Land Office map\". The register had no map number for this grant.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-canada-verde-arroyo-purisima",
+   "name": "rancho-canada-verde-arroyo-purisima",
+   "field": "glo patent no",
+   "was": "(blank)",
+   "now": "170",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 535: \"Canada de Verde y Arroyo de la Purissima\", map 170, 8,905.58, 1865-12-15; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 5: \"170 Cañada de Verde y Arroyo Purisima 8,905.58 Patented December 15, 1865\". The register had no map number for this grant.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-101",
+   "name": "u-101",
+   "field": "glo patent no",
+   "was": "403",
+   "now": "61",
+   "source": "Bowman's note on this case (ND 150; digicoll.lib.berkeley.edu/record/265510): \"The patent of 403, Mallacomes y Plano de Agua Caliente, 161 ND covers this claim\", where 403 is Bowman's own index entry, not a GLO number (the catalogue's \"Associated Case Numbers\" line read it as \"GLO 403\"). The ND 161 patent is map 61 in GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 539 (\"Mallacomes, or Moristal, y Plan de Agua Caliente, part of\", 17,742.72, 1873-07-10). Map 403, and the date Sept. 5, 1872, are Río de Santa Clara's (p. 544).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-101",
+   "name": "u-101",
+   "field": "patent date",
+   "was": "Sept. 5, 1872",
+   "now": "July 10, 1873",
+   "source": "As for this row's map number: the patent that covers this claim is ND 161's, map 61, patented 1873-07-10 (GLO 1881 p. 539; Surveyor-General 1886 p. 9: \"Patented July 10, 1873\"). Sept. 5, 1872 is Río de Santa Clara's patent date.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pueblo-city-angeles",
+   "name": "pueblo-city-angeles",
+   "field": "patent",
+   "was": "the City of Los Angeles Aug. 9, 1866, and; Aug. 4, 1875; 17,172.37 acres",
+   "now": "the City of Los Angeles; Aug. 4, 1875; 17,172.37 acres",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/269005): \"Patent issued to the City of Los Angeles Aug. 9, 1866, and Aug. 4, 1875\"; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 9: \"Pat'd Aug. 4, '75 and Aug. 9, '66\". The register had run the first date into the patentee's name; it keeps the 1875 patent date and the 17,172.37 acres of GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), map 427.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-14",
+   "name": "u-14",
+   "field": "patent",
+   "was": "the City of Los Angeles Aug. 9, 1866, and; Aug. 4, 1875; 17,172.37 acres",
+   "now": "the City of Los Angeles; Aug. 4, 1875; 17,172.37 acres",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/269005): \"Patent issued to the City of Los Angeles Aug. 9, 1866, and Aug. 4, 1875\"; State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 9: \"Pat'd Aug. 4, '75 and Aug. 9, '66\". The register had run the first date into the patentee's name; it keeps the 1875 patent date and the 17,172.37 acres of GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), map 427.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-vergeles",
+   "name": "rancho-vergeles",
+   "field": "granting governor",
+   "was": "Jose Figueroa",
+   "now": "Jose Castro (acting governor)",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/265852): \"Granted (1) by Figueroa Aug. 2, 1834, Real de Aguilas which he exchanged for Vergeles granted (2) by Castro Sept. 4, 1835, to Jose Joaquin Gomez\"; Hoffman (1862), claim 169: \"and September 4th, 1835, by Jose Castro\". The register's year (1835) is Castro's grant; Figueroa's was of another tract. Castro held the office as acting gefe político from 29 August 1835 (Bancroft, History of California iii).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-pulgas",
+   "name": "rancho-pulgas",
+   "field": "grantee",
+   "was": "Luis Arguello",
+   "now": "José Estrada for the children of Luis Argüello",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/264441): \"Granted (1) by Borica, 1795, and (2) by Castro Nov. 26, 1835, to José Estrada for the children of Luis Argüello\". The register's year (1835) is Castro's grant. Luis Argüello had died in March 1830 (Bancroft, History of California ii, annals of 1830: \"Capt. Luis Arguello died in March\").",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-cienega-o-paso-tijera",
+   "name": "rancho-cienega-o-paso-tijera",
+   "field": "name",
+   "was": "Cienega O Paso De La Tijera",
+   "now": "Aguaje Del Centinela",
+   "source": "Every other value in this row belongs to Aguaje del Centinela: the Bancroft catalogue record for case SD 125 (digicoll.lib.berkeley.edu/record/265865): \"Aguaje del Centinela (also called \\\"Laguna del Centinela\\\") [Los Angeles County] Bruno Abila, Claimant … Granted by Micheltorena Sept. 14, 1844, to Ignacio Machado; ½ league … Patent issued to Bruno Abila Aug. 23, 1872, for 2,219.26 acres\"; GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 533, and State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 3: map 437, Aguaje del Centinela, patented August 23, 1872. Its map polygon (2,206 acres) fits Centinela, not Ciénega o Paso de la Tijera (map 436, 4,481.05 acres), which is the register's row for SD 376.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-2",
+   "name": "u-2",
+   "field": "granting governor",
+   "was": "Mariano Castro",
+   "now": "Manuel Castro (prefect)",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/264240): \"Granted by Manuel Castro, prefect, May 2, 1846, to Toribio Tanfaran\".",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-laguna",
+   "name": "rancho-laguna",
+   "field": "patent",
+   "was": "(not established)",
+   "now": "Bishop J. S. Alemany; Feb. 4, 1859; 4,157.02 acres",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 538: \"609 | 332 | Laguna | Bishop J. S. Alemany | Patented February 4, 1859 | San Luis Obispo | 4,157.02\" (Land Commission claim 609, the claim that covered both La Laguna and the College Rancho); State Surveyor-General, Corrected Report of Spanish and Mexican Grants (1886) (archive.org item correctedreporto00cali), p. 8: \"Laguna … Bisho[p] … 4,157.02 Patented February 4, 1859\". This fills the patent the erratum on this row left as not established.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-laguna",
+   "name": "rancho-laguna",
+   "field": "glo patent no",
+   "was": "(blank)",
+   "now": "332",
+   "source": "GLO Annual Report FY1881, table H H (archive.org item annualreportofco00unse_45), p. 538: map 332, Laguna, Bishop J. S. Alemany (see the patent entry on this row). Map 363 is the College Rancho's.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-suisun",
+   "name": "rancho-suisun",
+   "field": "supreme court citation",
+   "was": "17 How. 524",
+   "now": "17 How. 525",
+   "source": "Caselaw Access Project metadata for the official reports, volume 58 U.S. (static.case.law/us/58/CasesMetadata.json): United States v. Ritchie (Suisun's claimant, Archibald A. Ritchie) begins at 17 How. 525 (58 U.S. 525; 15 L. Ed. 236); no case begins at 524. Bowman's note in the Bancroft catalogue record (digicoll.lib.berkeley.edu/record/264397) reads \"US vs Ritchie, 17 Howard 524; 15 Law Ed 236\", which the register copied; the Lawyers' Edition citation is the same case.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-7",
+   "name": "u-7",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Sonoma",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256636): \"Ojo de Agua (also called \"Vineyard of Mission San Francisco Solano\") [Sonoma County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-13",
+   "name": "u-13",
+   "field": "county",
+   "was": "San Joaquin",
+   "now": "San Benito",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268940): \"Santa Ana y Santa Anita [San Benito County]\". The register's county field is the modern county. 'San Joaquin' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-14",
+   "name": "u-14",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/269005): \"Los Angeles Pueblo lands [Los Angeles County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-16",
+   "name": "u-16",
+   "field": "county",
+   "was": "Los Angeles",
+   "now": "San Bernardino",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266134): \"Río de las Animas [San Bernardino County]\". The register's county field is the modern county. 'Los Angeles' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-18",
+   "name": "u-18",
+   "field": "county",
+   "was": "Monterey",
+   "now": "San Benito",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268998): \"Arias [San Benito County]\". The register's county field is the modern county. 'Monterey' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-19",
+   "name": "u-19",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/269001): \"Monterey Pueblo Lands [Monterey County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-20",
+   "name": "u-20",
+   "field": "county",
+   "was": "Santa Cruz",
+   "now": "San Mateo",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256563): \"Rincón de la Ballena (also called Pigeon Point) [San Mateo County]\". The register's county field is the modern county. 'Santa Cruz' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-23",
+   "name": "u-23",
+   "field": "county",
+   "was": "Monterey",
+   "now": "San Benito",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/269004): \"Orchard (Huerta) de San Juan Bautista [San Benito County]\". The register's county field is the modern county. 'Monterey' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-25",
+   "name": "u-25",
+   "field": "county",
+   "was": "Monterey",
+   "now": "San Benito",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268995): \"San Justo el Viejo y San Bernabe (also called \"Chichiguas\") [San Benito County]\". The register's county field is the modern county. 'Monterey' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-37",
+   "name": "u-37",
+   "field": "county",
+   "was": "Los Angeles",
+   "now": "San Bernardino",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268997): \"Cajon de Muscupiabe [San Bernardino County]\". The register's county field is the modern county. 'Los Angeles' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-38",
+   "name": "u-38",
+   "field": "county",
+   "was": "Los Angeles",
+   "now": "San Bernardino",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267570): \"Cajon de los Negros (also called \" Sierra\") [San Bernardino County]\". The register's county field is the modern county. 'Los Angeles' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-40",
+   "name": "u-40",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Joaquin",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264246): \"Calaveras [San Joaquin County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-43",
+   "name": "u-43",
+   "field": "county",
+   "was": "Santa Clara",
+   "now": "Santa Cruz",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268943): \"Arroyo de los Calzoncillos [Santa Cruz County]\". The register's county field is the modern county. 'Santa Clara' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-46",
+   "name": "u-46",
+   "field": "county",
+   "was": "Santa Barbara",
+   "now": "Ventura",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267580): \"Camulos [Ventura County]\". The register's county field is the modern county. 'Santa Barbara' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-47",
+   "name": "u-47",
+   "field": "county",
+   "was": "Los Angeles",
+   "now": "Orange",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268985): \"Ex-Mission San Juan Capistrano [Orange County]\". The register's county field is the modern county. 'Los Angeles' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-48",
+   "name": "u-48",
+   "field": "county",
+   "was": "Los Angeles",
+   "now": "Orange",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266136): \"Ex-Mission San Juan Capistrano [Orange County]\". The register's county field is the modern county. 'Los Angeles' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-49",
+   "name": "u-49",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Francisco",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265526): \"Lot, Mission Dolores [San Francisco County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-51",
+   "name": "u-51",
+   "field": "county",
+   "was": "Santa Clara",
+   "now": "Alameda",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264261): \"Garden (Huerta) of San Cayetano [Alameda County]\". The register's county field is the modern county. 'Santa Clara' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-57",
+   "name": "u-57",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265790): \"Land, Mission Santa Clara [Santa Clara County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-58",
+   "name": "u-58",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264259): \"Orchard (Huerta) Mission Santa Clara [Santa Clara County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-60",
+   "name": "u-60",
+   "field": "county",
+   "was": "Colusi",
+   "now": "Colusa",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264415): \"Colus [Colusa County]\". The register's county field is the modern county. 'Colusi' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-61",
+   "name": "u-61",
+   "field": "county",
+   "was": "Colusi",
+   "now": "Glenn",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256617): \"Coluses (also called \"Colussas\") [Glenn County]\". The register's county field is the modern county. 'Colusi' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-62",
+   "name": "u-62",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267528): \"Corral de Padilla [Monterey County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-66",
+   "name": "u-66",
+   "field": "county",
+   "was": "Santa Barbara",
+   "now": "Ventura",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266094): \"Cañada de San Miguelito (also called \"Cañada del Diablo\") [Ventura County]\". The register's county field is the modern county. 'Santa Barbara' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-71",
+   "name": "u-71",
+   "field": "county",
+   "was": "Monterey",
+   "now": "San Benito",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267575): \"Loma del Espíritu Santo [San Benito County]\". The register's county field is the modern county. 'Monterey' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-73",
+   "name": "u-73",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Yolo",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256604): \"Nueva Flandria, part [Yolo County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-74",
+   "name": "u-74",
+   "field": "county",
+   "was": "Santa Clara",
+   "now": "Alameda",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256620): \"Land, Mission San José [Alameda County]\". The register's county field is the modern county. 'Santa Clara' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-78",
+   "name": "u-78",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Francisco",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264271): \"San Francisco Pueblo Lands [San Francisco County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-88",
+   "name": "u-88",
+   "field": "county",
+   "was": "San Diego",
+   "now": "Riverside",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265828): \"San Jacinto Sobrante (also called \"Sobrante de San Jacinto Viejo y Nuevo\") [Riverside County]\". The register's county field is the modern county. 'San Diego' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-89",
+   "name": "u-89",
+   "field": "county",
+   "was": "San Diego",
+   "now": "Riverside",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267574): \"San Jacinto (Viejo) [Riverside County]\". The register's county field is the modern county. 'San Diego' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-92",
+   "name": "u-92",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264265): \"San José Pueblo lands [Santa Clara County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-98",
+   "name": "u-98",
+   "field": "county",
+   "was": "Napa",
+   "now": "Lake",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264401): \"Lup Yomi (also called \"Laguna de Lup Yomi\") [Lake County]\". The register's county field is the modern county. 'Napa' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-99",
+   "name": "u-99",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Lake",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256646): \"Lup Yomi [Lake County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-107",
+   "name": "u-107",
+   "field": "county",
+   "was": "Calaveras",
+   "now": "San Joaquin",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265543): \"Moquelamos [San Joaquín County]\". The register's county field is the modern county. 'Calaveras' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-108",
+   "name": "u-108",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Placer",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256631): \"Nemshas [Placer County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-110",
+   "name": "u-110",
+   "field": "county",
+   "was": "Santa Barbara",
+   "now": "Ventura",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266126): \"Ojay (also called \"Ojai\") [Ventura County]\". The register's county field is the modern county. 'Santa Barbara' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-113",
+   "name": "u-113",
+   "field": "county",
+   "was": "Monterey",
+   "now": "San Benito",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268918): \"Pajaro [San Benito County]\". The register's county field is the modern county. 'Monterey' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-114",
+   "name": "u-114",
+   "field": "county",
+   "was": "Los Angeles",
+   "now": "San Benito",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267611): \"Cañada de los Penacates [San Benito County]\". The register's county field is the modern county. 'Los Angeles' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-118",
+   "name": "u-118",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Sonoma",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264267): \"Sonoma Pueblo Lands [Sonoma County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-119",
+   "name": "u-119",
+   "field": "county",
+   "was": "San Joaquin",
+   "now": "San Benito",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268991): \"Quien Sabe [San Benito County]\". The register's county field is the modern county. 'San Joaquin' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-121",
+   "name": "u-121",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Solano",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256602): \"Island of Sacramento [Solano County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-122",
+   "name": "u-122",
+   "field": "county",
+   "was": "Colusi",
+   "now": "Glenn",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265784): \"Eleven Leagues, Sacramento Valley [Glenn County]\". The register's county field is the modern county. 'Colusi' is not the county the catalogue gives.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-123",
+   "name": "u-123",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Solano",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265787): \"Island of Sacramento [Solano County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-126",
+   "name": "u-126",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Sacramento",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264185): \"Socayac [Sacramento County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-136",
+   "name": "u-136",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Butte",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256600): \"Willy (also called \"Wylly\" or \"Willi\" or \"Willis\") [Butte County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "u-137",
+   "name": "u-137",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Mendocino",
+   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256610): \"Yucay [Mendocino County]\". The register's county field is the modern county.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-mallacomes-moristul",
+   "name": "rancho-mallacomes-moristul",
+   "field": "county",
+   "was": "Napa",
+   "now": "Sonoma",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264211): \"Mallacomes (also called \"Moristul\") [Sonoma County]\"; and the grant's mapped point (38.6597, -122.7147) lies in Sonoma County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-tract-near-san-juan-bautista",
+   "name": "rancho-tract-near-san-juan-bautista",
+   "field": "county",
+   "was": "Santa Clara",
+   "now": "San Benito",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268948): \"Land, San Juan Bautista [San Benito County]\"; and the grant's mapped point (36.8488, -121.5713) lies in San Benito County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-pedro",
+   "name": "rancho-san-pedro",
+   "field": "county",
+   "was": "Marin",
+   "now": "San Mateo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256559): \"San Pedro [San Mateo County]\"; and the grant's mapped point (37.5980, -122.5033) lies in San Mateo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-cerritos",
+   "name": "rancho-cerritos",
+   "field": "county",
+   "was": "Orange",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266058): \"Cerritos [Los Angeles County]\"; and the grant's mapped point (33.8259, -118.1838) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-gabriel",
+   "name": "rancho-san-gabriel",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266098): \"Land, San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.1281, -118.0878) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-gabriel-1",
+   "name": "rancho-san-gabriel-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267522): \"Land, San Gabriel, part [Los Angeles County]\"; and the grant's mapped point (34.1131, -118.1130) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-unnamed",
+   "name": "rancho-unnamed",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267521): \"Land, San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.1152, -118.1127) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-alcatraz",
+   "name": "rancho-alcatraz",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Francisco",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266041): \"Farallones, Alcatraz, Yerba buena, and Punta del Tiburón (also called \"Certain Islands and Lands in California\") [San Francisco and Marin Counties]\", which names more than one county; the grant's mapped point (37.8262, -122.4225) lies in San Francisco County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-gabriel-2",
+   "name": "rancho-san-gabriel-2",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267526): \"Land, San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.1290, -118.0855) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-unnamed-1",
+   "name": "rancho-unnamed-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265873): \"Land, San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.1149, -118.1191) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-gabriel-3",
+   "name": "rancho-san-gabriel-3",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265875): \"Land, San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.1152, -118.1218) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-gabriel-4",
+   "name": "rancho-san-gabriel-4",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267523): \"Land, San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.1160, -118.1168) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-prospero",
+   "name": "rancho-prospero",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265874): \"Prospero (also called \"Land, San Gabriel\" or \"Cuati\") [Los Angeles County]\"; and the grant's mapped point (34.1252, -118.1109) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-gabriel-5",
+   "name": "rancho-san-gabriel-5",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267600): \"Land, San Gabriel, part of Ex-Mission San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.1087, -118.1042) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-gabriel-6",
+   "name": "rancho-san-gabriel-6",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265871): \"Land, San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.1283, -118.0964) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "name": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Cruz",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/269002): \"Potrero y Rincón de San Pedro Regalado and a tract (also called \"Russell Tract\") [Santa Cruz County]\"; and the grant's mapped point (36.9857, -122.0371) lies in Santa Cruz County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-potrero-chico",
+   "name": "rancho-potrero-chico",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266097): \"Potrero de la Mission Vieja de San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.0347, -118.0632) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-unnamed-2",
+   "name": "rancho-unnamed-2",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266129): \"Huerta de Cuati [Los Angeles County]\"; and the grant's mapped point (34.1218, -118.1185) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-lac",
+   "name": "rancho-lac",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Sonoma",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256564): \"Lac [Sonoma County]\"; and the grant's mapped point (38.3012, -122.4262) lies in Sonoma County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-gabriel-7",
+   "name": "rancho-san-gabriel-7",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267576): \"Land, San Gabriel, part of Ex-Mission San Gabriel [Los Angeles County]\"; and the grant's mapped point (34.1273, -118.1035) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-embarcadero-santa-clara",
+   "name": "rancho-embarcadero-santa-clara",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265812): \"Embarcadero de Santa Clara [Santa Clara County]\"; and the grant's mapped point (37.4188, -121.9706) lies in Santa Clara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-unnamed-3",
+   "name": "rancho-unnamed-3",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Riverside",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268960): \"Potrero de San Juan Capistrano (also called \"Potrero de la Sierra del Agua Caliente) [Riverside and Orange County]\", which names more than one county; the grant's mapped point (33.6394, -117.4210) lies in Riverside County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-laurelles",
+   "name": "rancho-laurelles",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267534): \"Laureles (also called \"Rincon de los Laureles\") [Monterey County]\"; and the grant's mapped point (36.5254, -121.7806) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-not-determined",
+   "name": "rancho-not-determined",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265503): \"Land, Santa Clara [Santa Clara County]\"; and the grant's mapped point (37.3614, -121.9805) lies in Santa Clara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-tucho",
+   "name": "rancho-tucho",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268922): \"Tucho (also called \"Land in Monterey County\") [Monterey County]\"; and the grant's mapped point (36.6868, -121.7438) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-unnamed-4",
+   "name": "rancho-unnamed-4",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Riverside",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268960): \"Potrero de San Juan Capistrano (also called \"Potrero de la Sierra del Agua Caliente) [Riverside and Orange County]\", which names more than one county; the grant's mapped point (33.5945, -117.4003) lies in Riverside County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-buena-vista",
+   "name": "rancho-buena-vista",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Diego",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267529): \"Buena Vista [San Diego County]\"; and the grant's mapped point (33.2034, -117.2283) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-angel-island",
+   "name": "rancho-angel-island",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Marin",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265801): \"Island of Los Angeles (also called Angel Island or \"Wood Island\") [Marin County]\"; and the grant's mapped point (37.8610, -122.4301) lies in Marin County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-canada-guadalupe",
+   "name": "rancho-canada-guadalupe",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Francisco",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256571): \"Cañada de Guadalupe, Visitación y Rodeo Viejo [San Francisco and San Mateo County]\", which names more than one county; the grant's mapped point (37.7099, -122.4065) lies in San Francisco County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-shoquel",
+   "name": "rancho-shoquel",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Cruz",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256624): \"Soquel [Santa Cruz County]\"; and the grant's mapped point (36.9853, -121.9453) lies in Santa Cruz County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-monte-cabestros",
+   "name": "rancho-monte-cabestros",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268924): \"Land, Monterey River (also called \"Monte de los Cabestros\") [Monterey County]\"; and the grant's mapped point (36.6702, -121.7104) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-unnamed-5",
+   "name": "rancho-unnamed-5",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266072): \"Potrero de Felipe Lugo [Los Angeles County]\"; and the grant's mapped point (34.0410, -118.0245) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-laguna-calabasas",
+   "name": "rancho-laguna-calabasas",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Cruz",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268920): \"Laguna de las Calabazas [Santa Cruz County]\"; and the grant's mapped point (36.9733, -121.8451) lies in Santa Cruz County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-zayanta",
+   "name": "rancho-zayanta",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Cruz",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264179): \"Zayante (also called \"Zayanta\" or \"Sayanta\" or \"Cyanthe\") [Santa Cruz County]\"; and the grant's mapped point (37.0694, -122.0691) lies in Santa Cruz County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-pasa-bartolo",
+   "name": "rancho-pasa-bartolo",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265834): \"Paso de Bartolo Viejo, part [Los Angeles County]\"; and the grant's mapped point (33.9764, -118.0926) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-coches",
+   "name": "rancho-coches",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264167): \"Coches [Santa Clara County]\"; and the grant's mapped point (37.3169, -121.9112) lies in Santa Clara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-soulejule",
+   "name": "rancho-soulejule",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Marin",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264171): \"Soulajullé, part [Marin County]\"; and the grant's mapped point (38.1516, -122.7691) lies in Marin County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-rincon-carneros",
+   "name": "rancho-rincon-carneros",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Napa",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264202): \"Carneros (also called Entre Napa) [Napa County]\"; and the grant's mapped point (38.2412, -122.3148) lies in Napa County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-encinitos",
+   "name": "rancho-encinitos",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Diego",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267569): \"Encinitos (also called \"Alejo\" or \"Cañada de San Alejo\") [San Diego County]\"; and the grant's mapped point (33.0660, -117.2340) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-miguel",
+   "name": "rancho-san-miguel",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Francisco",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264399): \"San Miguel (Mission Dolores) [San Francisco and San Mateo County]\", which names more than one county; the grant's mapped point (37.7381, -122.4446) lies in San Francisco County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-vicente",
+   "name": "rancho-san-vicente",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264200): \"San Vicente (also called \"Cañada de los Capitancillos\" or \"San José Pueblo, part\") [Santa Clara County]\"; and the grant's mapped point (37.1870, -121.8126) lies in Santa Clara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-antonio-pescadero",
+   "name": "rancho-san-antonio-pescadero",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Mateo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265464): \"Pescadero (also called San Antonio or Pescadero Realadero) [San Mateo County]\"; and the grant's mapped point (37.2771, -122.3986) lies in San Mateo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-aguajit",
+   "name": "rancho-aguajit",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268946): \"Aguajito [Monterey County]\"; and the grant's mapped point (36.5748, -121.8759) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-corral-tierra",
+   "name": "rancho-corral-tierra",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Mateo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265527): \"Corral de Tierra [San Mateo County]\"; and the grant's mapped point (37.4848, -122.4354) lies in San Mateo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-augustin",
+   "name": "rancho-san-augustin",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Cruz",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265781): \"San Agustín [Santa Cruz County]\"; and the grant's mapped point (37.0534, -122.0142) lies in Santa Cruz County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-benito",
+   "name": "rancho-san-benito",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265818): \"San Benito [Monterey County]\"; and the grant's mapped point (36.1376, -121.0576) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-arroya-laguna",
+   "name": "rancho-arroya-laguna",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Cruz",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264182): \"Arroyo de la Laguna [Santa Cruz County]\"; and the grant's mapped point (37.0015, -122.1713) lies in Santa Cruz County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-miguel-1",
+   "name": "rancho-san-miguel-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Ventura",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266100): \"San Miguel (also called \"Sierritos\") [Ventura County]\"; and the grant's mapped point (34.2576, -119.2507) lies in Ventura County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-pescadero",
+   "name": "rancho-pescadero",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266117): \"Pescadero (also called \"Punta del Cipreses\") [Monterey County]\"; and the grant's mapped point (36.5726, -121.9551) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-rincon",
+   "name": "rancho-rincon",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Riverside",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268923): \"Rincón [San Bernardino and Riverside County]\", which names more than one county; the grant's mapped point (33.9144, -117.6352) lies in Riverside County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-antonio",
+   "name": "rancho-san-antonio",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256607): \"San Antonio [Santa Clara County]\"; and the grant's mapped point (37.3342, -122.0867) lies in Santa Clara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-felis",
+   "name": "rancho-felis",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265872): \"Feliz [Los Angeles County]\"; and the grant's mapped point (34.1331, -118.2798) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-corral-tierra-2",
+   "name": "rancho-corral-tierra-2",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Mateo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264436): \"Corral de Tierra [San Mateo County]\"; and the grant's mapped point (37.5180, -122.4956) lies in San Mateo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-geronimo",
+   "name": "rancho-san-geronimo",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Marin",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256614): \"San Geronimo (also called \"Cañada de San Geronimo and Satracotchoa) [Marin County]\"; and the grant's mapped point (38.0061, -122.6768) lies in Marin County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-niscasio",
+   "name": "rancho-niscasio",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Marin",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264241): \"Nicasio [Marin County]\"; and the grant's mapped point (38.1293, -122.8579) lies in Marin County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-francisquito-1",
+   "name": "rancho-san-francisquito-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266062): \"San Francisquito (also called \"Azuchzana\") [Los Angeles County]\"; and the grant's mapped point (34.0905, -118.0348) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-guesisosi",
+   "name": "rancho-guesisosi",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Yolo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264414): \"Quesesosi (also called \"Jesús María\" \"Rio de Jesús María\") [Yolo County]\"; and the grant's mapped point (38.6910, -121.9249) lies in Yolo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-canada-rincon-en-rio-san-lorenco-santa-cruz",
+   "name": "rancho-canada-rincon-en-rio-san-lorenco-santa-cruz",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Cruz",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/269009): \"Cañada del Rincón en el Rio San Lorenzo de Santa Cruz (also called \"Rincon\") [Santa Cruz County]\"; and the grant's mapped point (37.0161, -122.0566) lies in Santa Cruz County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-antonio-1",
+   "name": "rancho-san-antonio-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Alameda",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265459): \"San Antonio (also called \"Rancho San Leandro\") [Alameda County]\"; and the grant's mapped point (37.7381, -122.1537) lies in Alameda County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-agua-caliente-1",
+   "name": "rancho-agua-caliente-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Sonoma",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265513): \"Agua Caliente [Sonoma County]\"; and the grant's mapped point (38.3432, -122.5021) lies in Sonoma County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-lucas",
+   "name": "rancho-san-lucas",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266073): \"San Lucas [Monterey County]\"; and the grant's mapped point (36.0887, -121.0207) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-felix",
+   "name": "rancho-felix",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Mateo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265508): \"Feliz (also called Cañada de las Auras) [San Mateo County]\"; and the grant's mapped point (37.5355, -122.3914) lies in San Mateo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-corral-quati",
+   "name": "rancho-corral-quati",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266086): \"Corral de Cuate [Santa Barbara County]\"; and the grant's mapped point (34.7016, -120.1327) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-piojo",
+   "name": "rancho-piojo",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267554): \"Piojo [Monterey County]\"; and the grant's mapped point (35.9017, -121.1951) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-jose",
+   "name": "rancho-san-jose",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Marin",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264427): \"San José [Marin County]\"; and the grant's mapped point (38.0698, -122.5440) lies in Marin County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-jamacho",
+   "name": "rancho-jamacho",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Diego",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266085): \"Jamacha (also called \"Jamacho\") [San Diego County]\"; and the grant's mapped point (32.7354, -116.9518) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-ojitos",
+   "name": "rancho-ojitos",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268901): \"Ojitos [Monterey County]\"; and the grant's mapped point (35.9280, -121.1369) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-mallacomes-moristul-plan-agua-caliente",
+   "name": "rancho-mallacomes-moristul-plan-agua-caliente",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Sonoma",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265521): \"Mallacomes y Plano de Agua Caliente (also called \"Serro de los Mallacomes\" and \"Rincón del Serro\") [Sonoma and Napa County]\", which names more than one county; the grant's mapped point (38.6287, -122.6888) lies in Sonoma County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-santa-rita",
+   "name": "rancho-santa-rita",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267561): \"Santa Rita [Santa Barbara County]\"; and the grant's mapped point (34.6377, -120.3991) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-niscasio-1",
+   "name": "rancho-niscasio-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Marin",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264241): \"Nicasio [Marin County]\"; and the grant's mapped point (38.0815, -122.7973) lies in Marin County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-arroyo-seco",
+   "name": "rancho-arroyo-seco",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266077): \"Arroyo Seco [Monterey County]\"; and the grant's mapped point (36.3469, -121.2496) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-santa-rosa",
+   "name": "rancho-santa-rosa",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Luis Obispo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265823): \"Santa Rosa [San Luis Obispo County]\"; and the grant's mapped point (35.5442, -121.0735) lies in San Luis Obispo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-vincente",
+   "name": "rancho-san-vincente",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Cruz",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268907): \"San Vicente [Santa Cruz County]\"; and the grant's mapped point (37.0608, -122.1762) lies in Santa Cruz County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-valle-paro-santa-maria",
+   "name": "rancho-valle-paro-santa-maria",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Diego",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268899): \"Valle de Pamo (also called \"Santa María) [San Diego County]\"; and the grant's mapped point (33.0516, -116.8919) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-temascal",
+   "name": "rancho-temascal",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266113): \"Temascal [Ventura and Los Angeles County]\", which names more than one county; the grant's mapped point (34.4934, -118.7199) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-llano-tequisquita",
+   "name": "rancho-llano-tequisquita",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Benito",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265848): \"Llano del Tequesquite [San Benito and Santa Clara County]\", which names more than one county; the grant's mapped point (36.9532, -121.4835) lies in San Benito County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-laguna-seca-1",
+   "name": "rancho-laguna-seca-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265803): \"Laguna Seca (also called Refugio de la Laguna Seca, Nuestra Señora del Refugio o Laguna Seca, and Laguna de Santa Teresa) [Santa Clara County]\"; and the grant's mapped point (37.1882, -121.7085) lies in Santa Clara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-emigdio",
+   "name": "rancho-san-emigdio",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Kern",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268966): \"San Emidio [Kern County]\"; and the grant's mapped point (34.9680, -119.2112) lies in Kern County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-punta-quintin",
+   "name": "rancho-punta-quintin",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Marin",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264208): \"Punta de Quintin (Kintin) [Marin County]\"; and the grant's mapped point (37.9493, -122.5241) lies in Marin County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-tularcitos-1",
+   "name": "rancho-tularcitos-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266044): \"Tularcitos [Monterey County]\"; and the grant's mapped point (36.4671, -121.6527) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-pleyto",
+   "name": "rancho-pleyto",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268915): \"Pleyto (also called \"Pleito\" or \"San Bartolome\") [Monterey County]\"; and the grant's mapped point (35.8466, -120.9939) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-santa-ysabel-1",
+   "name": "rancho-santa-ysabel-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Luis Obispo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266079): \"Santa Isabel [San Luis Obispo County]\"; and the grant's mapped point (35.6115, -120.6694) lies in San Luis Obispo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-punto-ano-nuevo",
+   "name": "rancho-punto-ano-nuevo",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Mateo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264453): \"Punta del Año Nuevo [San Mateo County]\"; and the grant's mapped point (37.1710, -122.3649) lies in San Mateo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-lorenzo-1",
+   "name": "rancho-san-lorenzo-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267594): \"San Lorenzo [Monterey County]\"; and the grant's mapped point (36.2019, -120.8259) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-miguelito-1",
+   "name": "rancho-san-miguelito-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266059): \"San Miguelito (also called \"San Miguelito de Trinidad\") [Monterey County]\"; and the grant's mapped point (35.9412, -121.2687) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-barranca-colorada",
+   "name": "rancho-barranca-colorada",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Tehama",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264207): \"Barranca Colorada [Tehama County]\"; and the grant's mapped point (40.1274, -122.2342) lies in Tehama County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-bernardo-2",
+   "name": "rancho-san-bernardo-2",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267564): \"San Bernardo (also called \"San Bernardino\") [Monterey County]\"; and the grant's mapped point (36.0483, -120.9446) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-lorenzo-3",
+   "name": "rancho-san-lorenzo-3",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266067): \"San Lorenzo [Monterey County]\"; and the grant's mapped point (36.2603, -121.1347) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-panoche-san-juan-carrisalitos",
+   "name": "rancho-panoche-san-juan-carrisalitos",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Merced",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264276): \"Panocha de San Juan y Carricalitos (also called \"San Juan\") [Merced County]\"; and the grant's mapped point (36.9041, -120.9843) lies in Merced County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-molinos",
+   "name": "rancho-molinos",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Sonoma",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/256561): \"Molino (also called \"Levantic Huyme\" or \"Levanta Hyume\") [Sonoma County]\"; and the grant's mapped point (38.4841, -122.8752) lies in Sonoma County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-eight-square-leagues-on-stanislaus-river",
+   "name": "rancho-eight-square-leagues-on-stanislaus-river",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Stanislaus",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264188): \"Thompson (also called \"Land on the River Stanislaus in the Northern District of California\" or \"Eight Leagues lying on both sides of the Stanislaus River\") [Stanislaus and San Joaquín Counties]\", which names more than one county; the grant's mapped point (37.8000, -120.8981) lies in Stanislaus County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-huasuna",
+   "name": "rancho-huasuna",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Luis Obispo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265819): \"Huasna [San Luis Obispo County]\"; and the grant's mapped point (35.1232, -120.3562) lies in San Luis Obispo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-cholame",
+   "name": "rancho-cholame",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265821): \"Cholam (also called \"Cholame\") [San Luis Obispo and Monterey County]\", which names more than one county; the grant's mapped point (35.8219, -120.3253) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-santa-rosa-2",
+   "name": "rancho-santa-rosa-2",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Riverside",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266108): \"Santa Rosa [Riverside County]\"; and the grant's mapped point (33.5425, -117.2810) lies in Riverside County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-larkin-childrens",
+   "name": "rancho-larkin-childrens",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Glenn",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265475): \"Larkin (also called Larkin's Children\" and \"Packer's Island\") [Glenn and Colusa County]\", which names more than one county; the grant's mapped point (39.4435, -122.0241) lies in Glenn County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-shoquel-augmentation",
+   "name": "rancho-shoquel-augmentation",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Cruz",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264180): \"Soquel Augmentation (also called \"Palo de la Yesca\" or \"Yerca\") [Santa Cruz and Santa Clara County]\", which names more than one county; the grant's mapped point (37.0398, -121.9350) lies in Santa Cruz County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-antonio-5",
+   "name": "rancho-san-antonio-5",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Alameda",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264410): \"San Antonio (also called \"Part of San Antonio,\" \"Rancho del Chino\") [Alameda County]\"; and the grant's mapped point (37.8316, -122.2849) lies in Alameda County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-milpitas-1",
+   "name": "rancho-milpitas-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266081): \"Milpitas [Monterey County]\"; and the grant's mapped point (36.0320, -121.2523) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-valle-san-jose-1",
+   "name": "rancho-valle-san-jose-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Alameda",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265462): \"Valle de San José (also called \"Valle de San José y Corralitos\") [Alameda County]\"; and the grant's mapped point (37.6089, -121.8586) lies in Alameda County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-lorenzo-4",
+   "name": "rancho-san-lorenzo-4",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Benito",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268904): \"San Lorenzo [San Benito and Monterey County]\", which names more than one county; the grant's mapped point (36.4099, -121.0805) lies in San Benito County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-santa-rosa-island",
+   "name": "rancho-santa-rosa-island",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266093): \"Island of Santa Rosa [Santa Barbara County]\"; and the grant's mapped point (33.9757, -120.1121) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-piedra-blanca",
+   "name": "rancho-piedra-blanca",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Luis Obispo",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266080): \"Piedra Blanca [San Luis Obispo County]\"; and the grant's mapped point (35.6831, -121.2328) lies in San Luis Obispo County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-buenaventura",
+   "name": "rancho-san-buenaventura",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Shasta",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264160): \"Buenaventura (also called \"San Buenaventura\") [Shasta and Tehama County]\", which names more than one county; the grant's mapped point (40.5069, -122.3254) lies in Shasta County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-santa-catalina-island",
+   "name": "rancho-santa-catalina-island",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268989): \"Island of Santa Catalina [Los Angeles County]\"; and the grant's mapped point (33.4065, -118.4726) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-laguna-2",
+   "name": "rancho-laguna-2",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266061): \"Laguna [Santa Barbara County]\"; and the grant's mapped point (34.7382, -120.1523) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-santa-cruz-island",
+   "name": "rancho-santa-cruz-island",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268963): \"Island of Santa Cruz, half [Santa Barbara County]\"; and the grant's mapped point (34.0292, -119.7385) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-pescadero-1",
+   "name": "rancho-pescadero-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Joaquin",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265497): \"Pescadero [Stanislaus and San Joaquin County]\", which names more than one county; the grant's mapped point (37.6662, -121.2495) lies in San Joaquin County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-cachil-dehe-rancheria",
+   "name": "rancho-cachil-dehe-rancheria",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Colusa",
+   "source": "The Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264412): \"Jimeno [Colusa and Yolo Counties]\", which names more than one county; the grant's mapped point (39.0489, -121.8851) lies in Colusa County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The register names one county, the one its map point falls in.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pueblo-pueblo-san-jose",
+   "name": "pueblo-pueblo-san-jose",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264265): \"San José Pueblo lands [Santa Clara County]\"; and the grant's mapped point (37.3395, -121.8664) lies in Santa Clara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pueblo-city-monterey",
+   "name": "pueblo-city-monterey",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/269001): \"Monterey Pueblo Lands [Monterey County]\"; and the grant's mapped point (36.6308, -121.8143) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pueblo-pueblo-sonoma",
+   "name": "pueblo-pueblo-sonoma",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Sonoma",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264267): \"Sonoma Pueblo Lands [Sonoma County]\"; and the grant's mapped point (38.2764, -122.4506) lies in Sonoma County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pueblo-city-angeles",
+   "name": "pueblo-city-angeles",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/269005): \"Los Angeles Pueblo lands [Los Angeles County]\"; and the grant's mapped point (34.0821, -118.2314) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pueblo-pueblo-santa-barbara",
+   "name": "pueblo-pueblo-santa-barbara",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267583): \"Santa Barbara Pueblo Lands [Santa Barbara County]\"; and the grant's mapped point (34.4166, -119.6312) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-mission-dolores-bernal",
+   "name": "mission-mission-dolores-bernal",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Francisco",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265525): \"Lot, Mission Dolores [San Francisco County]\"; and the grant's mapped point (37.7650, -122.4289) lies in San Francisco County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-near-san-juan-bautista",
+   "name": "mission-near-san-juan-bautista",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Benito",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268972): \"Lands, Mission San Juan Bautista [San Benito County]\"; and the grant's mapped point (36.8947, -121.5688) lies in San Benito County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-mission-dolores-guerrero-y-palomares",
+   "name": "mission-mission-dolores-guerrero-y-palomares",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Francisco",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265491): \"Land, Mission Dolores [San Francisco County]\"; and the grant's mapped point (37.7671, -122.4284) lies in San Francisco County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-mission-santa-clara",
+   "name": "mission-mission-santa-clara",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Clara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/264198): \"Lands, Mission Santa Clara (also called \"Tierra Alta\") [Santa Clara County]\"; and the grant's mapped point (37.3401, -121.9711) lies in Santa Clara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-san-juan-bautista",
+   "name": "mission-san-juan-bautista",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Benito",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268974): \"Land, San Juan Bautista [San Benito County]\"; and the grant's mapped point (36.8543, -121.5271) lies in San Benito County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-santa-barbara",
+   "name": "mission-santa-barbara",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268961): \"Ex-Mission Santa Barbara [Santa Barbara County]\"; and the grant's mapped point (34.4474, -119.7098) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-vieja-purisima",
+   "name": "mission-vieja-purisima",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266096): \"Mission Vieja de la Purísima (also called \"Valle de las Palmas) [Santa Barbara County]\"; and the grant's mapped point (34.6306, -120.4395) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-soledad",
+   "name": "mission-soledad",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268970): \"Ex-Mission Soledad [Monterey County]\"; and the grant's mapped point (36.4162, -121.3722) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-purisima",
+   "name": "mission-purisima",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/269008): \"Ex-Mission la Purísima (also called \"Purísima\") [Santa Barbara County]\"; and the grant's mapped point (34.6863, -120.4671) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-viejo-paz",
+   "name": "mission-viejo-paz",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Orange",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/267591): \"Mission Vieja (also called \"Paz\") [Orange County]\"; and the grant's mapped point (33.5438, -117.5904) lies in Orange County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-san-diego",
+   "name": "mission-san-diego",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Diego",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268969): \"Ex-Mission San Diego [San Diego County]\"; and the grant's mapped point (32.8036, -117.0530) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-san-buenaventura",
+   "name": "mission-san-buenaventura",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Ventura",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268942): \"Ex-Mission San Buenaventura [Ventura County]\"; and the grant's mapped point (34.3344, -119.2305) lies in Ventura County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mission-san-fernando",
+   "name": "mission-san-fernando",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Los Angeles",
+   "source": "Two independent sources agree: the Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/268965): \"Ex-Mission San Fernando [Los Angeles County]\"; and the grant's mapped point (34.2495, -118.5157) lies in Los Angeles County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage).",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "presidio-diego",
+   "name": "presidio-diego",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Diego",
+   "source": "The grant's mapped point (32.7549, -117.1836) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "presidio-monterey",
+   "name": "presidio-monterey",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Monterey",
+   "source": "The grant's mapped point (36.5966, -121.8946) lies in Monterey County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "presidio-francisco",
+   "name": "presidio-francisco",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Francisco",
+   "source": "The grant's mapped point (37.7986, -122.4585) lies in San Francisco County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "presidio-barbara",
+   "name": "presidio-barbara",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "The grant's mapped point (34.4224, -119.7033) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pueblo-pueblo-san-diego",
+   "name": "pueblo-pueblo-san-diego",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Diego",
+   "source": "The grant's mapped point (32.7334, -117.2067) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-prietos-najalayegua",
+   "name": "rancho-prietos-najalayegua",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Santa Barbara",
+   "source": "The grant's mapped point (34.5271, -119.6581) lies in Santa Barbara County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-santa-margarita-flores",
+   "name": "rancho-santa-margarita-flores",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Diego",
+   "source": "The grant's mapped point (33.3328, -117.4331) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-antonio-2",
+   "name": "rancho-san-antonio-2",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Alameda",
+   "source": "The grant's mapped point (37.7756, -122.2794) lies in Alameda County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-antonio-3",
+   "name": "rancho-san-antonio-3",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Alameda",
+   "source": "The grant's mapped point (37.7985, -122.2200) lies in Alameda County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-san-bernardo-1",
+   "name": "rancho-san-bernardo-1",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Diego",
+   "source": "The grant's mapped point (33.0567, -117.0749) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
    "date": "2026-12-23"
   }
  ]

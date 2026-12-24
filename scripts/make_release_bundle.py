@@ -13,7 +13,7 @@ Writes six files: ranchos-register.csv, ranchos-register.json,
 CHANGES-v1.0-to-v1.1.csv, README.md, CITATION.cff, LICENSE.md. Reads only;
 touches nothing in data/.
 """
-import csv, datetime, hashlib, io, json, sys
+import csv, datetime, hashlib, io, json, re, sys
 from collections import Counter
 from pathlib import Path
 
@@ -55,13 +55,25 @@ def main(dep_dir, out_dir, date):
              "adjudication outcome": "outcome", "acres": "acres", "patent acres": "patent_acres",
              "patent date": "patent_date", "name": "name", "leagues": "leagues",
              "glo patent no": "glo_patent_no", "era": "era", "land case": "land_case"}
-    for e in errata:  # errata win: they are the disclosed record
+    LABEL["county"] = "county"; LABEL["supreme court citation"] = "scotus_cite"
+    for e in errata:  # the disclosed record; combined with the builder's own evidence
         fl = e["field"].lower()
-        targets = (["patent_to", "patent_date", "patent_acres"] if fl == "patent"
-                   else ["acres", "patent_acres"] if fl == "acres, patent acres"
-                   else [LABEL[fl]] if fl in LABEL else [])
+        if fl == "patent" and e["source"].startswith("Encoding fault"):
+            targets = ["patent_to"]  # an encoding fix touches only the name
+        elif fl == "patent":
+            # only the parts this erratum actually changes (2026-12-23: it used to claim all three)
+            wp, np_ = [x.strip() for x in (e["was"] or "").split(";")], [x.strip() for x in e["now"].split(";")]
+            targets = [f for f, a, b in zip(["patent_to", "patent_date", "patent_acres"],
+                                            wp + [""] * 3, np_) if a != b] if len(np_) == 3 else []
+        else:
+            targets = (["acres", "patent_acres"] if fl == "acres, patent acres"
+                       else [LABEL[fl]] if fl in LABEL else [])
         for t in targets:
-            ev[(e["id"], t)] = e["source"]
+            prior = ev.get((e["id"], t), "")
+            # the builder records an erratum as "errata DATE: <source, cut at 220>": the same text
+            core = re.sub(r"^errata \d{4}-\d{2}-\d{2}: ", "", prior).rstrip(".… ")[:150]
+            same = not prior or core in e["source"] or e["source"] in prior
+            ev[(e["id"], t)] = e["source"] if same else e["source"] + " | " + prior
     def norm(v):
         return "" if v is None else str(v)
     changes = []
@@ -81,7 +93,11 @@ def main(dep_dir, out_dir, date):
     outc = Counter(r["outcome"] for r in rows if r["outcome"])
     rel = Counter(r["docket_relation"] for r in rows)
     mapped = Counter(r["mapped"] for r in rows)
-    counties = len({r["county"] for r in rows if r["county"]})
+    cvals = {r["county"] for r in rows if r["county"]}
+    odd = sorted(c for c in cvals if c in ("various", "Colusi"))
+    counties = len(cvals - set(odd))
+    county_note = ("; " + ", ".join(f"{sum(1 for r in rows if r['county'] == c)} rows carry '{c}'" for c in odd)
+                   + ", left for a ruling") if odd else ""
     both = [r for r in rows if r["acres"] and r["patent_acres"]]
     agree = sum(1 for r in both if abs(float(r["patent_acres"].replace(",", "")) - float(r["acres"])) <= 1)
     added_scotus = sum(1 for c in changes if c["field"] == "scotus_cite" and not c["v1_0"])
@@ -116,7 +132,12 @@ def main(dep_dir, out_dir, date):
         oc=outc["Confirmed"], orj=outc["Rejected"], op=outc["Patented"],
         rel_sole=rel["sole"], rel_primary=rel["primary"], rel_dup=rel["duplicate"],
         rel_share=rel["share_of_grant"], rel_alt=rel["alternate_dating"], rel_unres=rel["unresolved"],
-        rel_shared=len(rows) - rel["sole"], **{"f_" + k: v for k, v in filled.items()}).encode("utf-8")
+        rel_shared=len(rows) - rel["sole"], dotted=sum(1 for r in rows if "." in (r["land_case"] or "")),
+        county_note=county_note, county_changes=sum(1 for c in changes if c["field"] == "county"),
+        glo_corrected=sum(1 for c in changes if c["field"] == "glo_patent_no" and c["v1_0"]),
+        glo_filled=sum(1 for c in changes if c["field"] == "glo_patent_no" and not c["v1_0"]),
+        fixed_scotus=sum(1 for c in changes if c["field"] == "scotus_cite" and c["v1_0"]),
+        **{"f_" + k: v for k, v in filled.items()}).encode("utf-8")
     files["CITATION.cff"] = CFF.format(title=TITLE, doi=CONCEPT_DOI, version=VERSION, date=date).encode("utf-8")
     files["LICENSE.md"] = LICENSE.format(title_a="Ranchos of California: A Register of the Land Grants of",
                                          title_b="Alta California", version=VERSION, doi=CONCEPT_DOI).encode("utf-8")
@@ -148,7 +169,7 @@ License: CC BY 4.0 (see LICENSE.md)
 | File | Contents |
 |---|---|
 | `ranchos-register.csv` | The full register, 672 rows, {ncols} columns, UTF-8, comma-delimited, header row. |
-| `ranchos-register.json` | The same 672 records as objects under `records`, with a metadata header (`title`, `version`, `license`, `doi`, `source`, `cite`, `generated`, `count`). Types follow v1.0.0: `acres` is an integer, and an empty optional field is `null`. |
+| `ranchos-register.json` | The same 672 records as objects under `records`, with a metadata header (`title`, `version`, `license`, `doi`, `source`, `cite`, `generated`, `count`). Types follow v1.0.0: `acres` is an integer; the patent fields, `glo_patent_no`, `bancroft_scan_url` and the two `grantor_office` fields are `null` when empty; the other fields are empty strings when empty. |
 | `CHANGES-v1.0-to-v1.1.csv` | Every value that differs from v1.0.0, one line per row and field, with the evidence for the change. |
 | `README.md` | This file: field documentation, provenance, and limits. |
 | `CITATION.cff` | Machine-readable citation metadata. |
@@ -165,25 +186,31 @@ row was added or removed. By field: {fields_line}.
   1886), read from the page images. Where both tables agreed against the register, the
   register was corrected. Fourteen acreages had kept only the digits after the last
   thousands separator of their source (17,754.73 stored as 754).
-- **Grantees, grant years and granting officers** were corrected from the Bancroft
-  land case files.
-- **Supreme Court citations:** {added_scotus} added from Hoffman (1862); two of Hoffman's page
-  numbers were corrected against the official reports.
+- **Grantees and grant years** were corrected chiefly from the Bancroft land case files,
+  and from Hoffman (1862) and Bowman's index notes;
+  **granting officers** from the case files (14), and from Bowman's index notes and
+  Bancroft's account of each officer's term (the rest).
+- **Supreme Court citations:** {added_scotus} added from Hoffman (1862), two of whose page
+  numbers were corrected against the official reports; {fixed_scotus} existing citation corrected
+  (Suisun: 17 How. 525, not 524).
 - **Other fixes:** eras brought into line with corrected years and granting
-  officers; four counties that had followed misplaced map polygons; four patentee
-  names that had been split across the patentee and date fields; eight names stored
-  with escape codes instead of accented letters.
+  officers; {county_changes} counties corrected or filled from the Bancroft catalogue
+  titles and the grants' mapped locations; patentee names that had been split across
+  the patentee and date fields or stored with escape codes; one grant entered under
+  another grant's name.
 - **Duplicate rows are marked, not removed** (`docket_relation` = `duplicate`).
 
 Every correction is listed, with its source, on the errata page above.
 
 ## Scope
 
-672 distinct grants, 1769 to 1846 ({f_year} records carry a year; the earliest entries are
+672 rows of grants, 1769 to 1846 ({f_year} records carry a year; the earliest entries are
 mission and presidio establishments, which are included as land-holding institutions and
 flagged in `era`). {mapped_yes} of the 672 are drawn as boundaries on the portal map; the
 remaining {mapped_no} are grants for which no surveyed boundary is available, and they are
 carried here so that the register is not silently truncated to the mappable subset.
+Some grants appear in more than one row (a share of a grant, a duplicate, the same claim
+under two dates or two indexes); `docket_relation` marks the {rel_shared} rows that share a docket.
 
 The register is not a claim to be the complete universe of Alta California grants. About
 813 claims were filed before the Land Commission and roughly 800 to 850 distinct grants
@@ -198,12 +225,12 @@ here is the set that can be documented from the sources below.
 | `name` | {f_name} | Rancho name as carried in the land-case record. |
 | `year` | {f_year} | Year of the definitive grant. |
 | `era` | {f_era} | Granting regime: `spanish`, `echeandia`, `figueroa`, `interim` (Gutierrez, Chico, Castro 1835-36), `alvarado`, `micheltorena`, `pico`, plus the institutional classes `mission`, `pueblo`, `presidio`, and `unattributed` where the granting governor is not yet confirmed. It labels the administration in which the grant was made, not the individual who signed. |
-| `governor` | {f_governor} | The person who made the definitive grant, normally the governor. v1.0.0 recorded the sitting governor even where someone else made the grant; in v1.1.0 the {f_grantor_office} grants checked against their case files name the actual grantor, and `grantor_office` gives the office. Where an original concession was later subdivided, the subdivision's grantor is used. |
+| `governor` | {f_governor} | The person who made the definitive grant, normally the governor. v1.0.0 recorded the sitting governor even where someone else made the grant; in v1.1.0 the {f_grantor_office} grants whose granting officer has been checked name the actual grantor (14 against the case file; the others from Bowman's index notes and Bancroft's account of the officers' terms), and `grantor_office` gives the office. Where an original concession was later subdivided, the subdivision's grantor is used. |
 | `grantee` | {f_grantee} | Grantee named in the grant. |
 | `acres` | {f_acres} | Acreage. Where a patent was issued, this is the patented acreage; otherwise it is the acreage of record in the claim summary. |
 | `leagues` | {f_leagues} | Grant size in square leagues (sitios) where the grant states it. |
-| `county` | {f_county} | Modern California county the grant falls in ({counties} counties represented). |
-| `land_case` | {f_land_case} | U.S. land case docket number, prefixed `ND` (Northern District) or `SD` (Southern District). |
+| `county` | {f_county} | Modern California county the grant falls in ({counties} counties represented){county_note}. |
+| `land_case` | {f_land_case} | U.S. land case docket number, `ND nnn` (Northern District) or `SD nnn` (Southern District); {dotted} rows taken from another index write it `N.D. nn` / `S.D. nn`. |
 | `outcome` | {f_outcome} | Final disposition of the land claim: `Confirmed` ({oc}), `Rejected` ({orj}), `Patented` ({op}). See the warning below. |
 | `patent_to` | {f_patent_to} | Patentee, recorded only where a source states it verbatim. |
 | `patent_date` | {f_patent_date} | Date the federal patent issued. |
@@ -213,16 +240,16 @@ here is the set that can be documented from the sources below.
 | `bancroft_scan_url` | {f_bancroft_scan_url} | The digitized land-case file at the Bancroft Library (digicoll.lib.berkeley.edu). |
 | `portal_url` | {f_portal_url} | The grant's page on the portal (mapped grants only). |
 | `mapped` | {f_mapped} | `yes` ({mapped_yes}) if the grant has a boundary on the portal map, `no` ({mapped_no}) if not. |
-| `grantor_office` | {f_grantor_office} | New in v1.1.0. The office under which the person in `governor` made the grant, where the case file was checked: `acting governor`, `prefect`, `alcalde`, or `governor`. An empty value is not a claim that the office was checked: it is the register's standing assumption that the grant was gubernatorial. |
+| `grantor_office` | {f_grantor_office} | New in v1.1.0. The office under which the person in `governor` made the grant, where it has been checked (against the case file for 14 grants; from Bowman's index notes and Bancroft's account of the officers' terms for the others): `acting governor`, `prefect`, `alcalde`, `military commandant`, or `governor`. An empty value is not a claim that the office was checked: it is the register's standing assumption that the grant was gubernatorial. |
 | `grantor_office_verbatim` | {f_grantor_office_verbatim} | New in v1.1.0. The office as the case file states it, in the original language where the source is Spanish. |
 | `docket_relation` | {f_docket_relation} | New in v1.1.0. The row's relation to its land case docket: `sole` ({rel_sole}), the only row on its docket; `primary` ({rel_primary}), the first row of a docket shared with other rows; `share_of_grant` ({rel_share}), a distinct claimant's share of one grant, whose acreage repeats the grant's total; `alternate_dating` ({rel_alt}), the same claim entered twice under different dates; `duplicate` ({rel_dup}), the same claim entered twice; `unresolved` ({rel_unres}), shares a docket but cannot be classed from the register's own values. Only `duplicate` is decided mechanically (the rows are identical apart from `id`, or the case files show one claim under two numbers); the other classes are inferred from the register's values and have not been confirmed against the case files. |
 
 ## Sources
 
-- **Bancroft Library land case files** (digicoll.lib.berkeley.edu), whose catalogue records quote Bowman's index. The authority for outcomes. Bowman's patent figures were checked against the two government tables below, which corrected 22 of his patent acreages and 15 of his patent dates.
+- **Bancroft Library land case files** (digicoll.lib.berkeley.edu), whose catalogue records quote Bowman's index. The authority for outcomes. Bowman's patent figures were checked against the two government tables below and corrected wherever both tables agreed against him.
 - **General Land Office, *Annual Report of the Commissioner* for 1881, table H H** (list of private land claims in California), and **State Surveyor-General, *Corrected Report of Spanish and Mexican Grants in California* (1886)**, read from the page images, for patent acreage, patent dates and map numbers.
 - **Bancroft Library land case maps** (the survey plats filed in the land cases), where the tables and the patent disagree.
-- **Online Archive of California finding aid** for the land case collection (EAD XML, 857 cases), for scan URLs and GLO map numbers (13 of which were corrected in v1.1.0 against the two government tables).
+- **Online Archive of California finding aid** for the land case collection (EAD XML, 857 cases), for scan URLs and GLO map numbers ({glo_corrected} of which were corrected, and {glo_filled} filled, in v1.1.0 against the two government tables and Bowman's notes).
 - **Cris Perez, *Grants of Land in California Made by Spanish or Mexican Authorities* (California State Lands Commission, 1982)**, for patentee and date. OCR'd, therefore treated as unreliable for names on its own.
 - **Ogden Hoffman, *Reports of Land Cases Determined in the United States District Court for the Northern District of California* (1862)**, whose appendix tabulates the claims keyed to the Jimeno (1 to 433) and Hartnell (434 to 579) indexes. Land Commission stage only: it cannot see post-1862 patents.
 - **The "California Land Grants" ArcGIS project**, whose case summaries supplied grant, governor, date, and acreage fields.

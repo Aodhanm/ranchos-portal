@@ -54,36 +54,42 @@ def main(dep_dir, write):
     color = {l["id"]: l["color"] for l in D["legend"]}
     V0 = {r["id"]: r for r in json.load(open(Path(dep_dir) / "ranchos-register.json", encoding="utf-8"))["records"]}
     V1 = {r["id"]: r for r in json.load(open(REPO / "audit/v1.1-candidate/ranchos-register.json", encoding="utf-8"))["records"]}
+    # 2026-12-23: the previous committed candidate is also a known starting point. A field the
+    # portal took from an earlier candidate, and which a later correction changed back or
+    # onward, must follow it (otherwise a withdrawn correction would stay on the site).
+    import subprocess
+    PREV = {r["id"]: r for r in json.loads(subprocess.check_output(
+        ["git", "show", "HEAD:audit/v1.1-candidate/ranchos-register.json"], cwd=REPO))["records"]}
 
     applied, conflicts, summ_todo, url_todo = [], [], [], []
     for rid, new in V1.items():
-        r, old = P.get(rid), V0[rid]
+        r, old, prev = P.get(rid), V0[rid], PREV.get(rid, {})
         if r is None:
             continue
         summ = r.get("summary") or ""
         # ---- simple fields ----
         for f in SIMPLE:
-            if n(old.get(f)) == n(new.get(f)):
-                continue
-            if n(r.get(f)) == n(new.get(f)):
+            cur_raw = r.get(f)
+            if n(cur_raw) == n(new.get(f)):
                 continue  # already carries the v1.1 value
-            if n(r.get(f)) != n(old.get(f)):
-                conflicts.append((rid, f, n(r.get(f)), n(old.get(f)), n(new.get(f))))
+            if n(cur_raw) not in (n(old.get(f)), n(prev.get(f))):
+                conflicts.append((rid, f, n(cur_raw), n(old.get(f)), n(new.get(f))))
                 continue
             r[f] = new.get(f) if f != "acres" else new.get("acres")
-            applied.append((rid, f, n(old.get(f)), n(new.get(f))))
+            applied.append((rid, f, n(cur_raw), n(new.get(f))))
             if f == "era":
                 r["color"] = color[new["era"]]
             # summary: replace the old value only in its fixed position in the sentence,
             # and only if that phrase occurs exactly once; otherwise report it
-            o, w = n(old.get(f)), n(new.get(f))
-            if f in ("era", "leagues", "name", "county") or not o:
+            o, w = n(cur_raw), n(new.get(f))
+            if f in ("era", "leagues", "name") or not o:
                 continue
             form = {"year": ("Granted {}", "Granted {}"), "governor": ("by Gov. {}", "\x00GOV\x00"),
+                    "county": ("Present-day {} County.", "Present-day {} County."),
                     "grantee": (" to {}.", " to {}."), "land_case": ("land case {}", "land case {}"),
                     "outcome": (": {}.", ": {}."), "acres": ("{} acres", "{} acres")}[f]
             if f == "acres":
-                o = f"{old['acres']:,}"
+                o = f"{cur_raw:,}" if isinstance(cur_raw, int) else ""
                 w = f"{new['acres']:,}" if new.get("acres") is not None else ""
             phrase = form[0].format(o)
             # the other fixed forms some summaries use
@@ -107,6 +113,11 @@ def main(dep_dir, write):
             if n(new.get("grantor_office_verbatim")):
                 r["grantor_office_verbatim"] = n(new.get("grantor_office_verbatim"))
             applied.append((rid, "grantor_office", "", off))
+        # an office added without a change of name (e.g. Jimeno, acting governor): fix the title
+        if off and off.lower() != "governor" and ";" not in off and "\x00GOV\x00" not in summ:
+            ph = f"by Gov. {n(new.get('governor'))}"
+            if summ.count(ph) == 1:
+                summ = summ.replace(ph, f"by {off} {n(new.get('governor'))}")
         if "\x00GOV\x00" in summ:
             title = "Gov." if (not off or off.lower() == "governor") else off
             summ = summ.replace("\x00GOV\x00", f"by {title} {n(new.get('governor'))}")
@@ -114,12 +125,10 @@ def main(dep_dir, write):
             r["summary"] = summ
         # ---- patent ----
         for f, k in PATENT.items():
-            if n(old.get(f)) == n(new.get(f)):
-                continue
             pt = r.get("patent") or {}
             if n(pt.get(k)) == n(new.get(f)):
                 continue  # already carries the v1.1 value
-            if n(pt.get(k)) != n(old.get(f)):
+            if n(pt.get(k)) not in (n(old.get(f)), n(prev.get(f))):
                 conflicts.append((rid, f, n(pt.get(k)), n(old.get(f)), n(new.get(f))))
                 continue
             if n(new.get(f)):
@@ -131,12 +140,15 @@ def main(dep_dir, write):
             else:
                 r.pop("patent", None)
             applied.append((rid, f, n(old.get(f)), n(new.get(f))))
+        # a patent whose figures now differ from v1.0 no longer rests on its old source alone
+        pt = r.get("patent") or {}
+        if pt.get("source") and "corrected" not in pt["source"] and any(
+                n(old.get(f)) != n(new.get(f)) for f in PATENT):
+            pt["source"] = pt["source"] + "; corrected, see the errata page"
         # ---- Supreme Court citation ----
-        if n(old.get("scotus_cite")) != n(new.get("scotus_cite")):
-            have = "; ".join(c.get("cite", "") for c in (r.get("scotus") or []))
-            if n(have) == n(new.get("scotus_cite")):
-                pass  # already carries the v1.1 value
-            elif n(have) != n(old.get("scotus_cite")):
+        have = "; ".join(c.get("cite", "") for c in (r.get("scotus") or []))
+        if n(have) != n(new.get("scotus_cite")):
+            if n(have) not in (n(old.get("scotus_cite")), n(prev.get("scotus_cite"))):
                 conflicts.append((rid, "scotus_cite", have, n(old.get("scotus_cite")), n(new.get("scotus_cite"))))
             else:
                 lst = []
@@ -149,6 +161,33 @@ def main(dep_dir, write):
                 r["scotus"] = lst
                 applied.append((rid, "scotus_cite", n(old.get("scotus_cite")), n(new.get("scotus_cite"))))
 
+    # ---- hand fixes to summaries (2026-12-23), each an exact phrase, applied only if present ----
+    HAND = {
+        "rancho-laguna-seca-1": ("Granted 1823.", "Granted 1834."),
+        "rancho-san-antonio-2": ("Grantee: Antonio Peralta. 15,206 acres.", "Grantee: Luís María Peralta. 15,207 acres."),
+        "rancho-san-antonio-3": ("Grantee: Antonio Peralta. 15,206 acres.", "Grantee: Luis María Peralta. 15,207 acres."),
+        "rancho-san-bernardo-1": ("Grantee: Maria Antonio [ie. Antonia] Snook.", "Grantee: Jose Francisco Snook."),
+        "rancho-yokaya": (" Later confirmed on appeal.", ""),
+        "rancho-molinos": ("Granted 1836 by governor; acting governor Jose Figueroa; Nicolas Gutierrez to J. B. R. Cooper.",
+                           "Granted 1836 by acting governor Nicolas Gutierrez, on a grant of 1833 by Gov. Jose Figueroa, to J. B. R. Cooper."),
+        "rancho-cienegas": ("Granted 1822 or 1823 to Francisco Abila; a concession of 1823 by Jose de la Guerra y Noriega is cited.",
+                            "Granted 1822 or 1823 by military commandant Jose de la Guerra y Noriega to Francisco Abila."),
+    }
+    for rid, (a, b) in HAND.items():
+        r = P.get(rid)
+        if r and (r.get("summary") or "").count(a) == 1:
+            r["summary"] = r["summary"].replace(a, b)
+            applied.append((rid, "summary (hand)", a, b))
+    # ---- the sources page's counts follow the data ----
+    import re as _re
+    mm = _re.search(r"const\s+SOURCES_HTML\s*=\s*", s)
+    st = s.index('"', mm.end())
+    H, hj = json.JSONDecoder().raw_decode(s[st:])
+    assert st > i + j, "SOURCES_HTML must follow DATA in the file"
+    cnt = lambda f: sum(1 for v in V1.values() if n(v.get(f)))
+    H2 = _re.sub(r"\d+ carry a land-case number,\n\d+ a General Land Office (?:patent|map) number, \d+ a link to the Bancroft case scan,\nand \d+ a Supreme Court citation\.",
+                 f"{cnt('land_case')} carry a land-case number,\n{cnt('glo_patent_no')} a General Land Office map number, {cnt('bancroft_scan_url')} a link to the Bancroft case scan,\nand {cnt('scotus_cite')} a Supreme Court citation.", H)
+    H2 = H2.replace("Version 1.0.0, 2026. ", "2026. ")
     print(f"applied {len(applied)} field changes on {len({a[0] for a in applied})} records")
     print(f"conflicts (DATA no longer holds the v1.0 value; left alone): {len(conflicts)}")
     for c in conflicts:
@@ -158,7 +197,7 @@ def main(dep_dir, write):
         print("   ", t)
     print(f"citations without a Library of Congress link: {url_todo}")
     if write:
-        out = s[:i] + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + s[i + j:]
+        out = s[:i] + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + s[i + j:st] + json.dumps(H2, ensure_ascii=False) + s[st + hj:]
         hs.check_not_frozen()
         hs.safe_write(JS, out, verify=lambda p: p.read_text(encoding="utf-8") == out)
         print("wrote", JS)

@@ -65,7 +65,7 @@ Each ruling rests on the Bancroft Library's catalogue record for the land-case f
    - The whole grant was 16 leagues, not 30,848 acres.
 5. **San Joaquín ND 003** is the same claim as SD 178 (Cruz Cervantes; the case was remanded from the Northern to the Southern District; Bancroft record: "3 ND, 178 SD, GLO 232").
    - Marked as a duplicate row to merge in v1.1; grantee and leagues corrected.
-   - ⚠ Its map polygon (1,167 acres, Orange County) is not Cervantes's land; the area matches the Potreros de San Juan Capistrano (1,167.74). Held.
+   - ⚠ Its map polygon (1,167 acres, Orange County) is not Cervantes's land. Held. (Correction 2026-12-23: the claim that it matches the Potreros de San Juan Capistrano is wrong. An independent check found the shape abuts SD 185's San Joaquín at Newport Bay and does not overlap the three Potreros polygons, about 45 km away; the 1,167 figure is a coincidence of area.)
 6. **Santa Ana del Chino.** SD 182 is the main grant (22,234.20, map 477), not the addition: renamed, map number corrected. The addition (SD 335, row u-4) gets its patent (13,366.16, Apr. 29, 1869).
 7. **Polygons swapped between pairs.** Each shape's area matches the partner's patent within 3% and lies in the partner's county:
    - San Francisquito (SD 247 Monterey ↔ ND 206 Santa Clara);
@@ -116,7 +116,7 @@ All 610 Bancroft catalogue records the register links to were fetched and compar
 - San Miguelito (Gonzales, SD 018): blank → 335 (1886; 1881 prints 35, read as a dropped digit)
 - San Antonio, A. M. Peralta's part (two ND 098 rows): 130 → 129
 
-Left as they are: La Habra (462: Bowman and 1886; 1881 prints 452), San Antonio (Ygnacio Peralta) 130, and Sausal 264 (the 1881 table's 129 and 284 are slips). Boca de la Cañada del Pinole 125, Ausaymas y San Felipe 233 and Los Putos 88 are right; Bowman's notes (225, 223, 68) are the slips. San Gabriel 452 is the two Sexton tracts, listed jointly in 1881 (1886 prints "452 } 418" without saying which is which).
+Left as they are: La Habra (462: Bowman and 1886; 1881 prints 452), San Antonio (Ygnacio Peralta) 130, and Sausal 264. (Correction 2026-12-23: the 1881 page prints 130 for Ygnacio Peralta's part; the 129 was a slip in my transcription, now fixed in the TSV. Sausal's 284 is the table's.) Boca de la Cañada del Pinole 125, Ausaymas y San Felipe 233 and Los Putos 88 are right; Bowman's notes (225, 223, 68) are the slips. San Gabriel 452 is the two Sexton tracts, listed jointly in 1881 (1886 prints "452 } 418" without saying which is which).
 
 **How to catch it:** within each catalogue record, compare the associated-numbers line with Bowman's note; where they differ, the tables decide. Also flag any map number that two different grants share.
 
@@ -127,5 +127,16 @@ The grant pages, the register table and the map read `DATA` in ranchos-data.js, 
 - **Escape codes in 8 patentee names**, shown raw on the pages.
 - **Counties left behind by the 2026-12-21 polygon swap** (4 errata). The swap had moved the polygons and the county sentence but not the `county` field, and the grant pages had not been rebuilt since, so they still showed the old county.
 - **Open, not fixed:** compared with the Bancroft catalogue titles, about 35 u-rows carry the county of the time (Monterey for San Benito, Los Angeles for Orange) although the field promises the modern county; about six single-county rows disagree (e.g. San Pedro ND 82 Marin vs the catalogue's San Mateo; Los Cerritos SD 17 Orange vs Los Angeles); 143 rows are blank where the catalogue names a county. Suisun's citation "17 How. 524" has no case beginning on that page in the Library of Congress set.
+
+## 2026-12-23 (second pass): an independent check, and what it corrected
+Three read-only agents checked the commits of 2026-12-21 to 12-23 (record: vault `independent-review-2026-12-23.md`). Corrected here (errata 325 → 528):
+- **My own errata wrong:** San Miguelito map numbers were backwards (309 is Gonzales's grant in Monterey, 335 Ávila's in San Luis Obispo, as v1.0 had); Ciénegas's grantor is named (José de la Guerra y Noriega, comandante: Bowman and Hoffman); text errors in the Tularcitos, Lompoc, split-patentee and San Diego entries.
+- **Missed by the 12-21 comparison:** 5 patent dates where both tables agree against the register (Niguel, Arroyo Seco (Pico), Lomas de la Purificación, Río de los Americanos, Sobrante de San Jacinto), all re-read on the 1886 images.
+- **Map numbers:** 6 blanks filled (Tucho 258, Médanos 111, Santa Cruz Island 404, Potrero de Santa Clara 178, Guadalasca 406, Cañada Verde 170); u-101 carried Río de Santa Clara's 403 (the catalogue read Bowman's index entry 403 as a GLO number).
+- **Rows:** SD 125 renamed Aguaje del Centinela (every value was Centinela's); La Laguna's own patent filled (Bishop J. S. Alemany, Feb. 4, 1859, 4,157.02, map 332: 1881 p. 538 and 1886 p. 8); Los Angeles city lands patentee; Vergeles grantor (Castro, 1835); Pulgas grantee (José Estrada for the children of Luis Argüello, who died in 1830); u-2 grantor (Manuel Castro, prefect); Posolmi spelling; Suisun citation (17 How. 525).
+- **Counties:** 182 corrected or filled where the Bancroft catalogue title and the Census county of the grant's map point agree (or, for unmapped rows, from the catalogue; for 10 rows with no catalogue county, from the map point). Held: 3 multi-county u-rows, Mesa de Ojo de Agua, San Luis Gonzaga (polygon may be misplaced), San Joaquín ND 003 (its polygon is held, so a county label would contradict the map).
+- **Granting offices:** 27 more (13 Jimeno, 9 Castro of Sept.-Dec. 1835: acting governor; Castro prefect 1839, commandant 1846; Manuel Castro prefect 1846; de la Guerra comandante).
+- **docket_relation:** the docket parser read "N.D. 23" as no docket; fixed (sole 643 → 588).
+- **Still open, for a ruling:** the era vocabulary (Argüello 1822-25, Victoria 1831); Santa Gertrudes 1846; ND 003 polygon; u-49; u-52/u-126 citations; the maps site's rancho layer (still v1.0).
 
 **Gate fix (2026-12-21):** `acreage_gate.py` used to treat a row as disclosed if it had *any* erratum, so a grantee correction could hide an acreage flag. It now counts only errata on acreage, leagues, patent, name or duplicate fields, plus the accepted list.
