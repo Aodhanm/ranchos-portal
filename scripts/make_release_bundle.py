@@ -55,7 +55,7 @@ def main(dep_dir, out_dir, date):
              "adjudication outcome": "outcome", "acres": "acres", "patent acres": "patent_acres",
              "patent date": "patent_date", "name": "name", "leagues": "leagues",
              "glo patent no": "glo_patent_no", "era": "era", "land case": "land_case"}
-    LABEL["county"] = "county"; LABEL["supreme court citation"] = "scotus_cite"
+    LABEL["county"] = "county"; LABEL["supreme court citation"] = "scotus_cite"; LABEL["mapped"] = "mapped"
     for e in errata:  # the disclosed record; combined with the builder's own evidence
         fl = e["field"].lower()
         if fl == "patent" and e["source"].startswith("Encoding fault"):
@@ -66,7 +66,8 @@ def main(dep_dir, out_dir, date):
             targets = [f for f, a, b in zip(["patent_to", "patent_date", "patent_acres"],
                                             wp + [""] * 3, np_) if a != b] if len(np_) == 3 else []
         else:
-            targets = (["acres", "patent_acres"] if fl == "acres, patent acres"
+            targets = (["mapped", "portal_url"] if fl == "mapped"  # an unmapped row loses its portal page
+                       else ["acres", "patent_acres"] if fl == "acres, patent acres"
                        else [LABEL[fl]] if fl in LABEL else [])
         for t in targets:
             prior = ev.get((e["id"], t), "")
@@ -193,6 +194,10 @@ row was added or removed. By field: {fields_line}.
 - **Supreme Court citations:** {added_scotus} added from Hoffman (1862), two of whose page
   numbers were corrected against the official reports; {fixed_scotus} existing citation corrected
   (Suisun: 17 How. 525, not 524).
+- **Two era classes added:** `arguello` (Solá and Argüello, Mexican period, 1822-1825)
+  and `victoria` (1831), which v1.0.0 lacked; the grants of those years were relabelled.
+- **One map shape removed:** the duplicate row for land case ND 003 carried a boundary
+  that was not its land; it is now `mapped` = `no`.
 - **Other fixes:** eras brought into line with corrected years and granting
   officers; {county_changes} counties corrected or filled from the Bancroft catalogue
   titles and the grants' mapped locations; patentee names that had been split across
@@ -224,7 +229,7 @@ here is the set that can be documented from the sources below.
 | `id` | {f_id} | Stable slug, also the portal page key (`/r/<id>.html`). |
 | `name` | {f_name} | Rancho name as carried in the land-case record. |
 | `year` | {f_year} | Year of the definitive grant. |
-| `era` | {f_era} | Granting regime: `spanish`, `echeandia`, `figueroa`, `interim` (Gutierrez, Chico, Castro 1835-36), `alvarado`, `micheltorena`, `pico`, plus the institutional classes `mission`, `pueblo`, `presidio`, and `unattributed` where the granting governor is not yet confirmed. It labels the administration in which the grant was made, not the individual who signed. |
+| `era` | {f_era} | Granting regime: `spanish`, `arguello` (Solá and Argüello, Mexican period, 1822-1825), `echeandia`, `victoria` (1831), `figueroa`, `interim` (Gutierrez, Chico, Castro 1835-36), `alvarado`, `micheltorena`, `pico`, plus the institutional classes `mission`, `pueblo`, `presidio`, and `unattributed` where the granting governor is not yet confirmed. It labels the administration in which the grant was made, not the individual who signed. |
 | `governor` | {f_governor} | The person who made the definitive grant, normally the governor. v1.0.0 recorded the sitting governor even where someone else made the grant; in v1.1.0 the {f_grantor_office} grants whose granting officer has been checked name the actual grantor (14 against the case file; the others from Bowman's index notes and Bancroft's account of the officers' terms), and `grantor_office` gives the office. Where an original concession was later subdivided, the subdivision's grantor is used. |
 | `grantee` | {f_grantee} | Grantee named in the grant. |
 | `acres` | {f_acres} | Acreage. Where a patent was issued, this is the patented acreage; otherwise it is the acreage of record in the claim summary. |

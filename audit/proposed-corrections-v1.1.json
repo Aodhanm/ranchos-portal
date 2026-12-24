@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 528,
+ "count": 554,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -1563,18 +1563,6 @@
    "to_note": "Maria Clara Ortega (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
   },
   {
-   "id": "rancho-santa-gertrudes",
-   "field": "governor",
-   "from": "Figueroa",
-   "to_note": "Pío Pico (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
-  },
-  {
-   "id": "rancho-santa-gertrudes",
-   "field": "year",
-   "from": "1834",
-   "to_note": "1846 (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
-  },
-  {
    "id": "rancho-santa-margarita",
    "field": "governor",
    "from": "Alvarado",
@@ -1827,12 +1815,6 @@
    "to_note": "micheltorena (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
   },
   {
-   "id": "rancho-santa-gertrudes",
-   "field": "era",
-   "from": "figueroa",
-   "to_note": "pico (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
-  },
-  {
    "id": "rancho-cienegas",
    "field": "governor",
    "from": "Micheltorena",
@@ -1842,7 +1824,7 @@
    "id": "rancho-cienegas",
    "field": "era",
    "from": "micheltorena",
-   "to_note": "unattributed (2026-12-23; follows from this row's corrected year/grantor). Added 2026-12-23."
+   "to_note": "arguello (2026-12-24)"
   },
   {
    "id": "rancho-san-ysidro",
@@ -3169,6 +3151,180 @@
    "field": "county",
    "from": "",
    "to_note": "San Diego (2026-12-23). Added 2026-12-23."
+  },
+  {
+   "id": "rancho-penasquitos",
+   "field": "era",
+   "from": "interim",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-llano-buena-vista",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-conejo",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-buena-vista-1",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "u-3",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "u-29",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "u-33",
+   "field": "era",
+   "from": "echeandia",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "u-34",
+   "field": "era",
+   "from": "echeandia",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "u-111",
+   "field": "era",
+   "from": "spanish",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-jamul",
+   "field": "era",
+   "from": "interim",
+   "to_note": "victoria (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-vergeles",
+   "field": "era",
+   "from": "interim",
+   "to_note": "figueroa (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-canada-carpenteria",
+   "field": "era",
+   "from": "interim",
+   "to_note": "figueroa (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-punta-pinos",
+   "field": "era",
+   "from": "micheltorena",
+   "to_note": "figueroa (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "field": "mapped",
+   "from": "yes",
+   "to_note": "no (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "field": "grantee",
+   "from": "Tomás Sanchez Colima",
+   "to_note": "Josefa Cota de Nieto (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "u-50",
+   "field": "era",
+   "from": "echeandia",
+   "to_note": "victoria (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-bolsa-nueva-moro-cojo",
+   "field": "era",
+   "from": "echeandia",
+   "to_note": "arguello (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "u-33",
+   "field": "granting governor",
+   "from": "L. A. Arguello",
+   "to_note": "P. V. de Sola (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-buena-vista-1",
+   "field": "granting governor",
+   "from": "a Spanish governor",
+   "to_note": "Pablo Vicente de Solá (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "field": "granting governor",
+   "from": "a Spanish governor",
+   "to_note": "Pablo Vicente de Solá (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-conejo",
+   "field": "granting governor",
+   "from": "a Spanish governor",
+   "to_note": "Pablo Vicente de Solá (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "field": "granting governor",
+   "from": "the interim government",
+   "to_note": "Jose Castro (acting governor) (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "field": "era",
+   "from": "interim",
+   "to_note": "figueroa (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-buri-buri",
+   "field": "granting governor",
+   "from": "the interim government",
+   "to_note": "Jose Castro (acting governor) (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-buri-buri",
+   "field": "era",
+   "from": "interim",
+   "to_note": "figueroa (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-buri-buri",
+   "field": "grantee",
+   "from": "José de la Cruz Sánchez",
+   "to_note": "José Antonio Sánchez (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-buena-vista-1",
+   "field": "grantee",
+   "from": "Mariano Malarin, attorney for José S. Estrada",
+   "to_note": "Jose Santiago Estrada and Jose Mariano Estrada (2026-12-24). Added 2026-12-24."
   }
  ]
 }

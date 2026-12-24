@@ -11,7 +11,7 @@
  },
  "era_rule": "The register's era column labels the ADMINISTRATION in which the grant was made, not the individual who signed. So the ten Jimeno rows keep era 'alvarado', because Jimeno held the executive ad interim inside Alvarado's governorship, and rancho-brea keeps era 'echeandia' although an alcalde made the grant. era moves only when the corrected year moves the grant into a different administration, which happens twice here.",
  "method": "Each of the 17 deferred office corrections was given to an independent verifier with the case-file quotations and the full local text of Bancroft's History of California, and instructed to try to REFUTE the correction. None was refuted. Every one was then cross-checked a third time against Hoffman's printed appendix, which is an independent source the verifiers did not have. 14 are applied here; 3 are held back because the sources disagree with each other or the row is compound.",
- "applied": 41,
+ "applied": 43,
  "deferred": 2,
  "records": [
   {
@@ -470,6 +470,28 @@
    "also_changes_why": "",
    "bancroft_supports": null,
    "confidence": "medium: Bowman and Hoffman agree on the grantor; the Board and they differ on the 1843 grant (2026-12-23)"
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/264231): \"Granted by Castro Sept. 26, 1835, to José A. Galindo\"; Hoffman (1862), claim 102: \"granted September 27th, 1835, by José Castro to Jose Antonio Galindo\". José Castro made the grant as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 August 1835); Figueroa remained governor until his death on 29 September 1835.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-24)"
+  },
+  {
+   "id": "rancho-buri-buri",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/265461): \"(2) by Castro Sept. 18, 1835, to Jose Antonio Sanchez\"; Hoffman (1862), claim 97: \"granted September 18th, 1835, by José Castro to Jose Sanchez\". José Castro made the grant as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 August 1835); Figueroa remained governor until his death on 29 September 1835.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-24)"
   }
  ],
  "still_deferred": [

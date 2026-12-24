@@ -43,13 +43,6 @@
    "evidence": "Granting governor is Juan B. Alvarado (with Juan Bandini as secretary), not Figueroa. Alvarado authenticated his own signature on the 1838 expediente (pdf p20, transcript p14-15); J.J. Warner (pdf p27-28, transcript p21-"
   },
   {
-   "id": "rancho-santa-gertrudes",
-   "field": "governor",
-   "from": "Figueroa",
-   "to": "Pío Pico",
-   "evidence": "Grantor is Pío Pico, not Figueroa. Stamped PAGE 11 (image 15) and stamped PAGE 18 (image 21): 'Pio Pico Gobernador Constitucional del Departamento de las Californias'; countersigned 'José Mathias Moreno, Srio. Int.o'. Fi"
-  },
-  {
    "id": "rancho-santa-paula-saticoy",
    "field": "governor",
    "from": "Micheltorena",
@@ -1016,13 +1009,6 @@
    "evidence": "The title is dated 1834, not 1835. Titulo, transcript p31 (PDF p37): 'Dado en Monterrey a primero de Agosto de mil ocho cientos treinta y cuatro' (1 August 1834). Its recitals, transcript p29 (PDF p35): 'de conformidad c"
   },
   {
-   "id": "rancho-santa-gertrudes",
-   "field": "year",
-   "from": "1834",
-   "to": "1846",
-   "evidence": "The ONLY Mexican concession decree in this file is dated 1846, not 1834. Stamped PAGE 11 (image 15): 'Angeles Junio 9. de 1846. Vista la peticion con que da principio este Espediente ... declaro al ciudadano Tomas Sanche"
-  },
-  {
    "id": "rancho-santa-paula-saticoy",
    "field": "year",
    "from": "1843",
@@ -1392,6 +1378,20 @@
    "from": "Micheltorena",
    "to": "Jose de la Guerra y Noriega (military commandant)",
    "evidence": "Bowman (digicoll.lib.berkeley.edu/record/268975): \"Granted (1) by Guerra y Noriega, comandante, 1822 or 1823, and (2) by Micheltorena, 1843, to Francisco Abila\"; Hoffman (1862), claim 172: \"granted in 1823, by José de la"
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "field": "governor+grantor_office",
+   "from": "the interim government",
+   "to": "Jose Castro (acting governor)",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/264231): \"Granted by Castro Sept. 26, 1835, to José A. Galindo\"; Hoffman (1862), claim 102: \"granted September 27th, 1835, by José Castro to Jose Antonio Galindo\". José Castro mad"
+  },
+  {
+   "id": "rancho-buri-buri",
+   "field": "governor+grantor_office",
+   "from": "the interim government",
+   "to": "Jose Castro (acting governor)",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/265461): \"(2) by Castro Sept. 18, 1835, to Jose Antonio Sanchez\"; Hoffman (1862), claim 97: \"granted September 18th, 1835, by José Castro to Jose Sanchez\". José Castro made the gr"
   },
   {
    "id": "rancho-nicasio-2",
@@ -2528,6 +2528,13 @@
    "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands … City of San Diego … Patented April 10, 1874 … 47,323.08\"; Corrected Report of Spanis"
   },
   {
+   "id": "rancho-fernandez",
+   "field": "grantee",
+   "from": "Maximo Zenon Fernandez and Dionisio Zenon Fernandez only",
+   "to": "Maximo Zenon Fernandez and Dionisio Zenon Fernandez",
+   "evidence": "errata 2026-12-21: Bancroft land case file ND 377: Grant (Doc. B, stamped p16) names only 'Maximo y Dionisio Zenon Hernandez [Fernandez]'; index p39: 'grant by Governor Pico to Maximo & D.Z. Fernandez'. Josiah Belden and"
+  },
+  {
    "id": "rancho-san-gabriel",
    "field": "glo_patent_no",
    "from": "453",
@@ -2661,17 +2668,10 @@
    "evidence": "errata 2026-12-23: Follows from this row's corrected grant year (erratum of 2026-09-02): the grant was made in 1843 by Micheltorena, and `era` labels the administration in which a grant was made. The register's legend da"
   },
   {
-   "id": "rancho-santa-gertrudes",
-   "field": "era",
-   "from": "figueroa",
-   "to": "pico",
-   "evidence": "errata 2026-12-23: Follows from this row's corrected grant year and granting officer (errata of 2026-12-21): the grant was made in 1846 by Pío Pico, and `era` labels the administration in which a grant was made. The regi"
-  },
-  {
    "id": "rancho-cienegas",
    "field": "era",
    "from": "micheltorena",
-   "to": "unattributed",
+   "to": "arguello",
    "evidence": "errata 2026-12-23: The grant the register records was made in 1822 or 1823 by José de la Guerra y Noriega, comandante (Bowman; Hoffman claim 172), not by Micheltorena in 1843 (the Board found no formal action on that app"
   },
   {
@@ -4248,6 +4248,195 @@
    "from": "",
    "to": "San Diego",
    "evidence": "errata 2026-12-23: The grant's mapped point (33.0567, -117.0749) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county "
+  },
+  {
+   "id": "rancho-penasquitos",
+   "field": "era",
+   "from": "interim",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1823 by Luis "
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "field": "era",
+   "from": "spanish",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1824 by Luis "
+  },
+  {
+   "id": "rancho-llano-buena-vista",
+   "field": "era",
+   "from": "spanish",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1823 by Luis "
+  },
+  {
+   "id": "rancho-conejo",
+   "field": "era",
+   "from": "spanish",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by Pablo"
+  },
+  {
+   "id": "rancho-buena-vista-1",
+   "field": "era",
+   "from": "spanish",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by Pablo"
+  },
+  {
+   "id": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "field": "era",
+   "from": "spanish",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by Pablo"
+  },
+  {
+   "id": "u-3",
+   "field": "era",
+   "from": "spanish",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by P. V."
+  },
+  {
+   "id": "u-29",
+   "field": "era",
+   "from": "spanish",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by P. V."
+  },
+  {
+   "id": "u-33",
+   "field": "era",
+   "from": "echeandia",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by Pablo"
+  },
+  {
+   "id": "u-34",
+   "field": "era",
+   "from": "echeandia",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1823 by Luis "
+  },
+  {
+   "id": "u-111",
+   "field": "era",
+   "from": "spanish",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by P. V."
+  },
+  {
+   "id": "rancho-jamul",
+   "field": "era",
+   "from": "interim",
+   "to": "victoria",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'victoria' (Victoria, 1831). This grant was made in 1831 by Victoria; 'interim' (Gutiérrez, Chico and Castro, 1835–1836) did not fit it."
+  },
+  {
+   "id": "rancho-vergeles",
+   "field": "era",
+   "from": "interim",
+   "to": "figueroa",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24: the grant of 4 September 1835 was made by José Castro as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 Augus"
+  },
+  {
+   "id": "rancho-canada-carpenteria",
+   "field": "era",
+   "from": "interim",
+   "to": "figueroa",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24: the grant of 25 September 1835 was made by José Castro as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 Augu"
+  },
+  {
+   "id": "rancho-punta-pinos",
+   "field": "era",
+   "from": "micheltorena",
+   "to": "figueroa",
+   "evidence": "errata 2026-12-24: The row's year, 1833, is Figueroa's grant (its granting-officer field lists Figueroa first, then Micheltorena's later grant); the era follows the year's administration (Figueroa, 1833–1835), not 'miche"
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "field": "mapped",
+   "from": "yes",
+   "to": "no",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24: the row's map shape (1,167 acres at Newport Bay, abutting SD 185's San Joaquín) is not this claim's land; the row is the same claim as SD 178 (erratum of 2026-12-21), whi"
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "field": "grantee",
+   "from": "Tomás Sanchez Colima",
+   "to": "Josefa Cota de Nieto",
+   "evidence": "errata 2026-12-24: Bancroft land case file SD 272 (digicoll.lib.berkeley.edu/record/267613), Board decree of 12 Dec. 1854, stamped p. 107: \"The land of which confirmation is hereby made ... is a part of the Rancho called"
+  },
+  {
+   "id": "u-50",
+   "field": "era",
+   "from": "echeandia",
+   "to": "victoria",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'victoria' (Victoria, 1831). Bowman (digicoll.lib.berkeley.edu/record/268935): \"Granted by Victoria June 25, 1831, provisionally, to Juan Ballesteros\"; 'echea"
+  },
+  {
+   "id": "rancho-bolsa-nueva-moro-cojo",
+   "field": "era",
+   "from": "echeandia",
+   "to": "arguello",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825). The row's year, 1825, is the grant of 14 February 1825 to Simeón Castro (Moro Cojo). Bowman (digico"
+  },
+  {
+   "id": "u-33",
+   "field": "governor",
+   "from": "L. A. Arguello",
+   "to": "P. V. de Sola",
+   "evidence": "errata 2026-12-24: Bowman (digicoll.lib.berkeley.edu/record/267548): \"Granted by Sola May 28, 1822, to Jose Santiago (son) and Jose Mariano Estrada (father)\". Argüello did not become governor until November 1822. The reg"
+  },
+  {
+   "id": "rancho-buena-vista-1",
+   "field": "governor",
+   "from": "a Spanish governor",
+   "to": "Pablo Vicente de Solá",
+   "evidence": "errata 2026-12-24: Bowman (digicoll.lib.berkeley.edu/record/267548): \"Granted by Sola May 28, 1822, to Jose Santiago (son) and Jose Mariano Estrada (father)\". The register had 'a Spanish governor'. Solá, the last Spanish"
+  },
+  {
+   "id": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "field": "governor",
+   "from": "a Spanish governor",
+   "to": "Pablo Vicente de Solá",
+   "evidence": "errata 2026-12-24: Bowman (digicoll.lib.berkeley.edu/record/266048): \"Granted by Sola June 22, 1822, to Jose Joaquin de la Torre\". The register had 'a Spanish governor'. Solá, the last Spanish governor, continued in offi"
+  },
+  {
+   "id": "rancho-conejo",
+   "field": "governor",
+   "from": "a Spanish governor",
+   "to": "Pablo Vicente de Solá",
+   "evidence": "errata 2026-12-24: Bancroft land case file SD 107, petition (transcript p. 5): \"That on the 10th day of October A.D. 1822, Pablo Vicente de Sola, Governor of California\" granted the land (see the grant-year entry); Hoffm"
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "field": "era",
+   "from": "interim",
+   "to": "figueroa",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 on Vergeles and Carpintería applies here too: this grant of 26 September 1835 was made in Figueroa's administration, before his death, so 'figueroa', not 'interim'. Bowman"
+  },
+  {
+   "id": "rancho-buri-buri",
+   "field": "era",
+   "from": "interim",
+   "to": "figueroa",
+   "evidence": "errata 2026-12-24: Aodhan's ruling of 2026-12-24 on Vergeles and Carpintería applies here too: this grant of 18 September 1835 was made in Figueroa's administration, before his death, so 'figueroa', not 'interim'. Bowman"
+  },
+  {
+   "id": "rancho-buri-buri",
+   "field": "grantee",
+   "from": "José de la Cruz Sánchez",
+   "to": "José Antonio Sánchez",
+   "evidence": "errata 2026-12-24: Bowman (digicoll.lib.berkeley.edu/record/265461): \"(2) by Castro Sept. 18, 1835, to Jose Antonio Sanchez\"; Hoffman (1862), claim 97: \"José de la Cruz Sanchez et al., claimant for Buri-Buri ... granted "
+  },
+  {
+   "id": "rancho-buena-vista-1",
+   "field": "grantee",
+   "from": "Mariano Malarin, attorney for José S. Estrada",
+   "to": "Jose Santiago Estrada and Jose Mariano Estrada",
+   "evidence": "errata 2026-12-24: Bowman (digicoll.lib.berkeley.edu/record/267548): \"Granted by Sola May 28, 1822, to Jose Santiago (son) and Jose Mariano Estrada (father) ... Claim filed by Mariano Malarin, attorney for Jose S. Estrad"
   }
  ],
  "deferred_for_a_human": [
@@ -4418,12 +4607,12 @@
   }
  ],
  "tally": {
-  "errata: applied": 408,
+  "errata: applied": 435,
   "applied": 197,
-  "errata: already so": 177,
-  "grantor office recorded": 41,
+  "errata: already so": 176,
+  "grantor office recorded": 43,
   "scotus citation added": 27,
-  "errata: overrides an earlier staged value": 21,
+  "errata: overrides an earlier staged value": 22,
   "deferred: correction is prose, not a value": 15,
   "dependent field change": 4,
   "scotus citation added, page corrected against the reports": 2,

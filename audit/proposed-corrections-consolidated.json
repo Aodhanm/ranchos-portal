@@ -216,16 +216,6 @@
    "in_errata": true
   },
   {
-   "id": "rancho-santa-gertrudes",
-   "field": "governor",
-   "register_value": "Figueroa",
-   "correction": "Pío Pico per stamped PAGE 11 (image 15) and stamped PAGE 18 (image 21): 'Pio Pico Gobernador Constitucional del Departamento de las Californias'",
-   "evidence": "Grantor is Pío Pico, not Figueroa. Stamped PAGE 11 (image 15) and stamped PAGE 18 (image 21): 'Pio Pico Gobernador Constitucional del Departamento de las Californias'; countersigned 'José Mathias Moreno, Srio. Int.o'. Figueroa's name does not appear anywhere in the pages read. The claimant's own petition, stamped PAGE 4 (image 7), attributes the underlying Santa Gertrudes rancho only to 'a grant duly made to her said husband Antonio Maria Nieto by one of the Governors of California' - it names neither a year nor a governor.",
-   "audit_source": "chunk20.json",
-   "in_v11_staged": false,
-   "in_errata": false
-  },
-  {
    "id": "rancho-santa-margarita",
    "field": "governor",
    "register_value": "Alvarado",
@@ -1776,16 +1766,6 @@
    "in_errata": false
   },
   {
-   "id": "rancho-santa-gertrudes",
-   "field": "year",
-   "register_value": "1834",
-   "correction": "1846 per the concession decree, stamped PAGE 11 (image 15): 'Angeles Junio 9. de 1846'; title stamped PAGE 18 (image 21) 'á nueve de Junio de mil ochocientos cuarenta y seis'",
-   "evidence": "The ONLY Mexican concession decree in this file is dated 1846, not 1834. Stamped PAGE 11 (image 15): 'Angeles Junio 9. de 1846. Vista la peticion con que da principio este Espediente ... declaro al ciudadano Tomas Sanchez dueño en propiedad del terreno que resulta baldio entre los linderos que espresa el diseño ... Pio Pico Gobernador Constitucional de las Californias asi lo mando decretó y firmó.' The title itself, stamped PAGE 18 (image 21), closes: 'Dado en la Ciudad de los Angeles en este papel comun por falta del sellado á nueve de Junio de mil ochocientos cuarenta y seis. Pio Pico. José Mathias Moreno, Srio. Int.o' No 1834 document of any kind appears in the file.",
-   "audit_source": "chunk20.json",
-   "in_v11_staged": false,
-   "in_errata": false
-  },
-  {
    "id": "rancho-santa-paula-saticoy",
    "field": "year",
    "register_value": "1843",
@@ -1844,6 +1824,32 @@
    "audit_source": "blind-100",
    "in_v11_staged": true,
    "in_errata": true
+  }
+ ],
+ "withdrawn": [
+  {
+   "id": "rancho-santa-gertrudes",
+   "field": "governor",
+   "register_value": "Figueroa",
+   "correction": "Pío Pico per stamped PAGE 11 (image 15) and stamped PAGE 18 (image 21): 'Pio Pico Gobernador Constitucional del Departamento de las Californias'",
+   "evidence": "Grantor is Pío Pico, not Figueroa. Stamped PAGE 11 (image 15) and stamped PAGE 18 (image 21): 'Pio Pico Gobernador Constitucional del Departamento de las Californias'; countersigned 'José Mathias Moreno, Srio. Int.o'. Figueroa's name does not appear anywhere in the pages read. The claimant's own petition, stamped PAGE 4 (image 7), attributes the underlying Santa Gertrudes rancho only to 'a grant duly made to her said husband Antonio Maria Nieto by one of the Governors of California' - it names neither a year nor a governor.",
+   "audit_source": "chunk20.json",
+   "in_v11_staged": false,
+   "in_errata": false,
+   "withdrawn": "2026-12-24",
+   "why": "The 1846 grant by Pío Pico was the augmentation, and the Board rejected it; the part confirmed and patented was 'a part of the Rancho called Santa Gertrudes granted to Josefa Cota by Governor Figueroa May 22nd 1834' (Board decree, SD 272, stamped p. 107). The census pass had not read the decree."
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "field": "year",
+   "register_value": "1834",
+   "correction": "1846 per the concession decree, stamped PAGE 11 (image 15): 'Angeles Junio 9. de 1846'; title stamped PAGE 18 (image 21) 'á nueve de Junio de mil ochocientos cuarenta y seis'",
+   "evidence": "The ONLY Mexican concession decree in this file is dated 1846, not 1834. Stamped PAGE 11 (image 15): 'Angeles Junio 9. de 1846. Vista la peticion con que da principio este Espediente ... declaro al ciudadano Tomas Sanchez dueño en propiedad del terreno que resulta baldio entre los linderos que espresa el diseño ... Pio Pico Gobernador Constitucional de las Californias asi lo mando decretó y firmó.' The title itself, stamped PAGE 18 (image 21), closes: 'Dado en la Ciudad de los Angeles en este papel comun por falta del sellado á nueve de Junio de mil ochocientos cuarenta y seis. Pio Pico. José Mathias Moreno, Srio. Int.o' No 1834 document of any kind appears in the file.",
+   "audit_source": "chunk20.json",
+   "in_v11_staged": false,
+   "in_errata": false,
+   "withdrawn": "2026-12-24",
+   "why": "The 1846 grant by Pío Pico was the augmentation, and the Board rejected it; the part confirmed and patented was 'a part of the Rancho called Santa Gertrudes granted to Josefa Cota by Governor Figueroa May 22nd 1834' (Board decree, SD 272, stamped p. 107). The census pass had not read the decree."
   }
  ]
 }

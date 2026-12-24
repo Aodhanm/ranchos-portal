@@ -1,7 +1,7 @@
 {
  "title": "Errata",
  "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. Since 2026-12-23 these corrections are applied on the site: the grant pages, the register table and the map show the corrected values. They are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json carry the values of the Zenodo v1.0 deposit, with two exceptions: the San Diego pueblo patent, added to two rows on 2026-10-25 and listed below, and the JSON file's header, which now carries the DOI and the published title. The deposit itself cannot change: the v1.0 version DOI, 10.5281/zenodo.22185501, always resolves to exactly the data that was deposited (the concept DOI, 10.5281/zenodo.22185500, resolves to the newest version). The corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its old value in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "entries": [
   {
    "id": "rancho-atascadero",
@@ -1898,8 +1898,8 @@
    "name": "rancho-fernandez",
    "field": "grantee",
    "was": "Dionisio Z. Fernandez, Máximo Z. Fernandez, Josiah Belden, and William R. Basham",
-   "now": "Maximo Zenon Fernandez and Dionisio Zenon Fernandez only",
-   "source": "Bancroft land case file ND 377: Grant (Doc. B, stamped p16) names only 'Maximo y Dionisio Zenon Hernandez [Fernandez]'; index p39: 'grant by Governor Pico to Maximo & D.Z. Fernandez'. Josiah Belden and William R. Basham were NOT grantees: they took an undivided 2/3 by deed of 16 Aug 1850 (stamped p19, 'Deed to Belden &c') and joined as claimants",
+   "now": "Maximo Zenon Fernandez and Dionisio Zenon Fernandez",
+   "source": "Bancroft land case file ND 377: Grant (Doc. B, stamped p16) names only 'Maximo y Dionisio Zenon Hernandez [Fernandez]'; index p39: 'grant by Governor Pico to Maximo & D.Z. Fernandez'. Josiah Belden and William R. Basham were NOT grantees: they took an undivided 2/3 by deed of 16 Aug 1850 (stamped p19, 'Deed to Belden &c') and joined as claimants (Value tidied 2026-12-24: the word \"only\", meaning that Belden and Basham were not grantees, had been carried into the value.)",
    "date": "2026-12-21"
   },
   {
@@ -2344,24 +2344,6 @@
    "date": "2026-12-21"
   },
   {
-   "id": "rancho-santa-gertrudes",
-   "name": "rancho-santa-gertrudes",
-   "field": "granting governor",
-   "was": "Figueroa",
-   "now": "Pío Pico",
-   "source": "Bancroft land case file SD 272: Grantor is Pío Pico, not Figueroa. Stamped PAGE 11 (image 15) and stamped PAGE 18 (image 21): 'Pio Pico Gobernador Constitucional del Departamento de las Californias'; countersigned 'José Mathias Moreno, Srio. Int.o'. Figueroa's name does not appear anywhere in the pages read. …",
-   "date": "2026-12-21"
-  },
-  {
-   "id": "rancho-santa-gertrudes",
-   "name": "rancho-santa-gertrudes",
-   "field": "grant year",
-   "was": "1834",
-   "now": "1846",
-   "source": "Bancroft land case file SD 272: The ONLY Mexican concession decree in this file is dated 1846, not 1834. Stamped PAGE 11 (image 15): 'Angeles Junio 9. de 1846. Vista la peticion con que da principio este Espediente ... declaro al ciudadano Tomas Sanchez dueño en propiedad del terreno que resulta baldio entre los linderos que espresa el diseño ... …",
-   "date": "2026-12-21"
-  },
-  {
    "id": "rancho-santa-margarita",
    "name": "rancho-santa-margarita",
    "field": "granting governor",
@@ -2740,15 +2722,6 @@
    "date": "2026-12-23"
   },
   {
-   "id": "rancho-santa-gertrudes",
-   "name": "rancho-santa-gertrudes",
-   "field": "era",
-   "was": "figueroa",
-   "now": "pico",
-   "source": "Follows from this row's corrected grant year and granting officer (errata of 2026-12-21): the grant was made in 1846 by Pío Pico, and `era` labels the administration in which a grant was made. The register's legend dates that administration Pío Pico (1845–1846); 'figueroa' no longer fits the corrected year.",
-   "date": "2026-12-23"
-  },
-  {
    "id": "rancho-cienegas",
    "name": "rancho-cienegas",
    "field": "granting governor",
@@ -2762,8 +2735,8 @@
    "name": "rancho-cienegas",
    "field": "era",
    "was": "micheltorena",
-   "now": "unattributed",
-   "source": "The grant the register records was made in 1822 or 1823 by José de la Guerra y Noriega, comandante (Bowman; Hoffman claim 172), not by Micheltorena in 1843 (the Board found no formal action on that application). The era list has no class for 1822-1825 (Argüello's governorship); 'unattributed' is used until the list is extended. That is a pending decision, not a finding that the grantor is unknown.",
+   "now": "arguello",
+   "source": "The grant the register records was made in 1822 or 1823 by José de la Guerra y Noriega, comandante (Bowman; Hoffman claim 172), not by Micheltorena in 1843 (the Board found no formal action on that application). Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825); the grant falls in it. (Entered on 2026-12-23 as 'unattributed' while the era list had no class for these years.)",
    "date": "2026-12-23"
   },
   {
@@ -4754,6 +4727,267 @@
    "now": "San Diego",
    "source": "The grant's mapped point (33.0567, -117.0749) lies in San Diego County by the U.S. Census Bureau geocoder (geocoding.geo.census.gov, county layer, current vintage). The catalogue title names no county for this row.",
    "date": "2026-12-23"
+  },
+  {
+   "id": "rancho-penasquitos",
+   "name": "rancho-penasquitos",
+   "field": "era",
+   "was": "interim",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1823 by Luis Antonio Arguello; 'interim' (Gutiérrez, Chico and Castro, 1835–1836) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "name": "rancho-bolsa-san-cayetano",
+   "field": "era",
+   "was": "spanish",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1824 by Luis Antonio Argüello; 'spanish' (Spanish era, to 1821) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-llano-buena-vista",
+   "name": "rancho-llano-buena-vista",
+   "field": "era",
+   "was": "spanish",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1823 by Luis Antonio Arguello; 'spanish' (Spanish era, to 1821) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-conejo",
+   "name": "rancho-conejo",
+   "field": "era",
+   "was": "spanish",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by Pablo Vicente de Solá (see the granting-governor entry); 'spanish' (Spanish era, to 1821) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-buena-vista-1",
+   "name": "rancho-buena-vista-1",
+   "field": "era",
+   "was": "spanish",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by Pablo Vicente de Solá (see the granting-governor entry); 'spanish' (Spanish era, to 1821) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "name": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "field": "era",
+   "was": "spanish",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by Pablo Vicente de Solá (see the granting-governor entry); 'spanish' (Spanish era, to 1821) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "u-3",
+   "name": "u-3",
+   "field": "era",
+   "was": "spanish",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by P. V. de Sola; 'spanish' (Spanish era, to 1821) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "u-29",
+   "name": "u-29",
+   "field": "era",
+   "was": "spanish",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by P. V. de Sola; 'spanish' (Spanish era, to 1821) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "u-33",
+   "name": "u-33",
+   "field": "era",
+   "was": "echeandia",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by Pablo Vicente de Solá (see the granting-governor entry); 'echeandia' (Echeandía, 1825–1831) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "u-34",
+   "name": "u-34",
+   "field": "era",
+   "was": "echeandia",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1823 by Luis Antonio Arguello; 'echeandia' (Echeandía, 1825–1831) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "u-111",
+   "name": "u-111",
+   "field": "era",
+   "was": "spanish",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825) to the register's era list, which had no class for these years. This grant was made in 1822 by P. V. de Sola; 'spanish' (Spanish era, to 1821) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-jamul",
+   "name": "rancho-jamul",
+   "field": "era",
+   "was": "interim",
+   "now": "victoria",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'victoria' (Victoria, 1831). This grant was made in 1831 by Victoria; 'interim' (Gutiérrez, Chico and Castro, 1835–1836) did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-vergeles",
+   "name": "rancho-vergeles",
+   "field": "era",
+   "was": "interim",
+   "now": "figueroa",
+   "source": "Aodhan's ruling of 2026-12-24: the grant of 4 September 1835 was made by José Castro as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 August 1835), and Figueroa remained governor until his death on 29 September 1835. The register's era labels the administration in which a grant was made, so 'figueroa', not 'interim'.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-canada-carpenteria",
+   "name": "rancho-canada-carpenteria",
+   "field": "era",
+   "was": "interim",
+   "now": "figueroa",
+   "source": "Aodhan's ruling of 2026-12-24: the grant of 25 September 1835 was made by José Castro as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 August 1835), and Figueroa remained governor until his death on 29 September 1835. The register's era labels the administration in which a grant was made, so 'figueroa', not 'interim'.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-punta-pinos",
+   "name": "rancho-punta-pinos",
+   "field": "era",
+   "was": "micheltorena",
+   "now": "figueroa",
+   "source": "The row's year, 1833, is Figueroa's grant (its granting-officer field lists Figueroa first, then Micheltorena's later grant); the era follows the year's administration (Figueroa, 1833–1835), not 'micheltorena'. Aligned with the maps site (2026-12-24).",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "name": "rancho-san-joaquin",
+   "field": "mapped",
+   "was": "yes",
+   "now": "no",
+   "source": "Aodhan's ruling of 2026-12-24: the row's map shape (1,167 acres at Newport Bay, abutting SD 185's San Joaquín) is not this claim's land; the row is the same claim as SD 178 (erratum of 2026-12-21), which has its own shape in San Benito County. The shape is removed and the row is carried unmapped.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-santa-gertrudes",
+   "name": "rancho-santa-gertrudes",
+   "field": "grantee",
+   "was": "Tomás Sanchez Colima",
+   "now": "Josefa Cota de Nieto",
+   "source": "Bancroft land case file SD 272 (digicoll.lib.berkeley.edu/record/267613), Board decree of 12 Dec. 1854, stamped p. 107: \"The land of which confirmation is hereby made ... is a part of the Rancho called Santa Gertrudes granted to Josefa Cota by Governor Figueroa May 22nd 1834 which portion was conveyed by said Grantee to said Tomas Sanchez Colima\"; as to the other portion, Pico's grant of 1846, \"his claim thereto is not valid\". Bowman, in the catalogue record: \"Confirmed by the Board Dec. 12, 1854, the part of Santa Gertrudis but rejected the augmentation.\" The register's grantee is the person named in the grant; Sánchez Colima bought this part from Josefa Cota in 1841 and is the claimant and patentee. WITHDRAWN: entries of 21 and 23 December 2026 had changed this grant's year to 1846, its grantor to Pío Pico and its era to 'pico'. That was wrong (the 1846 grant was the rejected augmentation, and the pass that proposed it had not read the decree), so the year, grantor and era stand as in v1.0.0: 1834, Figueroa, figueroa.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "u-50",
+   "name": "u-50",
+   "field": "era",
+   "was": "echeandia",
+   "now": "victoria",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'victoria' (Victoria, 1831). Bowman (digicoll.lib.berkeley.edu/record/268935): \"Granted by Victoria June 25, 1831, provisionally, to Juan Ballesteros\"; 'echeandia' did not fit it.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-bolsa-nueva-moro-cojo",
+   "name": "rancho-bolsa-nueva-moro-cojo",
+   "field": "era",
+   "was": "echeandia",
+   "now": "arguello",
+   "source": "Aodhan's ruling of 2026-12-24 adds the era 'arguello' (Solá and Argüello, Mexican period, 1822–1825). The row's year, 1825, is the grant of 14 February 1825 to Simeón Castro (Moro Cojo). Bowman (digicoll.lib.berkeley.edu/record/265842): \"(2) by Aguello Dec. 24, 1824, to Francisco Maria Soto, Bolsa Nueva, and (3) Feb. 14, 1825, to Simeon Castro, Moro Cojo\"; the third grant names no new grantor, so I take it to be Argüello's, as the row's granting-officer field lists him first. Echeandía did not take up the government until late in 1825. The era follows the administration of the row's year.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "u-33",
+   "name": "u-33",
+   "field": "granting governor",
+   "was": "L. A. Arguello",
+   "now": "P. V. de Sola",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/267548): \"Granted by Sola May 28, 1822, to Jose Santiago (son) and Jose Mariano Estrada (father)\". Argüello did not become governor until November 1822. The register had 'L. A. Arguello'. Solá, the last Spanish governor, continued in office under Mexico until November 1822.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-buena-vista-1",
+   "name": "rancho-buena-vista-1",
+   "field": "granting governor",
+   "was": "a Spanish governor",
+   "now": "Pablo Vicente de Solá",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/267548): \"Granted by Sola May 28, 1822, to Jose Santiago (son) and Jose Mariano Estrada (father)\". The register had 'a Spanish governor'. Solá, the last Spanish governor, continued in office under Mexico until November 1822.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "name": "rancho-bolsa-potrero-moro-cojo-sagrada-familia",
+   "field": "granting governor",
+   "was": "a Spanish governor",
+   "now": "Pablo Vicente de Solá",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/266048): \"Granted by Sola June 22, 1822, to Jose Joaquin de la Torre\". The register had 'a Spanish governor'. Solá, the last Spanish governor, continued in office under Mexico until November 1822.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-conejo",
+   "name": "rancho-conejo",
+   "field": "granting governor",
+   "was": "a Spanish governor",
+   "now": "Pablo Vicente de Solá",
+   "source": "Bancroft land case file SD 107, petition (transcript p. 5): \"That on the 10th day of October A.D. 1822, Pablo Vicente de Sola, Governor of California\" granted the land (see the grant-year entry); Hoffman (1862), claim 135: \"granted October 12th, 1822, by Pablo V. de Sola\". The register had 'a Spanish governor'. Solá, the last Spanish governor, continued in office under Mexico until November 1822.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "name": "rancho-laguna-merced",
+   "field": "granting governor",
+   "was": "the interim government",
+   "now": "Jose Castro (acting governor)",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/264231): \"Granted by Castro Sept. 26, 1835, to José A. Galindo\"; Hoffman (1862), claim 102: \"granted September 27th, 1835, by José Castro to Jose Antonio Galindo\". José Castro made the grant as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 August 1835); Figueroa remained governor until his death on 29 September 1835. The register had 'the interim government'.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-laguna-merced",
+   "name": "rancho-laguna-merced",
+   "field": "era",
+   "was": "interim",
+   "now": "figueroa",
+   "source": "Aodhan's ruling of 2026-12-24 on Vergeles and Carpintería applies here too: this grant of 26 September 1835 was made in Figueroa's administration, before his death, so 'figueroa', not 'interim'. Bowman (digicoll.lib.berkeley.edu/record/264231): \"Granted by Castro Sept. 26, 1835, to José A. Galindo\"; Hoffman (1862), claim 102: \"granted September 27th, 1835, by José Castro to Jose Antonio Galindo\". José Castro made the grant as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 August 1835); Figueroa remained governor until his death on 29 September 1835.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-buri-buri",
+   "name": "rancho-buri-buri",
+   "field": "granting governor",
+   "was": "the interim government",
+   "now": "Jose Castro (acting governor)",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/265461): \"(2) by Castro Sept. 18, 1835, to Jose Antonio Sanchez\"; Hoffman (1862), claim 97: \"granted September 18th, 1835, by José Castro to Jose Sanchez\". José Castro made the grant as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 August 1835); Figueroa remained governor until his death on 29 September 1835. The register had 'the interim government'.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-buri-buri",
+   "name": "rancho-buri-buri",
+   "field": "era",
+   "was": "interim",
+   "now": "figueroa",
+   "source": "Aodhan's ruling of 2026-12-24 on Vergeles and Carpintería applies here too: this grant of 18 September 1835 was made in Figueroa's administration, before his death, so 'figueroa', not 'interim'. Bowman (digicoll.lib.berkeley.edu/record/265461): \"(2) by Castro Sept. 18, 1835, to Jose Antonio Sanchez\"; Hoffman (1862), claim 97: \"granted September 18th, 1835, by José Castro to Jose Sanchez\". José Castro made the grant as acting gefe político during Figueroa's absence (Bancroft, History of California iii: Figueroa's order of 29 August 1835); Figueroa remained governor until his death on 29 September 1835.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-buri-buri",
+   "name": "rancho-buri-buri",
+   "field": "grantee",
+   "was": "José de la Cruz Sánchez",
+   "now": "José Antonio Sánchez",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/265461): \"(2) by Castro Sept. 18, 1835, to Jose Antonio Sanchez\"; Hoffman (1862), claim 97: \"José de la Cruz Sanchez et al., claimant for Buri-Buri ... granted September 18th, 1835, by José Castro to Jose Sanchez\". José de la Cruz Sánchez was a claimant in 1852, not the grantee.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-buena-vista-1",
+   "name": "rancho-buena-vista-1",
+   "field": "grantee",
+   "was": "Mariano Malarin, attorney for José S. Estrada",
+   "now": "Jose Santiago Estrada and Jose Mariano Estrada",
+   "date": "2026-12-24",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/267548): \"Granted by Sola May 28, 1822, to Jose Santiago (son) and Jose Mariano Estrada (father) ... Claim filed by Mariano Malarin, attorney for Jose S. Estrada, Apl. 7, 1852.\" The register's value was the case file's caption (\"United States vs. Mariano Malarin, attorney for José S. Estrada\"), which names the claimant's attorney in 1852, not the grantee."
   }
  ]
 }

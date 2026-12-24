@@ -173,6 +173,13 @@ def main(dep_dir, write):
         "rancho-cienegas": ("Granted 1822 or 1823 to Francisco Abila; a concession of 1823 by Jose de la Guerra y Noriega is cited.",
                             "Granted 1822 or 1823 by military commandant Jose de la Guerra y Noriega to Francisco Abila."),
     }
+    HAND["rancho-potrero-rincon-san-pedro-reglado"] = (
+        "Granted 1842 under Jose E. Estrada (Prefect); Jose Jimeno to Jose R. Buelna; Jose Arana.",
+        "Two tracts: one granted 15 Aug. 1842 to Jose Arana (Board decree); for Jose R. Buelna's tract no dated grant survives.")
+    # 2026-12-24: SD 272 is a part of the 1834 grant, bought in 1841; the 1846 augmentation was rejected.
+    HAND["rancho-santa-gertrudes"] = (
+        "Granted 1834 by Gov. Figueroa to Josefa Cota de Nieto.",
+        "Part of the Santa Gertrudes granted 1834 by Gov. Figueroa to Josefa Cota de Nieto, bought from her by Tomás Sánchez Colima in 1841; his claim to an augmentation granted by Pío Pico in 1846 was rejected.")
     for rid, (a, b) in HAND.items():
         r = P.get(rid)
         if r and (r.get("summary") or "").count(a) == 1:

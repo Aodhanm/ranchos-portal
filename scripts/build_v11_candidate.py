@@ -241,7 +241,7 @@ def main():
              # 2026-12-23: these two were "unknown field" and deferred, which only
              # worked because the September path had staged the same values
              "era": "era", "land case": "land_case", "county": "county",
-             "supreme court citation": "scotus_cite"}
+             "supreme court citation": "scotus_cite", "mapped": "mapped"}
     NUM = re.compile(r"^\s*([\d,]+(?:\.\d+)?)\s*$")
     def put(rid, f, v, e):
         r = idx[rid]
@@ -317,6 +317,11 @@ def main():
             tally["errata: deferred (" + str(why) + ")"] += 1
             deferred.append({"id": rid, "field": fld, "correction": now,
                              "reason": "errata entry is not a clean value: " + str(why)})
+
+    # an unmapped row has no portal page (2026-12-24: ND 003's wrong shape was removed)
+    for r in rows:
+        if (r.get("mapped") or "").strip() == "no":
+            r["portal_url"] = ""
 
     # 6. Re-check docket_relation against the FINAL values (2026-12-22). The column was
     # proposed from the v1.0 values; 'share_of_grant' means every row on the docket
