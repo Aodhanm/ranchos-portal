@@ -184,6 +184,9 @@ def main(dep_dir, write):
     HAND["rancho-potrero-rincon-san-pedro-reglado"] = (
         "Granted 1842 under Jose E. Estrada (Prefect); Jose Jimeno to Jose R. Buelna; Jose Arana.",
         "Two tracts: one granted 15 Aug. 1842 to Jose Arana (Board decree); for Jose R. Buelna's tract no dated grant survives.")
+    # 2026-12-25: the row is the Arana tract; the grantors are those of the Board decree
+    HAND_POTRERO_2 = ("Two tracts: one granted 15 Aug. 1842 to Jose Arana (Board decree); for Jose R. Buelna's tract no dated grant survives.",
+                      "Granted 15 Aug. 1842 by José Bolcoff and Manuel Jimeno to José Arana (Board decree); the same case also confirmed José R. Buelna's tract, the Mesa del Ojo de Agua.")
     # 2026-12-24: SD 272 is a part of the 1834 grant, bought in 1841; the 1846 augmentation was rejected.
     HAND["rancho-santa-gertrudes"] = (
         "Granted 1834 by Gov. Figueroa to Josefa Cota de Nieto.",
@@ -193,6 +196,10 @@ def main(dep_dir, write):
     HAND["rancho-alcatraz"] = (" 365 acres. U.S. land case ND 429", " U.S. land case ND 429")
     HAND["rancho-mare-island"] = ("granted 1840 by Gov. Jimeno and 1841 by Gov. Alvarado to Victor Castro",
                                   "granted provisionally in 1840 by acting governor Jimeno and in fee in 1841 by Gov. Alvarado to Victor Castro")
+    _p = P.get("rancho-potrero-rincon-san-pedro-reglado")
+    if _p and (_p.get("summary") or "").count(HAND_POTRERO_2[0]) == 1:
+        _p["summary"] = _p["summary"].replace(*HAND_POTRERO_2)
+        applied.append(("rancho-potrero-rincon-san-pedro-reglado", "summary (hand)",) + HAND_POTRERO_2)
     for rid, (a, b) in HAND.items():
         r = P.get(rid)
         if r and (r.get("summary") or "").count(a) == 1:

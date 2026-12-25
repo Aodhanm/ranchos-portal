@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 578,
+ "count": 584,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -1201,12 +1201,6 @@
    "field": "governor",
    "from": "Alvarado",
    "to_note": "Jose Castro, prefect (grantor_office column in v1.1). From audit/grantor-office.json; disclosed 2026-12-21."
-  },
-  {
-   "id": "rancho-canada-pinos-college",
-   "field": "grantee",
-   "from": "Bishop S. Alemany",
-   "to_note": "Bishop Francisco Garcia Diego (September case-file audit, audit/proposed-corrections-consolidated.json; disclosed 2026-12-21)."
   },
   {
    "id": "rancho-canada-san-miguelito",
@@ -3469,6 +3463,48 @@
    "field": "era",
    "from": "pico",
    "to_note": "micheltorena (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-canada-pinos-college",
+   "field": "grantee",
+   "from": "Bishop S. Alemany",
+   "to_note": "the Seminary of Santa Inez (2026-12-25; replaces the 2026-12-21 value)."
+  },
+  {
+   "id": "rancho-laguna",
+   "field": "grantee",
+   "from": "Bishop S. Alemany",
+   "to_note": "the Church of San Luis Obispo (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "granting governor",
+   "from": "Jose E. Estrada (Prefect); Jose Jimeno",
+   "to_note": "José Bolcoff and Manuel Jimeno (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "grantee",
+   "from": "Jose R. Buelna; Jose Arana",
+   "to_note": "José Arana (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "acres",
+   "from": "176",
+   "to_note": "91.53 (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "patent date",
+   "from": "June 18, 1859",
+   "to_note": "(blank) (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "era",
+   "from": "unattributed",
+   "to_note": "alvarado (2026-12-25). Added 2026-12-25."
   }
  ]
 }

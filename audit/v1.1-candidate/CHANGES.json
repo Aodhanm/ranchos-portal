@@ -2633,6 +2633,13 @@
    "evidence": "errata 2026-12-21: GLO Annual Report FY1881, table H H, p. 544 (archive.org item annualreportofco00unse_45): \"San Diego, pueblo lands … City of San Diego … Patented April 10, 1874 … 47,323.08\"; Corrected Report of Spanis"
   },
   {
+   "id": "rancho-canada-pinos-college",
+   "field": "grantee",
+   "from": "Bishop Francisco Garcia Diego",
+   "to": "the Seminary of Santa Inez",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/269007): \"Granted by Micheltorena (1) Mar. 16, 1844, for Sotonoconui, Calabaza, and Alisguey, 6 leagues, and (2) Sept. 26, 1844, an adjoining 2 leagues augmenta"
+  },
+  {
    "id": "rancho-fernandez",
    "field": "grantee",
    "from": "Maximo Zenon Fernandez and Dionisio Zenon Fernandez only",
@@ -4703,6 +4710,48 @@
    "from": "pico",
    "to": "micheltorena",
    "evidence": "errata 2026-12-25: The row's year, 1843, is Micheltorena's grant: Bowman (digicoll.lib.berkeley.edu/record/269009): \"Granted (1) by Micheltorena July 10, 1843, provisionally, and (2) by Pico Apl. 21, 1846, in fee, to Ped"
+  },
+  {
+   "id": "rancho-laguna",
+   "field": "grantee",
+   "from": "Bishop S. Alemany",
+   "to": "the Church of San Luis Obispo",
+   "evidence": "errata 2026-12-25: Board of Land Commissioners, opinion in claim 609 (Felch, 18 Dec. 1855), as quoted in Engelhardt, Missions and Missionaries of California iv (1915), p. 736: under \"Land for the Support of Divine Servic"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "governor",
+   "from": "Jose E. Estrada (Prefect); Jose Jimeno",
+   "to": "José Bolcoff and Manuel Jimeno",
+   "evidence": "errata 2026-12-25: Board decree, Bancroft land case file SD 383, stamped p. 75 (read in September 2026): \"the grant made by Jose Bolcoff and Manuel Jimeno to Jose Arena on the 15th of August 1842\"; Bowman (digicoll.lib.b"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "grantee",
+   "from": "Jose R. Buelna; Jose Arana",
+   "to": "José Arana",
+   "evidence": "errata 2026-12-25: Board decree, Bancroft land case file SD 383, stamped p. 75 (read in September 2026): \"the grant made by Jose Bolcoff and Manuel Jimeno to Jose Arena on the 15th of August 1842\"; Bowman (digicoll.lib.b"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "acres",
+   "from": "176",
+   "to": "91",
+   "evidence": "errata 2026-12-25: Annual Report of the Commissioner of the General Land Office, FY1881, table H H, p. 543: \"747 | 213 | Potrero y Rincon de San Pedro de Reglada | T. W. Russell | Before surveyor general | Santa Cruz | 9"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "patent_date",
+   "from": "June 18, 1859",
+   "to": "",
+   "evidence": "errata 2026-12-25: 18 June 1859 is the District Court's decree of confirmation (Bowman: \"All of these tracts were confirmed by the District Court June 18, 1859\"), not a patent: both government tables list the tract as \"B"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "era",
+   "from": "unattributed",
+   "to": "alvarado",
+   "evidence": "errata 2026-12-25: Board decree, Bancroft land case file SD 383, stamped p. 75 (read in September 2026): \"the grant made by Jose Bolcoff and Manuel Jimeno to Jose Arena on the 15th of August 1842\"; Bowman (digicoll.lib.b"
   }
  ],
  "deferred_for_a_human": [
@@ -4873,12 +4922,12 @@
   }
  ],
  "tally": {
-  "errata: applied": 458,
+  "errata: applied": 465,
   "applied": 212,
-  "errata: already so": 179,
+  "errata: already so": 178,
   "grantor office recorded": 58,
   "scotus citation added": 27,
-  "errata: overrides an earlier staged value": 22,
+  "errata: overrides an earlier staged value": 23,
   "deferred: correction is prose, not a value": 15,
   "dependent field change": 4,
   "scotus citation added, page corrected against the reports": 2,

@@ -1808,9 +1808,9 @@
    "name": "rancho-canada-pinos-college",
    "field": "grantee",
    "was": "Bishop S. Alemany",
-   "now": "Bishop Francisco Garcia Diego",
-   "source": "Bancroft land case file SD 388: Jimeno dep. stamped p.90: Exhibit No 3 A.F. is 'the title to the six sitios de ganado mayor... and at the end the acceptance by the Bishop Francisco Garcia Diego'; p.91: the second title's acceptance was by Padre Gonzalez acting for the bishopric after Garcia Diego's death. The original 1844 grantee was Bishop Francisco Garcia Diego (for the ecclesiastical college), NOT Joseph S. Alemany, who is the U.S.-era claimant (red label image 1: 'JOSEPH S. ALEMANY CLAIMANT') and later patentee. …",
-   "date": "2026-12-21"
+   "now": "the Seminary of Santa Inez",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/269007): \"Granted by Micheltorena (1) Mar. 16, 1844, for Sotonoconui, Calabaza, and Alisguey, 6 leagues, and (2) Sept. 26, 1844, an adjoining 2 leagues augmentation ... All grants were to the Seminary of Santa Inez.\" Board of Land Commissioners, opinion in claim 609 (Felch, 18 Dec. 1855), as quoted in Engelhardt, Missions and Missionaries of California iv (1915), p. 735: the first grant \"is made to 'the Rev. Father Friar Joaquin Jimeno, Friar Francisco de Jesus Sanchez, and Friar Juan Moreno, the Founders appointed by his Most Illustrious Grace, the Bishop of this Department, for the establishment of a Seminary at Santa Ines,' and 'for the benefit of the said Seminary'\"; the second \"to 'the Rev. Father Rector, the Vice-Rector and Professor of the Seminary College of Our Lady of Guadalupe'\". WITHDRAWN: the entry of 2026-12-21 gave the grantee as Bishop Francisco García Diego, from his written acceptance of the title (Jimeno's deposition in the case file); the acceptance is not the grant. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25). The case files could not be opened (the library's bot challenge); printed sources were used.",
+   "date": "2026-12-25"
   },
   {
    "id": "rancho-canada-san-miguelito",
@@ -5203,6 +5203,60 @@
    "was": "pico",
    "now": "micheltorena",
    "source": "The row's year, 1843, is Micheltorena's grant: Bowman (digicoll.lib.berkeley.edu/record/269009): \"Granted (1) by Micheltorena July 10, 1843, provisionally, and (2) by Pico Apl. 21, 1846, in fee, to Pedro Sainsevain\". The era follows the administration of the row's year (as for Punta de Pinos); the year is kept, as the register keeps the first-dated year for other staged grants where the land-case record gives it, and Pico's grant remains listed in the granting-officer field. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-laguna",
+   "name": "rancho-laguna",
+   "field": "grantee",
+   "was": "Bishop S. Alemany",
+   "now": "the Church of San Luis Obispo",
+   "source": "Board of Land Commissioners, opinion in claim 609 (Felch, 18 Dec. 1855), as quoted in Engelhardt, Missions and Missionaries of California iv (1915), p. 736: under \"Land for the Support of Divine Service at San Luis Obispo\", the claim rests on a grant by Governor Micheltorena of 16 July 1844 of \"one square league in the place called Laguna\" and two gardens. Bancroft, History of California iv (San Luis Obispo annals, note citing Pico, Doc. ii. 23-5): \"July 16th, the gov. grants to the church for the support of worship a sq. league of land at La Laguna and two huertas ... It was in later years confirmed by the U. S. courts.\" Hoffman (1862), Appendix, claim 609 (\"609, 425, N. D., and 388, S. D. Archbishop Joseph Sadoc Alemany, claimant\"), lists it separately: \"La Laguna, 1 square league, in San Luis Obispo county; containing 4,157.02 acres. Patented.\" Alemany was the claimant and patentee (kept in the patentee field), not the grantee. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25). The case files could not be opened (the library's bot challenge); printed sources were used.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "name": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "granting governor",
+   "was": "Jose E. Estrada (Prefect); Jose Jimeno",
+   "now": "José Bolcoff and Manuel Jimeno",
+   "source": "Board decree, Bancroft land case file SD 383, stamped p. 75 (read in September 2026): \"the grant made by Jose Bolcoff and Manuel Jimeno to Jose Arena on the 15th of August 1842\"; Bowman (digicoll.lib.berkeley.edu/record/269002), independently: \"(3) by Jose Bolcoff and Jimeno Aug. 15, 1842, to Jose Arana, Potrero y Rincon de San Regalado, 600 by 500 varas\". The register's value joined the two tracts of this case: Estrada (whom Hoffman's printed appendix calls \"José R. Estrada, Prefect\") is named for José R. Buelna's other tract, the Mesa del Ojo de Agua, and \"Jose Jimeno\" is Manuel Jimeno. Their offices in 1842 are not established from the sources read, so no office is recorded. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25). The case files could not be opened (the library's bot challenge); printed sources were used.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "name": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "grantee",
+   "was": "Jose R. Buelna; Jose Arana",
+   "now": "José Arana",
+   "source": "Board decree, Bancroft land case file SD 383, stamped p. 75 (read in September 2026): \"the grant made by Jose Bolcoff and Manuel Jimeno to Jose Arena on the 15th of August 1842\"; Bowman (digicoll.lib.berkeley.edu/record/269002), independently: \"(3) by Jose Bolcoff and Jimeno Aug. 15, 1842, to Jose Arana, Potrero y Rincon de San Regalado, 600 by 500 varas\". The row is the Potrero y Rincón tract, as its name says; Buelna was the grantee of the case's other tract, the Mesa del Ojo de Agua, which the District Court also confirmed (18 June 1859) and which has no row of its own. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25). The case files could not be opened (the library's bot challenge); printed sources were used.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "name": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "acres",
+   "was": "176",
+   "now": "91.53",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881, table H H, p. 543: \"747 | 213 | Potrero y Rincon de San Pedro de Reglada | T. W. Russell | Before surveyor general | Santa Cruz | 91.53\"; Corrected Report (State Surveyor-General, 1886), p. 13: \"213 Potrero y Rincon de San Pedro de Reglado | T. W. Russell | 91.53 | Before Surveyor-General | Santa Cruz\" (both read on the page images). Both list this tract as surveyed and not patented to this claim's claimant. Bowman (digicoll.lib.berkeley.edu/record/269002): \"Patent for Mesa del Ojo de Agua issued to Nicolas Dodero Aug. 16, 1861, for 176.03 acres. The total of these tracts was located within the bounds of Tres Ojos de Agua. Although Russell's claim was confirmed, no patent to him is found in the General Land Office, Washington. The whole area claimed by Russell was patented to Dodero.\" The register's 176 is that patent to Dodero (the same 176.03 acres as Tres Ojos de Agua, SD 285), not this tract's area. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25). The case files could not be opened (the library's bot challenge); printed sources were used.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "name": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "patent date",
+   "was": "June 18, 1859",
+   "now": "(blank)",
+   "source": "18 June 1859 is the District Court's decree of confirmation (Bowman: \"All of these tracts were confirmed by the District Court June 18, 1859\"), not a patent: both government tables list the tract as \"Before surveyor general\" (GLO 1881 p. 543; SG 1886 p. 13), and no patent issued on this claim: Bowman (digicoll.lib.berkeley.edu/record/269002): \"Patent for Mesa del Ojo de Agua issued to Nicolas Dodero Aug. 16, 1861, for 176.03 acres. The total of these tracts was located within the bounds of Tres Ojos de Agua. Although Russell's claim was confirmed, no patent to him is found in the General Land Office, Washington. The whole area claimed by Russell was patented to Dodero.\" Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25). The case files could not be opened (the library's bot challenge); printed sources were used.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-potrero-rincon-san-pedro-reglado",
+   "name": "rancho-potrero-rincon-san-pedro-reglado",
+   "field": "era",
+   "was": "unattributed",
+   "now": "alvarado",
+   "source": "Board decree, Bancroft land case file SD 383, stamped p. 75 (read in September 2026): \"the grant made by Jose Bolcoff and Manuel Jimeno to Jose Arena on the 15th of August 1842\"; Bowman (digicoll.lib.berkeley.edu/record/269002), independently: \"(3) by Jose Bolcoff and Jimeno Aug. 15, 1842, to Jose Arana, Potrero y Rincon de San Regalado, 600 by 500 varas\". The grant of 15 August 1842 was made in Alvarado's administration (he governed until December 1842), whatever the grantors' offices; the era labels the administration, not the signer. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25). The case files could not be opened (the library's bot challenge); printed sources were used.",
    "date": "2026-12-25"
   }
  ]
