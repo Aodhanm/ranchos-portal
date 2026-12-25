@@ -4458,6 +4458,20 @@
    "from": "2",
    "to": "",
    "evidence": "errata 2026-12-24: Bowman (digicoll.lib.berkeley.edu/record/265863): \"Claim filed by Ignacio Palomares Sept. 26, 1852, for 2 leagues.\" The 2 was the size claimed in 1852, not a size the grant states, and beside the row's"
+  },
+  {
+   "id": "u-121",
+   "field": "year",
+   "from": "1845",
+   "to": "1841",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/256602): \"Granted by Alvarado Mar. 15, 1841, to Roberto Elwell; 5 leagues, by description.\" United States v. Noe, 23 How. 312, at 314 (1860): Elwell's petition "
+  },
+  {
+   "id": "rancho-unnamed",
+   "field": "grantee",
+   "from": "José Domingo",
+   "to": "Felipe",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/267521): \"Granted by Pico Apl. 19, 1845, to Felipe, Indian; 350 by 300 varas. Claim filed by Jose Domingo Nov. 8, 1852.\" Hoffman (1862), claim 467: \"José Doming"
   }
  ],
  "deferred_for_a_human": [
@@ -4628,7 +4642,7 @@
   }
  ],
  "tally": {
-  "errata: applied": 438,
+  "errata: applied": 440,
   "applied": 197,
   "errata: already so": 176,
   "grantor office recorded": 43,

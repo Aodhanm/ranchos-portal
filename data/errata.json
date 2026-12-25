@@ -1,7 +1,7 @@
 {
  "title": "Errata",
  "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. Since 2026-12-23 these corrections are applied on the site: the grant pages, the register table and the map show the corrected values. They are NOT yet applied to the downloadable dataset. data/ranchos-register.csv and .json carry the values of the Zenodo v1.0 deposit, with two exceptions: the San Diego pueblo patent, added to two rows on 2026-10-25 and listed below, and the JSON file's header, which now carries the DOI and the published title. The deposit itself cannot change: the v1.0 version DOI, 10.5281/zenodo.22185501, always resolves to exactly the data that was deposited (the concept DOI, 10.5281/zenodo.22185500, resolves to the newest version). The corrections will be folded in when version 1.1 is cut. Until then, a row listed below still carries its old value in the download, and this page is the authority on what that value should be. Nothing is corrected silently.",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "entries": [
   {
    "id": "rancho-atascadero",
@@ -5015,6 +5015,24 @@
    "now": "(blank)",
    "date": "2026-12-24",
    "source": "Bowman (digicoll.lib.berkeley.edu/record/265863): \"Claim filed by Ignacio Palomares Sept. 26, 1852, for 2 leagues.\" The 2 was the size claimed in 1852, not a size the grant states, and beside the row's patent (4,430.64 acres, the one-league addition, GLO map 457) it read as a contradiction. The regrant of 14 March 1840 states only the augmentation's one league, not the size of the whole (see the grant-year entry). The field records a size only where the grant states it, so it is left blank."
+  },
+  {
+   "id": "u-121",
+   "name": "u-121",
+   "field": "grant year",
+   "was": "1845",
+   "now": "1841",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/256602): \"Granted by Alvarado Mar. 15, 1841, to Roberto Elwell; 5 leagues, by description.\" United States v. Noe, 23 How. 312, at 314 (1860): Elwell's petition to Governor Alvarado \"bears date in 1841\", and \"The Governor, in March, 1841, 'in consideration of the services and merits specified,' grants the land asked for\". The register's 1845 came from Hoffman's printed appendix; Alvarado was not governor after 1842.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-unnamed",
+   "name": "rancho-unnamed",
+   "field": "grantee",
+   "was": "José Domingo",
+   "now": "Felipe",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/267521): \"Granted by Pico Apl. 19, 1845, to Felipe, Indian; 350 by 300 varas. Claim filed by Jose Domingo Nov. 8, 1852.\" Hoffman (1862), claim 467: \"José Domingo, claimant for 350 by 250 varas, near San Gabriel, in Los Angeles county, granted April 1845, by Pio Pico to Felipe\". José Domingo was the claimant before the Land Commission and the patentee (1871), not the grantee.",
+   "date": "2026-12-25"
   }
  ]
 }

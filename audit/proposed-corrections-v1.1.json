@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 557,
+ "count": 559,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -3343,6 +3343,18 @@
    "field": "leagues",
    "from": "2",
    "to_note": "(blank) (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "u-121",
+   "field": "grant year",
+   "from": "1845",
+   "to_note": "1841 (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-unnamed",
+   "field": "grantee",
+   "from": "José Domingo",
+   "to_note": "Felipe (2026-12-25). Added 2026-12-25."
   }
  ]
 }
