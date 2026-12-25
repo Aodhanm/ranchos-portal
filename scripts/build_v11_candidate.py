@@ -241,7 +241,8 @@ def main():
              # 2026-12-23: these two were "unknown field" and deferred, which only
              # worked because the September path had staged the same values
              "era": "era", "land case": "land_case", "county": "county",
-             "supreme court citation": "scotus_cite", "mapped": "mapped"}
+             "supreme court citation": "scotus_cite", "mapped": "mapped",
+             "bancroft scan url": "bancroft_scan_url"}
     NUM = re.compile(r"^\s*([\d,]+(?:\.\d+)?)\s*$")
     def put(rid, f, v, e):
         r = idx[rid]
@@ -261,6 +262,14 @@ def main():
             tally["errata: record not in register"] += 1
             continue
         try:
+            # 2026-12-25: "(blank)" empties a field whose value was borrowed from another
+            # record or describes something else; nothing is put in its place
+            if now.lower().startswith("(blank") and fld != "leagues":
+                tgt = {"acres": "acres"}.get(fld) or FIELD.get(fld)
+                if not tgt:
+                    raise ValueError("no field to blank")
+                put(rid, tgt, "", e)
+                continue
             if fld in ("acres", "acres, patent acres"):
                 m = NUM.match(now)
                 if not m:

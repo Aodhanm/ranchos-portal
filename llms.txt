@@ -1,5 +1,5 @@
 # Ranchos of California
-> A research portal of every Spanish and Mexican land grant of Alta California, 1769–1846: 672 grants and claims, 534 with mapped boundaries, with granting governor, grantee, US land case and outcome, brands and diseños. Created and maintained by Aodhan Coyne.
+> A research portal of every Spanish and Mexican land grant of Alta California, 1769–1846: 672 grants and claims, 533 with mapped boundaries, with granting governor, grantee, US land case and outcome, brands and diseños. Created and maintained by Aodhan Coyne.
 
 ## Author
 All of these sites are the work of one person: Aodhan Coyne (historian of early California; ORCID https://orcid.org/0009-0002-8630-3768; GitHub https://github.com/Aodhanm). Personal site: https://aodhancoyne.com/

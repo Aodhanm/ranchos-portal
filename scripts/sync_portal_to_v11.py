@@ -67,6 +67,14 @@ def main(dep_dir, write):
         if r is None:
             continue
         summ = r.get("summary") or ""
+        # ---- case-file link (2026-12-25): a link that v1.1 blanks because it was borrowed from
+        # another claim leaves the portal too, with the diseños joined through that claim ----
+        if (not n(new.get("bancroft_scan_url")) and n(old.get("bancroft_scan_url"))
+                and n(r.get("scan_url")) == n(old.get("bancroft_scan_url"))):
+            r["scan_url"] = None
+            r["disenos"] = []
+            r["dz_n"] = 0
+            applied.append((rid, "scan_url+disenos", n(old.get("bancroft_scan_url")), ""))
         # ---- simple fields ----
         for f in SIMPLE:
             cur_raw = r.get(f)
@@ -180,6 +188,11 @@ def main(dep_dir, write):
     HAND["rancho-santa-gertrudes"] = (
         "Granted 1834 by Gov. Figueroa to Josefa Cota de Nieto.",
         "Part of the Santa Gertrudes granted 1834 by Gov. Figueroa to Josefa Cota de Nieto, bought from her by Tomás Sánchez Colima in 1841; his claim to an augmentation granted by Pío Pico in 1846 was rejected.")
+    # 2026-12-25: Alcatraz's 365 acres were the three islands of the Limantour claim (blanked);
+    # Jimeno granted Mare Island provisionally as acting governor, Alvarado in fee
+    HAND["rancho-alcatraz"] = (" 365 acres. U.S. land case ND 429", " U.S. land case ND 429")
+    HAND["rancho-mare-island"] = ("granted 1840 by Gov. Jimeno and 1841 by Gov. Alvarado to Victor Castro",
+                                  "granted provisionally in 1840 by acting governor Jimeno and in fee in 1841 by Gov. Alvarado to Victor Castro")
     for rid, (a, b) in HAND.items():
         r = P.get(rid)
         if r and (r.get("summary") or "").count(a) == 1:

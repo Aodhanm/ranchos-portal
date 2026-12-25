@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 568,
+ "count": 578,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -2157,12 +2157,6 @@
    "to_note": "Orange (2026-12-23). Added 2026-12-23."
   },
   {
-   "id": "u-49",
-   "field": "county",
-   "from": "",
-   "to_note": "San Francisco (2026-12-23). Added 2026-12-23."
-  },
-  {
    "id": "u-51",
    "field": "county",
    "from": "Santa Clara",
@@ -3409,6 +3403,72 @@
    "field": "patent",
    "from": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on; Aug. 29, 1863; 48,857.52",
    "to_note": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer; Aug. 29, 1863; 48,857.52 acres (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "u-49",
+   "field": "bancroft scan url",
+   "from": "https://digicoll.lib.berkeley.edu/record/265526",
+   "to_note": "(blank) (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "u-49",
+   "field": "glo patent no",
+   "from": "157",
+   "to_note": "(blank) (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-mesa-ojo-agua",
+   "field": "mapped",
+   "from": "yes",
+   "to_note": "no (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-mesa-ojo-agua",
+   "field": "county",
+   "from": "(blank)",
+   "to_note": "San Francisco (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-mesa-ojo-agua",
+   "field": "era",
+   "from": "unattributed",
+   "to_note": "figueroa (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-alcatraz",
+   "field": "acres",
+   "from": "365",
+   "to_note": "(blank) (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-alcatraz",
+   "field": "leagues",
+   "from": "1",
+   "to_note": "(blank) (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-san-luis-conzaga",
+   "field": "county",
+   "from": "(blank)",
+   "to_note": "Merced (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "u-91",
+   "field": "county",
+   "from": "Colusi",
+   "to_note": "Colusa (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "u-94",
+   "field": "county",
+   "from": "Colusi",
+   "to_note": "Glenn (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-canada-rincon-en-rio-san-lorenco-santa-cruz",
+   "field": "era",
+   "from": "pico",
+   "to_note": "micheltorena (2026-12-25). Added 2026-12-25."
   }
  ]
 }

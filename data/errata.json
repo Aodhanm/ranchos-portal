@@ -3235,15 +3235,6 @@
    "date": "2026-12-23"
   },
   {
-   "id": "u-49",
-   "name": "u-49",
-   "field": "county",
-   "was": "(blank)",
-   "now": "San Francisco",
-   "source": "Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265526): \"Lot, Mission Dolores [San Francisco County]\". The register's county field is the modern county.",
-   "date": "2026-12-23"
-  },
-  {
    "id": "u-51",
    "name": "u-51",
    "field": "county",
@@ -5110,9 +5101,108 @@
    "id": "rancho-arroyo-seco-1",
    "name": "rancho-arroyo-seco-1",
    "field": "patent",
-   "was": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on; Aug. 29, 1863; 48,857.52",
+   "was": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on; Aug. 29, 1863; 48,857.52 acres",
    "now": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer; Aug. 29, 1863; 48,857.52 acres",
    "source": "Bowman (digicoll.lib.berkeley.edu/record/265793): \"Patent issued to Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on Apl. 29, 1865\". The word \"on\" belongs to the date and had been split into the patentee field (the same fault as other patentee names split into the date field). The names keep Bowman's spelling; the date and area are unchanged (the date was corrected to Aug. 29, 1863 from the two government tables, 2026-12-23).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "u-49",
+   "name": "u-49",
+   "field": "bancroft scan url",
+   "was": "https://digicoll.lib.berkeley.edu/record/265526",
+   "now": "(blank)",
+   "source": "Hoffman (1862), claim 89: \"89, 166, N. D., 550. James G. Morehead, claimant for Carmel, 10 square leagues, granted May 4th, 1846, by Pio Pico to William Knight\", which matches this row's name, year, grantor and grantee. The row's case-file link (digicoll record 265526) and GLO map number 157 belong to a different claim: Bowman's record 265526 is \"United States vs. Francisco de Haro, heirs of, Lot, Mission Dolores [San Francisco County]\", whose \"Associated Case Numbers\" line also reads \"166 ND, GLO 157\", and the 1881 table lists map 157 as \"Mission Dolores\", 0.44 acres. Carmel's own case file has not been identified, so the borrowed values are removed rather than replaced. WITHDRAWN with them: the entry of 2026-12-23 that filled this row's county as San Francisco from that record's title. Hoffman's appendix prints \"166, N. D.\" for two claims, no. 89 (Carmel) and no. 705 (the de Haro lot), and the Bancroft catalogue files case 166 ND as de Haro's, so this row's land-case number is itself uncertain; it is kept as Hoffman prints it for Carmel. The five diseños the portal had attached through that number (Mission Dolores lot plats filed under case 166 ND) are removed with the link. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "u-49",
+   "name": "u-49",
+   "field": "glo patent no",
+   "was": "157",
+   "now": "(blank)",
+   "source": "Hoffman (1862), claim 89: \"89, 166, N. D., 550. James G. Morehead, claimant for Carmel, 10 square leagues, granted May 4th, 1846, by Pio Pico to William Knight\", which matches this row's name, year, grantor and grantee. The row's case-file link (digicoll record 265526) and GLO map number 157 belong to a different claim: Bowman's record 265526 is \"United States vs. Francisco de Haro, heirs of, Lot, Mission Dolores [San Francisco County]\", whose \"Associated Case Numbers\" line also reads \"166 ND, GLO 157\", and the 1881 table lists map 157 as \"Mission Dolores\", 0.44 acres. Carmel's own case file has not been identified, so the borrowed values are removed rather than replaced. WITHDRAWN with them: the entry of 2026-12-23 that filled this row's county as San Francisco from that record's title. Hoffman's appendix prints \"166, N. D.\" for two claims, no. 89 (Carmel) and no. 705 (the de Haro lot), and the Bancroft catalogue files case 166 ND as de Haro's, so this row's land-case number is itself uncertain; it is kept as Hoffman prints it for Carmel. The five diseños the portal had attached through that number (Mission Dolores lot plats filed under case 166 ND) are removed with the link. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-mesa-ojo-agua",
+   "name": "rancho-mesa-ojo-agua",
+   "field": "mapped",
+   "was": "yes",
+   "now": "no",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/264248): \"Case file for United States vs. The heirs of Apolinario Miranda, Ojo de Agua de Figueroa (also called 'Miranda Grant') [San Francisco County] ... Granted by José Sanchez, comandante of the presidio, Sept. 16, 1833, to Apolinario Miranda; 100 varas ... Patent issued to the heirs of Apolinario Miranda Apl. 28, 1877, for 1.77 acres.\" The row's map shape is a polygon of about 52 acres beside Tres Ojos de Agua in Santa Cruz (U.S. Census Bureau geocoder: Santa Cruz County), not a 100-vara lot in San Francisco. As with ND 003 (Aodhan's ruling of 2026-12-24), a shape that is not the row's land is removed and the row is carried unmapped. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-mesa-ojo-agua",
+   "name": "rancho-mesa-ojo-agua",
+   "field": "county",
+   "was": "(blank)",
+   "now": "San Francisco",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/264248): \"Case file for United States vs. The heirs of Apolinario Miranda, Ojo de Agua de Figueroa (also called 'Miranda Grant') [San Francisco County] ... Granted by José Sanchez, comandante of the presidio, Sept. 16, 1833, to Apolinario Miranda; 100 varas ... Patent issued to the heirs of Apolinario Miranda Apl. 28, 1877, for 1.77 acres.\" The case file's catalogue title gives the county; the mapped point (Santa Cruz County) was the wrong shape's. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-mesa-ojo-agua",
+   "name": "rancho-mesa-ojo-agua",
+   "field": "era",
+   "was": "unattributed",
+   "now": "figueroa",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/264248): \"Case file for United States vs. The heirs of Apolinario Miranda, Ojo de Agua de Figueroa (also called 'Miranda Grant') [San Francisco County] ... Granted by José Sanchez, comandante of the presidio, Sept. 16, 1833, to Apolinario Miranda; 100 varas ... Patent issued to the heirs of Apolinario Miranda Apl. 28, 1877, for 1.77 acres.\" The grant of 16 September 1833 was made in Figueroa's administration (Bancroft, History of California iii, Pioneer Register: Figueroa \"gov. and com. gen. of Cal. from Jan. 14, '33, to his death on Sept. 29, '35\"); the era labels the administration, not the signer. José Sánchez's office (commandant of the San Francisco presidio) is recorded in the granting-officer office. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-alcatraz",
+   "name": "rancho-alcatraz",
+   "field": "acres",
+   "was": "365",
+   "now": "(blank)",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/266041): \"Granted by Micheltorena Dec. 16, 1843, to José Y. Limantour; 3 islands totaling 365.76 acres (in 1941), and 1 league at Punta del Tiburon ... Rejected by the District Court Nov. 19, 1858, because of fraud.\" The 365 acres are the three islands together (Farallones, Alcatraz, Yerba Buena) and the league is Punta del Tiburón; neither is this row's, Alcatraz. The claim was rejected, so there is no patent area. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-alcatraz",
+   "name": "rancho-alcatraz",
+   "field": "leagues",
+   "was": "1",
+   "now": "(blank)",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/266041): \"Granted by Micheltorena Dec. 16, 1843, to José Y. Limantour; 3 islands totaling 365.76 acres (in 1941), and 1 league at Punta del Tiburon ... Rejected by the District Court Nov. 19, 1858, because of fraud.\" The 365 acres are the three islands together (Farallones, Alcatraz, Yerba Buena) and the league is Punta del Tiburón; neither is this row's, Alcatraz. The claim was rejected, so there is no patent area. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-san-luis-conzaga",
+   "name": "rancho-san-luis-conzaga",
+   "field": "county",
+   "was": "(blank)",
+   "now": "Merced",
+   "source": "Bowman's catalogue record (digicoll.lib.berkeley.edu/record/264448) is titled \"... San Luis Gonzaga [Merced and Santa Clara county]\". Of 41 sample points inside the row's mapped shape, 24 lie in Merced County and 17 in Santa Clara County (U.S. Census Bureau geocoder, 2026-12-25). The register gives a multi-county grant the county holding most of it. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "u-91",
+   "name": "u-91",
+   "field": "county",
+   "was": "Colusi",
+   "now": "Colusa",
+   "source": "\"Colusi\" is the 1850s spelling. Bowman (digicoll.lib.berkeley.edu/record/264412): \"In Colusa County 37,790.61 acres; in Yolo County 11,063.65 acres.\" The register gives a multi-county grant the modern county holding most of it. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "u-94",
+   "name": "u-94",
+   "field": "county",
+   "was": "Colusi",
+   "now": "Glenn",
+   "source": "\"Colusi\" is the 1850s spelling, and Glenn County was formed from it in 1891. Bowman (digicoll.lib.berkeley.edu/record/265475): \"In Glenn County 26,187.58 acres; in Colusa County 18,176.64 acres.\" The register gives a multi-county grant the modern county holding most of it. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-canada-rincon-en-rio-san-lorenco-santa-cruz",
+   "name": "rancho-canada-rincon-en-rio-san-lorenco-santa-cruz",
+   "field": "era",
+   "was": "pico",
+   "now": "micheltorena",
+   "source": "The row's year, 1843, is Micheltorena's grant: Bowman (digicoll.lib.berkeley.edu/record/269009): \"Granted (1) by Micheltorena July 10, 1843, provisionally, and (2) by Pico Apl. 21, 1846, in fee, to Pedro Sainsevain\". The era follows the administration of the row's year (as for Punta de Pinos); the year is kept, as the register keeps the first-dated year for other staged grants where the land-case record gives it, and Pico's grant remains listed in the granting-officer field. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason (vault: ranchos-decisions-2026-12-25).",
    "date": "2026-12-25"
   }
  ]

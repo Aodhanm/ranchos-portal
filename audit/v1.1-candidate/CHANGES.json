@@ -1492,6 +1492,13 @@
    "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
   },
   {
+   "id": "rancho-mesa-ojo-agua",
+   "field": "governor+grantor_office",
+   "from": "Jose Sanchez",
+   "to": "Jose Sanchez (military commandant)",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/264248): \"Case file for United States vs. The heirs of Apolinario Miranda, Ojo de Agua de Figueroa (also called 'Miranda Grant') [San Francisco County] ... Granted by José Sanchez"
+  },
+  {
    "id": "rancho-nicasio-2",
    "field": "grantee",
    "from": "Henry W. Hallack, James Black, and Benjamin R. Buckelew",
@@ -3186,13 +3193,6 @@
    "evidence": "errata 2026-12-23: Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/266136): \"Ex-Mission San Juan Capistrano [Orange County]\". The register's county field is the modern county. 'Los A"
   },
   {
-   "id": "u-49",
-   "field": "county",
-   "from": "",
-   "to": "San Francisco",
-   "evidence": "errata 2026-12-23: Bancroft Library catalogue record for the case file (digicoll.lib.berkeley.edu/record/265526): \"Lot, Mission Dolores [San Francisco County]\". The register's county field is the modern county."
-  },
-  {
    "id": "u-51",
    "field": "county",
    "from": "Santa Clara",
@@ -4626,6 +4626,83 @@
    "from": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on",
    "to": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer",
    "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/265793): \"Patent issued to Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on Apl. 29, 1865\". The word \"on\" belongs to the date and had been "
+  },
+  {
+   "id": "u-49",
+   "field": "bancroft_scan_url",
+   "from": "https://digicoll.lib.berkeley.edu/record/265526",
+   "to": "",
+   "evidence": "errata 2026-12-25: Hoffman (1862), claim 89: \"89, 166, N. D., 550. James G. Morehead, claimant for Carmel, 10 square leagues, granted May 4th, 1846, by Pio Pico to William Knight\", which matches this row's name, year, gr"
+  },
+  {
+   "id": "u-49",
+   "field": "glo_patent_no",
+   "from": "157",
+   "to": "",
+   "evidence": "errata 2026-12-25: Hoffman (1862), claim 89: \"89, 166, N. D., 550. James G. Morehead, claimant for Carmel, 10 square leagues, granted May 4th, 1846, by Pio Pico to William Knight\", which matches this row's name, year, gr"
+  },
+  {
+   "id": "rancho-mesa-ojo-agua",
+   "field": "mapped",
+   "from": "yes",
+   "to": "no",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/264248): \"Case file for United States vs. The heirs of Apolinario Miranda, Ojo de Agua de Figueroa (also called 'Miranda Grant') [San Francisco County] ... Gran"
+  },
+  {
+   "id": "rancho-mesa-ojo-agua",
+   "field": "county",
+   "from": "",
+   "to": "San Francisco",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/264248): \"Case file for United States vs. The heirs of Apolinario Miranda, Ojo de Agua de Figueroa (also called 'Miranda Grant') [San Francisco County] ... Gran"
+  },
+  {
+   "id": "rancho-mesa-ojo-agua",
+   "field": "era",
+   "from": "unattributed",
+   "to": "figueroa",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/264248): \"Case file for United States vs. The heirs of Apolinario Miranda, Ojo de Agua de Figueroa (also called 'Miranda Grant') [San Francisco County] ... Gran"
+  },
+  {
+   "id": "rancho-alcatraz",
+   "field": "acres",
+   "from": "365",
+   "to": "",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/266041): \"Granted by Micheltorena Dec. 16, 1843, to José Y. Limantour; 3 islands totaling 365.76 acres (in 1941), and 1 league at Punta del Tiburon ... Rejected"
+  },
+  {
+   "id": "rancho-alcatraz",
+   "field": "leagues",
+   "from": "1",
+   "to": "",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/266041): \"Granted by Micheltorena Dec. 16, 1843, to José Y. Limantour; 3 islands totaling 365.76 acres (in 1941), and 1 league at Punta del Tiburon ... Rejected"
+  },
+  {
+   "id": "rancho-san-luis-conzaga",
+   "field": "county",
+   "from": "",
+   "to": "Merced",
+   "evidence": "errata 2026-12-25: Bowman's catalogue record (digicoll.lib.berkeley.edu/record/264448) is titled \"... San Luis Gonzaga [Merced and Santa Clara county]\". Of 41 sample points inside the row's mapped shape, 24 lie in Merced"
+  },
+  {
+   "id": "u-91",
+   "field": "county",
+   "from": "Colusi",
+   "to": "Colusa",
+   "evidence": "errata 2026-12-25: \"Colusi\" is the 1850s spelling. Bowman (digicoll.lib.berkeley.edu/record/264412): \"In Colusa County 37,790.61 acres; in Yolo County 11,063.65 acres.\" The register gives a multi-county grant the modern "
+  },
+  {
+   "id": "u-94",
+   "field": "county",
+   "from": "Colusi",
+   "to": "Glenn",
+   "evidence": "errata 2026-12-25: \"Colusi\" is the 1850s spelling, and Glenn County was formed from it in 1891. Bowman (digicoll.lib.berkeley.edu/record/265475): \"In Glenn County 26,187.58 acres; in Colusa County 18,176.64 acres.\" The r"
+  },
+  {
+   "id": "rancho-canada-rincon-en-rio-san-lorenco-santa-cruz",
+   "field": "era",
+   "from": "pico",
+   "to": "micheltorena",
+   "evidence": "errata 2026-12-25: The row's year, 1843, is Micheltorena's grant: Bowman (digicoll.lib.berkeley.edu/record/269009): \"Granted (1) by Micheltorena July 10, 1843, provisionally, and (2) by Pico Apl. 21, 1846, in fee, to Ped"
   }
  ],
  "deferred_for_a_human": [
@@ -4796,10 +4873,10 @@
   }
  ],
  "tally": {
-  "errata: applied": 448,
-  "applied": 211,
+  "errata: applied": 458,
+  "applied": 212,
   "errata: already so": 179,
-  "grantor office recorded": 57,
+  "grantor office recorded": 58,
   "scotus citation added": 27,
   "errata: overrides an earlier staged value": 22,
   "deferred: correction is prose, not a value": 15,

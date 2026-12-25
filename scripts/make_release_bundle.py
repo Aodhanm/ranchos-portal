@@ -55,7 +55,7 @@ def main(dep_dir, out_dir, date):
              "adjudication outcome": "outcome", "acres": "acres", "patent acres": "patent_acres",
              "patent date": "patent_date", "name": "name", "leagues": "leagues",
              "glo patent no": "glo_patent_no", "era": "era", "land case": "land_case"}
-    LABEL["county"] = "county"; LABEL["supreme court citation"] = "scotus_cite"; LABEL["mapped"] = "mapped"
+    LABEL["county"] = "county"; LABEL["supreme court citation"] = "scotus_cite"; LABEL["mapped"] = "mapped"; LABEL["bancroft scan url"] = "bancroft_scan_url"
     for e in errata:  # the disclosed record; combined with the builder's own evidence
         fl = e["field"].lower()
         if fl == "patent" and e["source"].startswith("Encoding fault"):
@@ -98,7 +98,7 @@ def main(dep_dir, out_dir, date):
     odd = sorted(c for c in cvals if c in ("various", "Colusi"))
     counties = len(cvals - set(odd))
     county_note = ("; " + ", ".join(f"{sum(1 for r in rows if r['county'] == c)} rows carry '{c}'" for c in odd)
-                   + ", left for a ruling") if odd else ""
+                   + " (claims to lands at many missions, so no single county)") if odd else ""
     both = [r for r in rows if r["acres"] and r["patent_acres"]]
     agree = sum(1 for r in both if abs(float(r["patent_acres"].replace(",", "")) - float(r["acres"])) <= 1)
     added_scotus = sum(1 for c in changes if c["field"] == "scotus_cite" and not c["v1_0"])

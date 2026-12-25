@@ -36,7 +36,7 @@
 <h3>1. Boundaries (the mapped polygons)</h3>
 <p><strong>Source.</strong> The reconstructed grant boundaries come from the <strong>ECAI / UCSD Spanish and Mexican Land Grants dataset</strong>, surfaced through the "California Land Grants" ArcGIS project, which in turn compiles the boundaries from the <strong>U.S. Public Land Survey plats</strong> and the confirmed-survey record. Every mapped grant carries this line verbatim in its <code>sources</code> array:</p>
 <blockquote>"Boundary &amp; land-case data: ECAI/UCSD Spanish &amp; Mexican Land Grants (via the California Land Grants ArcGIS project)"</blockquote>
-<p><strong>Derivation.</strong> Each polygon is stored as a latitude/longitude ring on the feature object (<code>polygon</code>), with a representative point (<code>coords</code>) for the pin. Grants are colored by the granting governor's era via the <code>layer</code> field (Spanish, Echeandía, Figueroa, the 1835–36 interim, Alvarado, Micheltorena, Pío Pico, plus pueblo, mission, and presidio classes, and an "unattributed" class for grants whose governor is still to be confirmed). Of the 534 mapped features, 529 carry a boundary polygon; the remaining few are placed by point only.</p>
+<p><strong>Derivation.</strong> Each polygon is stored as a latitude/longitude ring on the feature object (<code>polygon</code>), with a representative point (<code>coords</code>) for the pin. Grants are colored by the granting governor's era via the <code>layer</code> field (Spanish, Echeandía, Figueroa, the 1835–36 interim, Alvarado, Micheltorena, Pío Pico, plus pueblo, mission, and presidio classes, and an "unattributed" class for grants whose governor is still to be confirmed). Of the 533 mapped features, 528 carry a boundary polygon; the remaining few are placed by point only.</p>
 <p><strong>Known limits and caveats.</strong></p>
 <ul>
 <li>These are <strong>surveyed reconstructions, not legal lines.</strong> They approximate the confirmed exterior of each grant as later run by U.S. deputy surveyors; they are not the diseño's own sketch, not the modern parcel fabric, and not suitable for boundary determination. The portal's own legend states this plainly: <em>"Boundaries: ECAI/UCSD survey reconstruction. Records: Hoffman 1862 + Bancroft. Not for legal or boundary determination."</em></li>
@@ -104,11 +104,11 @@
 <p>| Finding-aid case files | ~857 | Case <em>files</em> enumerated by the Bancroft land-case finding aid. Includes duplicates, town-lot and mission preemption claims, and non-rancho matters. Reported figure, external to our datasets; treat as approximate. | Bancroft / OAC finding aid |</p>
 <p>| Hoffman claims | <strong>813</strong> | The private land <em>claims</em> Hoffman tabulates, numbered 1 to 813 by Commission docket. The Commission confirmed 514, rejected 280 and discontinued 19; after appeal roughly 594 to 604 stood confirmed. One claim per docket line. | Hoffman 1862, Appendix, Table of Land Claims, pp. 1-109; tallies from Hittell III, 695 and Morrow 1923 |</p>
 <p>| Distinct grants | ~800 | Distinct underlying <em>grants</em>. Fewer than claims because one grant could generate several claims (and a few claims covered fractions of a grant). Approximate; not a stored field. | Derived estimate |</p>
-<p>| Register rows | <strong>672</strong> | Rows in <code>register-data.json</code>: 534 mapped + 138 unmapped. The portal's working register of grant-level entries. | register-data.json (verified) |</p>
+<p>| Register rows | <strong>672</strong> | Rows in <code>register-data.json</code>: 533 mapped + 139 unmapped. The portal's working register of grant-level entries. | register-data.json (verified) |</p>
 <p>| Index rows | <em>withdrawn</em> | An earlier build, <code>ranchos-index.json</code> (662 rows: 524 mapped, 138 unmapped), was superseded by the register above and is no longer published; the file now returns 404. The row is kept here so that anyone who cited the 662 figure can see what became of it. | superseded 2026-09-16 |</p>
-<p>| Mapped grants | <strong>534</strong> | Features in <code>ranchos-experimental.json</code> that carry a boundary/point on the map (510 ranchos, 13 ex-mission, 7 pueblo, 4 presidio). | ranchos-experimental.json (verified) |</p>
-<p><strong>Version drift is real and worth stating openly.</strong> The three "mapped" numbers you will see on the portal (<strong>510</strong>, <strong>524</strong>, <strong>535</strong>) are the same quantity at three build dates, not three different things. The current data is <strong>534</strong> (the experimental layer and the register agree; it was 535 until 24 December 2026, when the wrong shape of the duplicate row ND 003 was removed). The <strong>524</strong> in the index and the <strong>510</strong> were stale text from earlier builds and were corrected on 16 September 2026; the legend and abstract then read 535 mapped, 530 of them with a reconstructed boundary (534 and 529 since 24 December 2026). Similarly the register's <strong>672</strong> rows supersede the index's <strong>662</strong>. When the site quotes a headline figure it should quote the register/experimental pair (672 total, 534 mapped) and update the older strings to match.</p>
-<p>Two ratios worth keeping straight: <strong>534 of the ~800 grants are drawn</strong> (roughly two-thirds), and separately <strong>1,870 diseño images across 1,396 records</strong> are catalogued. Those describe different collections and are unrelated to each other.</p>
+<p>| Mapped grants | <strong>533</strong> | Features in <code>ranchos-experimental.json</code> that carry a boundary/point on the map (509 ranchos, 13 ex-mission, 7 pueblo, 4 presidio). | ranchos-experimental.json (verified) |</p>
+<p><strong>Version drift is real and worth stating openly.</strong> The three "mapped" numbers you will see on the portal (<strong>510</strong>, <strong>524</strong>, <strong>535</strong>) are the same quantity at three build dates, not three different things. The current data is <strong>533</strong> (the experimental layer and the register agree; it was 535 until 24 December 2026, when the wrong shape of the duplicate row ND 003 was removed, and 534 until 25 December 2026, when the wrong shape of Mesa de Ojo de Agua, ND 401, was removed). The <strong>524</strong> in the index and the <strong>510</strong> were stale text from earlier builds and were corrected on 16 September 2026; the legend and abstract then read 535 mapped, 530 of them with a reconstructed boundary (533 and 528 since 25 December 2026). Similarly the register's <strong>672</strong> rows supersede the index's <strong>662</strong>. When the site quotes a headline figure it should quote the register/experimental pair (672 total, 533 mapped) and update the older strings to match.</p>
+<p>Two ratios worth keeping straight: <strong>533 of the ~800 grants are drawn</strong> (roughly two-thirds), and separately <strong>1,870 diseño images across 1,396 records</strong> are catalogued. Those describe different collections and are unrelated to each other.</p>
 <hr>
 <h3>7. Standard reference works to consult alongside this portal</h3>
 <p>A researcher tracing a specific rancho should treat the portal as a finding aid and confirm particulars against the printed authorities. Full citations:</p>
@@ -152,14 +152,14 @@
 below were measured from the portal's own files at build time, so they follow the data.</p>
 <ul class="plain src">
 <li><b>The register, 672 claims.</b> The spine. 662 carry a land-case number,
-558 a General Land Office map number, 654 a link to the Bancroft case scan,
+557 a General Land Office map number, 653 a link to the Bancroft case scan,
 and 43 a Supreme Court citation. Built from Hoffman (1862) for adjudication, Bowman's
 <i>Index</i> for the concordance of grant to docket to file, and the Bancroft finding aid for
 the case scans.</li>
-<li><b>The mapped boundaries, 534 of those claims (529 polygons).</b> Boundary
-geometry is not ours: 526 features cite the ECAI/UCSD <i>Spanish and Mexican Land
+<li><b>The mapped boundaries, 533 of those claims (528 polygons).</b> Boundary
+geometry is not ours: 525 features cite the ECAI/UCSD <i>Spanish and Mexican Land
 Grants of California</i> dataset, and each carries its land-case file alongside. The remaining
-138 register entries have no surviving boundary and are listed unmapped rather than
+139 register entries have no surviving boundary and are listed unmapped rather than
 invented. A handful of features (presidios, Branciforte, a rejected claim fitted to its survey)
 are traced from named sources and say so in the feature itself.</li>
 <li><b>The dise&#241;os, 1,870 sheets across 38 county groups.</b> Manuscript grant maps
