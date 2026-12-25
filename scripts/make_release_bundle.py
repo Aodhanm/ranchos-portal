@@ -228,7 +228,7 @@ here is the set that can be documented from the sources below.
 |---|---|---|
 | `id` | {f_id} | Stable slug, also the portal page key (`/r/<id>.html`). |
 | `name` | {f_name} | Rancho name as carried in the land-case record. |
-| `year` | {f_year} | Year of the definitive grant. |
+| `year` | {f_year} | Year of the definitive grant. For a grant made in stages (a provisional concession, then a title), a few rows give the year of the first stage, as Hoffman's 1862 appendix dates the claim; Bowman's index notes in the linked catalogue records give every stage. |
 | `era` | {f_era} | Granting regime: `spanish`, `arguello` (Solá and Argüello, Mexican period, 1822-1825), `echeandia`, `victoria` (1831), `figueroa`, `interim` (Gutierrez, Chico, Castro 1835-36), `alvarado`, `micheltorena`, `pico`, plus the institutional classes `mission`, `pueblo`, `presidio`, and `unattributed` where the granting governor is not yet confirmed. It labels the administration in which the grant was made, not the individual who signed. |
 | `governor` | {f_governor} | The person who made the definitive grant, normally the governor. v1.0.0 recorded the sitting governor even where someone else made the grant; in v1.1.0 the {f_grantor_office} grants whose granting officer has been checked name the actual grantor (14 against the case file; the others from Bowman's index notes and Bancroft's account of the officers' terms), and `grantor_office` gives the office. Where an original concession was later subdivided, the subdivision's grantor is used. |
 | `grantee` | {f_grantee} | Grantee named in the grant. |
