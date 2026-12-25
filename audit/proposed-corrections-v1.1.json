@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 561,
+ "count": 568,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -3367,6 +3367,48 @@
    "field": "grantee",
    "from": "José de Jesús Vallejo",
    "to_note": "José Ignacio Vallejo (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-san-antonio-1",
+   "field": "era",
+   "from": "micheltorena",
+   "to_note": "spanish (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-san-antonio-5",
+   "field": "era",
+   "from": "micheltorena",
+   "to_note": "spanish (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "u-83",
+   "field": "era",
+   "from": "pico",
+   "to_note": "alvarado (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-milpitas",
+   "field": "granting governor",
+   "from": "the interim government",
+   "to_note": "Jose Castro (acting governor) (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-rincon-bueyes",
+   "field": "grantee",
+   "from": "Bernardo Higuera",
+   "to_note": "Bernardo Higuera and Camilo Lopez (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-shoquel",
+   "field": "patent acres",
+   "from": "1,668.02",
+   "to_note": "1,668.03 (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-arroyo-seco-1",
+   "field": "patent",
+   "from": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on; Aug. 29, 1863; 48,857.52",
+   "to_note": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer; Aug. 29, 1863; 48,857.52 acres (2026-12-25). Added 2026-12-25."
   }
  ]
 }

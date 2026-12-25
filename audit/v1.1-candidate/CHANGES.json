@@ -1394,6 +1394,104 @@
    "evidence": "Bowman (digicoll.lib.berkeley.edu/record/265461): \"(2) by Castro Sept. 18, 1835, to Jose Antonio Sanchez\"; Hoffman (1862), claim 97: \"granted September 18th, 1835, by José Castro to Jose Sanchez\". José Castro made the gr"
   },
   {
+   "id": "rancho-milpitas",
+   "field": "governor+grantor_office",
+   "from": "the interim government",
+   "to": "Jose Castro (acting governor)",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/264424): \"Granted by Castro (1) Sept. 25, 1835, 0.5 league, by name, and (2) Oct. 2, 1835, another 0.5 league, by name to José María Alviso\"; Hoffman (1862), claim 141: \"granted S"
+  },
+  {
+   "id": "rancho-rincon-bueyes",
+   "field": "governor+grantor_office",
+   "from": "Jose de la Guerra y Noriega",
+   "to": "Jose de la Guerra y Noriega (military commandant)",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/265870): \"Granted by Jose de la Guerra y Noreiago, comandante, Dec. 7, 1821, to Bernardo Higuera and Camilo Lopez; ⅗ of a league, by name.\" De la Guerra was comandante of the Sant"
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "field": "governor+grantor_office",
+   "from": "Gutierrez",
+   "to": "Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "rancho-corral-tierra-1",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "rancho-pescadero",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "rancho-salinas",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "rancho-san-joaquin-2",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "u-13",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "u-22",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "u-25",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "u-62",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "u-72",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "u-106",
+   "field": "governor+grantor_office",
+   "from": "Gutierrez",
+   "to": "Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
+   "id": "u-119",
+   "field": "governor+grantor_office",
+   "from": "Nicolas Gutierrez",
+   "to": "Nicolas Gutierrez (acting governor)",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's "
+  },
+  {
    "id": "rancho-nicasio-2",
    "field": "grantee",
    "from": "Henry W. Hallack, James Black, and Benjamin R. Buckelew",
@@ -4486,6 +4584,48 @@
    "from": "José de Jesús Vallejo",
    "to": "José Ignacio Vallejo",
    "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/266074): \"... all grants to Jose Ignacio Vallejo; 2 leagues, by name ... Claim filed by Jose de Jesus Vallejo Mar. 2, 1852.\" Hoffman (1862), Appendix p. 12, cla"
+  },
+  {
+   "id": "rancho-san-antonio-1",
+   "field": "era",
+   "from": "micheltorena",
+   "to": "spanish",
+   "evidence": "errata 2026-12-25: The row's year, 1820, is Solá's grant: Bowman (digicoll.lib.berkeley.edu/record/265459): \"Granted (1) by Sola Aug. 3, 1820, and (2) by Arguello Oct. 18, 1822, and Aug. 30, 1823, and (3) by Micheltorena"
+  },
+  {
+   "id": "rancho-san-antonio-5",
+   "field": "era",
+   "from": "micheltorena",
+   "to": "spanish",
+   "evidence": "errata 2026-12-25: The row's year, 1820, is Solá's grant: Bowman (digicoll.lib.berkeley.edu/record/264410): \"Granted (1) by Sola Aug. 3, 1820, and (2) by Arguello Oct. 18, 1822, and Aug. 30, 1823, and (3) by Micheltorena"
+  },
+  {
+   "id": "u-83",
+   "field": "era",
+   "from": "pico",
+   "to": "alvarado",
+   "evidence": "errata 2026-12-25: The row's year, 1842, is Alvarado's grant: Bowman (digicoll.lib.berkeley.edu/record/267540): \"Granted (1) by Alvado May 9, 1842, 1 league, and (2) by Pico Mar. 28, 1846, 3 leagues augmentation, both gr"
+  },
+  {
+   "id": "rancho-rincon-bueyes",
+   "field": "grantee",
+   "from": "Bernardo Higuera",
+   "to": "Bernardo Higuera and Camilo Lopez",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/265870): \"Granted by Jose de la Guerra y Noreiago, comandante, Dec. 7, 1821, to Bernardo Higuera and Camilo Lopez; ⅗ of a league, by name.\" The register named o"
+  },
+  {
+   "id": "rancho-shoquel",
+   "field": "patent_acres",
+   "from": "1,668.02",
+   "to": "1,668.03",
+   "evidence": "errata 2026-12-25: Annual Report of the Commissioner of the General Land Office, FY1881, table H H, p. 547: \"Shoquel ... 1668.03\"; Corrected Report of Spanish and Mexican Grants in California (State Surveyor-General, 188"
+  },
+  {
+   "id": "rancho-arroyo-seco-1",
+   "field": "patent_to",
+   "from": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on",
+   "to": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/265793): \"Patent issued to Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on Apl. 29, 1865\". The word \"on\" belongs to the date and had been "
   }
  ],
  "deferred_for_a_human": [
@@ -4656,10 +4796,10 @@
   }
  ],
  "tally": {
-  "errata: applied": 442,
-  "applied": 197,
-  "errata: already so": 176,
-  "grantor office recorded": 43,
+  "errata: applied": 448,
+  "applied": 211,
+  "errata: already so": 179,
+  "grantor office recorded": 57,
   "scotus citation added": 27,
   "errata: overrides an earlier staged value": 22,
   "deferred: correction is prose, not a value": 15,

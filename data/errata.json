@@ -5051,6 +5051,69 @@
    "now": "José Ignacio Vallejo",
    "source": "Bowman (digicoll.lib.berkeley.edu/record/266074): \"... all grants to Jose Ignacio Vallejo; 2 leagues, by name ... Claim filed by Jose de Jesus Vallejo Mar. 2, 1852.\" Hoffman (1862), Appendix p. 12, claim 85: \"José de Jesus Vallejo, claimant for Bolsa de San Cayetano ... granted October 25th, 1824, by Arguello, and October 13th, 1834, by José Figueroa, to Ignacio Vallejo\". José de Jesús Vallejo was the claimant before the Land Commission and the patentee, not the grantee.",
    "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-san-antonio-1",
+   "name": "rancho-san-antonio-1",
+   "field": "era",
+   "was": "micheltorena",
+   "now": "spanish",
+   "source": "The row's year, 1820, is Solá's grant: Bowman (digicoll.lib.berkeley.edu/record/265459): \"Granted (1) by Sola Aug. 3, 1820, and (2) by Arguello Oct. 18, 1822, and Aug. 30, 1823, and (3) by Micheltorena Feb. 14, 1844, all grants to Luis Maria Peralta\". The era labels the administration of the row's year (the rule applied to Punta de Pinos and Bolsa Nueva y Moro Cojo), so 'spanish', not 'micheltorena'; the later grants remain listed in the granting-officer field. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-san-antonio-5",
+   "name": "rancho-san-antonio-5",
+   "field": "era",
+   "was": "micheltorena",
+   "now": "spanish",
+   "source": "The row's year, 1820, is Solá's grant: Bowman (digicoll.lib.berkeley.edu/record/264410): \"Granted (1) by Sola Aug. 3, 1820, and (2) by Arguello Oct. 18, 1822, and Aug. 30, 1823, and (3) by Micheltorena Feb. 14, 1844, all grants to Luis Maria Peralta\". The era labels the administration of the row's year (the rule applied to Punta de Pinos and Bolsa Nueva y Moro Cojo), so 'spanish', not 'micheltorena'; the later grants remain listed in the granting-officer field. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "u-83",
+   "name": "u-83",
+   "field": "era",
+   "was": "pico",
+   "now": "alvarado",
+   "source": "The row's year, 1842, is Alvarado's grant: Bowman (digicoll.lib.berkeley.edu/record/267540): \"Granted (1) by Alvado May 9, 1842, 1 league, and (2) by Pico Mar. 28, 1846, 3 leagues augmentation, both grants to Mariano Bonilla\". The era follows the administration of the row's year, so 'alvarado', not 'pico' (the companion row rancho-huerhuero, same claim, is already 1842 / alvarado). Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-milpitas",
+   "name": "rancho-milpitas",
+   "field": "granting governor",
+   "was": "the interim government",
+   "now": "Jose Castro (acting governor)",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/264424): \"Granted by Castro (1) Sept. 25, 1835, 0.5 league, by name, and (2) Oct. 2, 1835, another 0.5 league, by name to José María Alviso\"; Hoffman (1862), claim 141: \"granted September 23d, 1835, by Jose Castro to J. M. Alviso\". Both name José Castro, who held the civil government ad interim (Bancroft, History of California iii: Figueroa's order of 29 August 1835; Castro \"ruled until January 1836\", p. 300). The era stays 'interim': the row describes the whole league, which was complete only with the second half-league granted on 2 October 1835, after Figueroa's death on 29 September (Hoffman's single date, 23 September, is noted). Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-rincon-bueyes",
+   "name": "rancho-rincon-bueyes",
+   "field": "grantee",
+   "was": "Bernardo Higuera",
+   "now": "Bernardo Higuera and Camilo Lopez",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/265870): \"Granted by Jose de la Guerra y Noreiago, comandante, Dec. 7, 1821, to Bernardo Higuera and Camilo Lopez; ⅗ of a league, by name.\" The register named only the first grantee. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-shoquel",
+   "name": "rancho-shoquel",
+   "field": "patent acres",
+   "was": "1,668.02",
+   "now": "1,668.03",
+   "source": "Annual Report of the Commissioner of the General Land Office, FY1881, table H H, p. 547: \"Shoquel ... 1668.03\"; Corrected Report of Spanish and Mexican Grants in California (State Surveyor-General, 1886), p. 17: \"215 Shoquel ... Martina Castro ... 1,668.03 Patented March 19, 1860\" (both read from the page images). Both government tables agree against the register's 1,668.02 (Bowman's figure), which is the register's rule for correcting a patent area.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-arroyo-seco-1",
+   "name": "rancho-arroyo-seco-1",
+   "field": "patent",
+   "was": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on; Aug. 29, 1863; 48,857.52",
+   "now": "Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer; Aug. 29, 1863; 48,857.52 acres",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/265793): \"Patent issued to Jospeh M. Moss, H.W. Carpentier, Edward F. Beal, and Herman Wholer on Apl. 29, 1865\". The word \"on\" belongs to the date and had been split into the patentee field (the same fault as other patentee names split into the date field). The names keep Bowman's spelling; the date and area are unchanged (the date was corrected to Aug. 29, 1863 from the two government tables, 2026-12-23).",
+   "date": "2026-12-25"
   }
  ]
 }

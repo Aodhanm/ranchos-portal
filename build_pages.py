@@ -426,7 +426,7 @@ def main():
             body.append('</ul>')
 
         sib = [x for x in by_county.get(county, []) if x['id'] != rid][:14]
-        if sib:
+        if sib and county:  # 2026-12-25: no 'Other grants in  County' heading for a blank county
             body.append(f'<h2>Other grants in {esc(county)} County</h2><ul class="plain cols">')
             for x in sib:
                 body.append(f'<li><a href="/r/{x["id"]}.html">{esc(x["name"])}</a>'

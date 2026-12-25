@@ -11,7 +11,7 @@
  },
  "era_rule": "The register's era column labels the ADMINISTRATION in which the grant was made, not the individual who signed. So the ten Jimeno rows keep era 'alvarado', because Jimeno held the executive ad interim inside Alvarado's governorship, and rancho-brea keeps era 'echeandia' although an alcalde made the grant. era moves only when the corrected year moves the grant into a different administration, which happens twice here.",
  "method": "Each of the 17 deferred office corrections was given to an independent verifier with the case-file quotations and the full local text of Bancroft's History of California, and instructed to try to REFUTE the correction. None was refuted. Every one was then cross-checked a third time against Hoffman's printed appendix, which is an independent source the verifiers did not have. 14 are applied here; 3 are held back because the sources disagree with each other or the row is compound.",
- "applied": 43,
+ "applied": 57,
  "deferred": 2,
  "records": [
   {
@@ -492,6 +492,160 @@
    "also_changes_why": "",
    "bancroft_supports": true,
    "confidence": "high (2026-12-24)"
+  },
+  {
+   "id": "rancho-milpitas",
+   "grantor_name": "Jose Castro",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/264424): \"Granted by Castro (1) Sept. 25, 1835, 0.5 league, by name, and (2) Oct. 2, 1835, another 0.5 league, by name to José María Alviso\"; Hoffman (1862), claim 141: \"granted September 23d, 1835, by Jose Castro to J. M. Alviso\". Both name José Castro, who held the civil government ad interim (Bancroft, History of California iii: Figueroa's order of 29 August 1835; Castro \"ruled until January 1836\", p. 300).",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "rancho-rincon-bueyes",
+   "grantor_name": "Jose de la Guerra y Noriega",
+   "office": "military commandant",
+   "office_verbatim": "",
+   "evidence": "Bowman (digicoll.lib.berkeley.edu/record/265870): \"Granted by Jose de la Guerra y Noreiago, comandante, Dec. 7, 1821, to Bernardo Higuera and Camilo Lopez; ⅗ of a league, by name.\" De la Guerra was comandante of the Santa Barbara presidio, not governor.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "rancho-san-joaquin",
+   "grantor_name": "Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "rancho-corral-tierra-1",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "rancho-pescadero",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "rancho-salinas",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "rancho-san-joaquin-2",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "u-13",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "u-22",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "u-25",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "u-62",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "u-72",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "u-106",
+   "grantor_name": "Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
+  },
+  {
+   "id": "u-119",
+   "grantor_name": "Nicolas Gutierrez",
+   "office": "acting governor",
+   "office_verbatim": "",
+   "evidence": "Bancroft, History of California iii, Pioneer Register s.v. Gutierrez (Nicolás): \"acting com. gen. Oct. 8, '35, to Jan. 2, '36, and from that date gefe pol. and com. gen. to May 3d ... again gov. and com. gen. on Chico's departure from Sept. 6th to his own overthrow by Alvarado on Nov. 4, '36\"; and p. 422: the offices of comandante general and gefe político \"were formally turned over by Gutierrez to Chico\" on 2–3 May 1836. Gutiérrez held the government ad interim in both terms and was never the appointed governor. The grant's own date (Bowman) falls in one of those terms.",
+   "also_changes": [],
+   "also_changes_why": "",
+   "bancroft_supports": true,
+   "confidence": "high (2026-12-25)"
   }
  ],
  "still_deferred": [
