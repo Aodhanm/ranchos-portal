@@ -5033,6 +5033,24 @@
    "now": "Felipe",
    "source": "Bowman (digicoll.lib.berkeley.edu/record/267521): \"Granted by Pico Apl. 19, 1845, to Felipe, Indian; 350 by 300 varas. Claim filed by Jose Domingo Nov. 8, 1852.\" Hoffman (1862), claim 467: \"José Domingo, claimant for 350 by 250 varas, near San Gabriel, in Los Angeles county, granted April 1845, by Pio Pico to Felipe\". José Domingo was the claimant before the Land Commission and the patentee (1871), not the grantee.",
    "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-sobrante-san-jacinto",
+   "name": "rancho-sobrante-san-jacinto",
+   "field": "grantee",
+   "was": "José Antonio Aguirre",
+   "now": "María del Rosario Estudillo de Aguirre",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/265828): \"Granted by Pico May 9, 1846, to Maria del Rosario Estudillo de Aguirre; about 5 leagues, a sobrante, by name. Claim filed by Jose Antonio Aguirre for his wife Mar. 23, 1852.\" Hoffman (1862), Appendix pp. 16–17, claim 116: \"José Antonio Aguirre, in right of his wife, claimant for Sobrante of Jacinto Viejo y Nuevo, 5 square leagues, in San Diego county, granted May 9th, 1846, by Pio Pico to Maria del Rosario Estudillo de Aguirre\". José Antonio Aguirre claimed in right of his wife; the patent (1867) was issued to her, as the row's patentee field already records.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "name": "rancho-bolsa-san-cayetano",
+   "field": "grantee",
+   "was": "José de Jesús Vallejo",
+   "now": "José Ignacio Vallejo",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/266074): \"... all grants to Jose Ignacio Vallejo; 2 leagues, by name ... Claim filed by Jose de Jesus Vallejo Mar. 2, 1852.\" Hoffman (1862), Appendix p. 12, claim 85: \"José de Jesus Vallejo, claimant for Bolsa de San Cayetano ... granted October 25th, 1824, by Arguello, and October 13th, 1834, by José Figueroa, to Ignacio Vallejo\". José de Jesús Vallejo was the claimant before the Land Commission and the patentee, not the grantee.",
+   "date": "2026-12-25"
   }
  ]
 }

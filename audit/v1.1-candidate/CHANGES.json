@@ -4472,6 +4472,20 @@
    "from": "José Domingo",
    "to": "Felipe",
    "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/267521): \"Granted by Pico Apl. 19, 1845, to Felipe, Indian; 350 by 300 varas. Claim filed by Jose Domingo Nov. 8, 1852.\" Hoffman (1862), claim 467: \"José Doming"
+  },
+  {
+   "id": "rancho-sobrante-san-jacinto",
+   "field": "grantee",
+   "from": "José Antonio Aguirre",
+   "to": "María del Rosario Estudillo de Aguirre",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/265828): \"Granted by Pico May 9, 1846, to Maria del Rosario Estudillo de Aguirre; about 5 leagues, a sobrante, by name. Claim filed by Jose Antonio Aguirre for "
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "field": "grantee",
+   "from": "José de Jesús Vallejo",
+   "to": "José Ignacio Vallejo",
+   "evidence": "errata 2026-12-25: Bowman (digicoll.lib.berkeley.edu/record/266074): \"... all grants to Jose Ignacio Vallejo; 2 leagues, by name ... Claim filed by Jose de Jesus Vallejo Mar. 2, 1852.\" Hoffman (1862), Appendix p. 12, cla"
   }
  ],
  "deferred_for_a_human": [
@@ -4642,7 +4656,7 @@
   }
  ],
  "tally": {
-  "errata: applied": 440,
+  "errata: applied": 442,
   "applied": 197,
   "errata: already so": 176,
   "grantor office recorded": 43,

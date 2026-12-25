@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 559,
+ "count": 561,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -3355,6 +3355,18 @@
    "field": "grantee",
    "from": "José Domingo",
    "to_note": "Felipe (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-sobrante-san-jacinto",
+   "field": "grantee",
+   "from": "José Antonio Aguirre",
+   "to_note": "María del Rosario Estudillo de Aguirre (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-bolsa-san-cayetano",
+   "field": "grantee",
+   "from": "José de Jesús Vallejo",
+   "to_note": "José Ignacio Vallejo (2026-12-25). Added 2026-12-25."
   }
  ]
 }
