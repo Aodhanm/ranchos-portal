@@ -1,4 +1,4 @@
-/* California History Maps: shared map engine (v2, 2026-07-14)
+/* Atlas of Alta California: shared map engine (v2, 2026-07-14)
    Renders a map page from a data/*.json file. See data/schema.md.
    Vanilla JS + Leaflet (pinned CDN, loaded by the shell page). */
 (function () {
@@ -265,7 +265,7 @@
   function showCite(data) {
     var today = new Date().toISOString().slice(0, 10);
     var url = location.href.split('#')[0];
-    var txt = 'Coyne, Aodhan. “' + data.title + '.” California History Maps. ' +
+    var txt = 'Coyne, Aodhan. “' + data.title + '.” Atlas of Alta California. ' +
       'Interactive map. Last updated ' + (data.last_updated || today) + '. ' + url +
       ' (accessed ' + today + ').';
     var box = document.getElementById('cite-box');
@@ -291,7 +291,7 @@
   // ---------- init ----------
   function init(data) {
     state.data = data;
-    document.title = data.title + ' · California History Maps';
+    document.title = data.title + ' · Atlas of Alta California';
     var h = document.getElementById('map-title');
     if (h) h.textContent = data.title;
     var sub = document.getElementById('map-subtitle');

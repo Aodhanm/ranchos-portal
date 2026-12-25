@@ -9,7 +9,7 @@ All of these sites are the work of one person: Aodhan Coyne (historian of early 
 - https://archivesofcalifornia.com/ — Archives of California: item-level calendar of BANC MSS C-A (Savage transcripts), ~35,000 records, 63 volumes, DOI 10.5281/zenodo.21327098
 - https://ranchos.archivesofcalifornia.com/ — Ranchos of California: all Spanish and Mexican land grants, DOI 10.5281/zenodo.22185500
 - https://ships.archivesofcalifornia.com/ — California Ship Registry, 1769–1846, DOI 10.5281/zenodo.22105908
-- https://maps.archivesofcalifornia.com/ — California History Maps: interactive, source-cited cartography
+- https://maps.archivesofcalifornia.com/ — Atlas of Alta California: interactive, source-cited cartography
 - https://alcaldebooks.com/ — Alcalde Books: curated shop of California and Western Americana
 - https://games.aodhancoyne.com/ — browser arcade (personal project)
 
