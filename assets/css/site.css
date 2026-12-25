@@ -169,8 +169,8 @@ body {
 @media print {
   #map, #controls, .leaflet-control-container { display: none !important; }
   .map-page::after {
-    content: "Interactive map — view online at aodhanm.github.io/california-history-maps. "
-             "Citations and the About/methodology page print separately.";
+    content: "Interactive map: view online at ranchos.archivesofcalifornia.com. "
+             "Its sources and corrections are at ranchos.archivesofcalifornia.com/sources/ and /errata/.";
     display: block; padding: 1rem 1.2rem; color: var(--ink-soft);
   }
 }
