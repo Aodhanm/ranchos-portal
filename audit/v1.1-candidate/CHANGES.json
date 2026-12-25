@@ -4451,6 +4451,13 @@
    "from": "Y. Palomares",
    "to": "Ignacio Palomares, Ricardo Vejar and Luis Arenas",
    "evidence": "errata 2026-12-24: Bancroft land case file SD 122 (digicoll.lib.berkeley.edu/record/265863), District Court decree, December Term 1855, stamped pp. 46–47: \"The lands of which confirmation is hereby made being the one equ"
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "field": "leagues",
+   "from": "2",
+   "to": "",
+   "evidence": "errata 2026-12-24: Bowman (digicoll.lib.berkeley.edu/record/265863): \"Claim filed by Ignacio Palomares Sept. 26, 1852, for 2 leagues.\" The 2 was the size claimed in 1852, not a size the grant states, and beside the row's"
   }
  ],
  "deferred_for_a_human": [
@@ -4621,7 +4628,7 @@
   }
  ],
  "tally": {
-  "errata: applied": 437,
+  "errata: applied": 438,
   "applied": 197,
   "errata: already so": 176,
   "grantor office recorded": 43,

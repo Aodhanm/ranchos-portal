@@ -281,6 +281,9 @@ def main():
                 put(rid, "outcome", re.split(r"\s*[(;]", now)[0].strip(), e)
             elif fld == "granting governor":
                 put(rid, "governor", re.sub(r"\s*\([^)]*\)", "", now).strip(), e)
+            elif fld == "leagues" and now.lower().startswith("(blank"):
+                # 2026-12-24: a size the grant does not state is removed, not replaced
+                put(rid, "leagues", "", e)
             elif fld == "leagues":
                 # Bowman's "about 7" is kept in the evidence; the column stays numeric
                 m = re.match(r"^\s*(?:about\s+)?(\d+(?:\.\d+)?)", now)
