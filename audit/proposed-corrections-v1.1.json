@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 554,
+ "count": 556,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -3325,6 +3325,18 @@
    "field": "grantee",
    "from": "Mariano Malarin, attorney for José S. Estrada",
    "to_note": "Jose Santiago Estrada and Jose Mariano Estrada (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "field": "grant year",
+   "from": "1837",
+   "to_note": "1840 (2026-12-24). Added 2026-12-24."
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "field": "grantee",
+   "from": "Y. Palomares",
+   "to_note": "Ignacio Palomares, Ricardo Vejar and Luis Arenas (2026-12-24). Added 2026-12-24."
   }
  ]
 }

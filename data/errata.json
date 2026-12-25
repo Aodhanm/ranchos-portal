@@ -2205,7 +2205,7 @@
    "field": "grant year",
    "was": "1837",
    "now": "1840",
-   "source": "Bancroft land case file SD 128: THE ONE HARD YEAR PROBLEM IN THIS CHUNK. The register pairs year 1837 with grantee 'R. Vejar, Ignacio Palomares and Luis Arenas'. Per MARC 520$a those two facts belong to different grants: '(1) Apl. 15, 1837, to Ricardo Vijar and Ignacio Palomares, about 1.5 leagues, by name, and (2) Mar. 14, 1840, to Ricardo Vijar, Ignacio Palomares and Luis Arenas, the above grant and an augmentation of 1 league'. Luis Arenas enters only in 1840, and the AUGMENTATION - which is what 'Addition' names - is the 1840 act. …",
+   "source": "Bancroft land case file SD 128 (digicoll.lib.berkeley.edu/record/265868), District Court decree, stamped pp. 82–83: the land confirmed is a share of the tract \"called San José originally granted by Juan B. Alvarado Governor of California to the said Appellee and one Ygnacio Palomares on the 15th day of April 1837 ... and which tract of land was regranted by the said Governor Juan B. Alvarado to the said appellee and Ygnacio Palomares and one Luis Arenas on the 14th day of March A D 1840 together with an augmentation or addition of one league of land (sitio de ganado mayor)\". The governor's decree on the augmentation (stamped p. 16) declares Palomares, Vejar and Arenas owners of \"un sitio de ganado mayor en aumento\" (one league as an augmentation) and orders \"Líbrese nuevamente el título de propiedad del enunciado paraje con el aumento referido a favor de los tres individuos mencionados\" (let the title to the said place, with the said augmentation, be issued anew in favour of the three). This copy is dated \"Mzo 11 de 1841\"; both District Court decrees, and Bowman, date the regrant 14 March 1840. So the definitive grant is the regrant of 14 March 1840, which matches the row's grantees. (Rewritten 2026-12-24 after both case files were read: the reasons first given here, that 'Addition' names the 1840 act and that SD 122 is the 1837 grant, were wrong; the value 1840 stands.)",
    "date": "2026-12-21"
   },
   {
@@ -4988,6 +4988,24 @@
    "now": "Jose Santiago Estrada and Jose Mariano Estrada",
    "date": "2026-12-24",
    "source": "Bowman (digicoll.lib.berkeley.edu/record/267548): \"Granted by Sola May 28, 1822, to Jose Santiago (son) and Jose Mariano Estrada (father) ... Claim filed by Mariano Malarin, attorney for Jose S. Estrada, Apl. 7, 1852.\" The register's value was the case file's caption (\"United States vs. Mariano Malarin, attorney for José S. Estrada\"), which names the claimant's attorney in 1852, not the grantee."
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "name": "rancho-san-jose-1",
+   "field": "grant year",
+   "was": "1837",
+   "now": "1840",
+   "source": "Bancroft land case file SD 122 (digicoll.lib.berkeley.edu/record/265863), District Court decree, December Term 1855, stamped pp. 46–47: \"The lands of which confirmation is hereby made being the one equal undivided one third part of the following tracts of land, towit: that certain tract of land lying in the county of Los Angeles, called 'San José', originally granted by Juan B Alvarado Governor of California to the said Appellee and one Ricardo Vejar on the 15th day of April 1837 ... and which tract of land was regranted by the said Governor Juan B Alvarado to the said appellee and Ricardo Vejar and one Luis Arenas on the 14th day of March A D 1840 together with an augmentation or addition of one league of land\". The land confirmed is held under the regrant of 1840, the register's definitive grant; its patent (GLO map 457, 'San José, addition to', 4,430.64 acres) is the one-league augmentation, first granted in 1840. The companion case SD 128 confirmed the same third-share under the same regrant.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "name": "rancho-san-jose-1",
+   "field": "grantee",
+   "was": "Y. Palomares",
+   "now": "Ignacio Palomares, Ricardo Vejar and Luis Arenas",
+   "source": "Bancroft land case file SD 122 (digicoll.lib.berkeley.edu/record/265863), District Court decree, December Term 1855, stamped pp. 46–47: \"The lands of which confirmation is hereby made being the one equal undivided one third part of the following tracts of land, towit: that certain tract of land lying in the county of Los Angeles, called 'San José', originally granted by Juan B Alvarado Governor of California to the said Appellee and one Ricardo Vejar on the 15th day of April 1837 ... and which tract of land was regranted by the said Governor Juan B Alvarado to the said appellee and Ricardo Vejar and one Luis Arenas on the 14th day of March A D 1840 together with an augmentation or addition of one league of land\". The land confirmed is held under the regrant of 1840, the register's definitive grant; its patent (GLO map 457, 'San José, addition to', 4,430.64 acres) is the one-league augmentation, first granted in 1840. The companion case SD 128 confirmed the same third-share under the same regrant. 'Y. Palomares' was the claimant in this case, never sole grantee: the 1837 grant was to Palomares and Vejar, the 1840 regrant to the three.",
+   "date": "2026-12-24"
   }
  ]
 }

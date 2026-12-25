@@ -4437,6 +4437,20 @@
    "from": "Mariano Malarin, attorney for José S. Estrada",
    "to": "Jose Santiago Estrada and Jose Mariano Estrada",
    "evidence": "errata 2026-12-24: Bowman (digicoll.lib.berkeley.edu/record/267548): \"Granted by Sola May 28, 1822, to Jose Santiago (son) and Jose Mariano Estrada (father) ... Claim filed by Mariano Malarin, attorney for Jose S. Estrad"
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "field": "year",
+   "from": "1837",
+   "to": "1840",
+   "evidence": "errata 2026-12-24: Bancroft land case file SD 122 (digicoll.lib.berkeley.edu/record/265863), District Court decree, December Term 1855, stamped pp. 46–47: \"The lands of which confirmation is hereby made being the one equ"
+  },
+  {
+   "id": "rancho-san-jose-1",
+   "field": "grantee",
+   "from": "Y. Palomares",
+   "to": "Ignacio Palomares, Ricardo Vejar and Luis Arenas",
+   "evidence": "errata 2026-12-24: Bancroft land case file SD 122 (digicoll.lib.berkeley.edu/record/265863), District Court decree, December Term 1855, stamped pp. 46–47: \"The lands of which confirmation is hereby made being the one equ"
   }
  ],
  "deferred_for_a_human": [
@@ -4607,7 +4621,7 @@
   }
  ],
  "tally": {
-  "errata: applied": 435,
+  "errata: applied": 437,
   "applied": 197,
   "errata: already so": 176,
   "grantor office recorded": 43,
