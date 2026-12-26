@@ -4,9 +4,9 @@
 
 ## What the candidate contains
 - **672 rows**, the same as v1.0. Five rows are marked `docket_relation = duplicate` and none is removed: the four byte-identical pairs, plus San Joaquín ND 003, which is the same claim as SD 178.
-- **679 values changed on 405 rows** by the builder (its own count, against data/). Every one except the new `scotus_cite` values is on the errata page (584 entries; `UNDISCLOSED-CORRECTIONS.json` count 0).
-- Values changed by field: county 189, grantee 137, governor+grantor_office 58, year 56, acres 43, patent_acres 39, era 35, patent_date 31, glo_patent_no 24, governor 19, patent_to 18, name 10, leagues 8, outcome 3, scotus_cite 3, land_case 2, mapped 2, docket_relation 1, bancroft_scan_url 1.
-- **Against the v1.0 deposit itself** (the bytes on Zenodo, not data/): **642 values differ in 402 rows** (rebuilt 2026-12-23, second pass). That count includes the 6 San Diego pueblo values that data/ already carried. Listed one per line, with evidence, in the bundle's `CHANGES-v1.0-to-v1.1.csv`.
+- **680 values changed on 405 rows** by the builder (its own count, against data/). Every one except the new `scotus_cite` values is on the errata page (585 entries; `UNDISCLOSED-CORRECTIONS.json` count 0).
+- Values changed by field: county 189, grantee 137, governor+grantor_office 58, year 56, acres 43, patent_acres 39, era 35, patent_date 31, glo_patent_no 24, governor 20, patent_to 18, name 10, leagues 8, outcome 3, scotus_cite 3, land_case 2, mapped 2, docket_relation 1, bancroft_scan_url 1.
+- **Against the v1.0 deposit itself** (the bytes on Zenodo, not data/): **643 values differ in 402 rows** (rebuilt 2026-12-23, second pass). That count includes the 6 San Diego pueblo values that data/ already carried. Listed one per line, with evidence, in the bundle's `CHANGES-v1.0-to-v1.1.csv`.
 - **New columns:** `grantor_office` and `grantor_office_verbatim` (41 grants whose granting officer has been checked: 14 against the case file, 27 from Bowman's notes and Bancroft), and `docket_relation`. `scotus_cite` is NOT new: v1.0 had it on 14 rows, and v1.1 adds 29 citations from Hoffman (two page numbers corrected against the official reports).
 - **JSON types follow v1.0:** `acres` is an integer and empty optional fields are `null` (fixed 2026-12-22; the builder had been writing every value as text).
 - **`docket_relation` is re-checked against the final values:** La Laguna and the College Rancho (SD 388) no longer repeat one acreage, so both are `unresolved`.

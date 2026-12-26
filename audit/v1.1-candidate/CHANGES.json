@@ -1790,7 +1790,7 @@
    "field": "grantee",
    "from": "Original grantees Martín Olivera and Vicente Feliz",
    "to": "Martin Olivera and Vicente Feliz",
-   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 29: \"granted April 27th, 1842, to Martin Olivera, and the other by Juan B. Alvarado to Vicente Feliz\""
+   "evidence": "errata 2026-11-26: Hoffman, Reports of Land Cases (1862), appendix, claim 529: \"granted April 27th, 1842, to Martin Olivera, and the other by Juan B. Alvarado to Vicente Feliz\""
   },
   {
    "id": "rancho-sur",
@@ -4752,6 +4752,13 @@
    "from": "unattributed",
    "to": "alvarado",
    "evidence": "errata 2026-12-25: Board decree, Bancroft land case file SD 383, stamped p. 75 (read in September 2026): \"the grant made by Jose Bolcoff and Manuel Jimeno to Jose Arena on the 15th of August 1842\"; Bowman (digicoll.lib.b"
+  },
+  {
+   "id": "rancho-zayanta",
+   "field": "governor",
+   "from": "Figueroa; Alvarado",
+   "to": "Alvarado",
+   "evidence": "errata 2026-12-25: Hoffman (1862), claim 260: \"Isaac Graham et al., claimants for Zayanta ... granted April 22d, 1841, by Juan B. Alvarado to Juan José Crisostomo Mayor\"; Bowman (digicoll.lib.berkeley.edu/record/264179):"
   }
  ],
  "deferred_for_a_human": [
@@ -4922,7 +4929,7 @@
   }
  ],
  "tally": {
-  "errata: applied": 465,
+  "errata: applied": 466,
   "applied": 212,
   "errata: already so": 178,
   "grantor office recorded": 58,

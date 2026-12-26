@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED data corrections for register v1.1 — NOT applied; data/ranchos-register.* stays byte-identical to Zenodo v1.0 until Aodhan cuts v1.1",
- "count": 584,
+ "count": 585,
  "corrections": [
   {
    "id": "rancho-atascadero",
@@ -3505,6 +3505,12 @@
    "field": "era",
    "from": "unattributed",
    "to_note": "alvarado (2026-12-25). Added 2026-12-25."
+  },
+  {
+   "id": "rancho-zayanta",
+   "field": "granting governor",
+   "from": "Figueroa; Alvarado",
+   "to_note": "Alvarado (2026-12-25). Added 2026-12-25."
   }
  ]
 }

@@ -720,7 +720,7 @@
    "field": "grant year",
    "was": "1837",
    "now": "1842",
-   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 29: \"granted April 27th, 1842, to Martin Olivera, and the other by Juan B. Alvarado to Vicente Feliz\"",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 529: \"granted April 27th, 1842, to Martin Olivera, and the other by Juan B. Alvarado to Vicente Feliz\"",
    "date": "2026-11-26"
   },
   {
@@ -729,7 +729,7 @@
    "field": "grantee",
    "was": "James McKinley",
    "now": "Martin Olivera and Vicente Feliz",
-   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 29: \"granted April 27th, 1842, to Martin Olivera, and the other by Juan B. Alvarado to Vicente Feliz\"",
+   "source": "Hoffman, Reports of Land Cases (1862), appendix, claim 529: \"granted April 27th, 1842, to Martin Olivera, and the other by Juan B. Alvarado to Vicente Feliz\"",
    "date": "2026-11-26"
   },
   {
@@ -5257,6 +5257,15 @@
    "was": "unattributed",
    "now": "alvarado",
    "source": "Board decree, Bancroft land case file SD 383, stamped p. 75 (read in September 2026): \"the grant made by Jose Bolcoff and Manuel Jimeno to Jose Arena on the 15th of August 1842\"; Bowman (digicoll.lib.berkeley.edu/record/269002), independently: \"(3) by Jose Bolcoff and Jimeno Aug. 15, 1842, to Jose Arana, Potrero y Rincon de San Regalado, 600 by 500 varas\". The grant of 15 August 1842 was made in Alvarado's administration (he governed until December 1842), whatever the grantors' offices; the era labels the administration, not the signer. Decided 2026-12-25 under Aodhan's instruction to settle the open items, each with a documented reason. The case files could not be opened (the library's bot challenge); printed sources were used.",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-zayanta",
+   "name": "rancho-zayanta",
+   "field": "granting governor",
+   "was": "Figueroa; Alvarado",
+   "now": "Alvarado",
+   "source": "Hoffman (1862), claim 260: \"Isaac Graham et al., claimants for Zayanta ... granted April 22d, 1841, by Juan B. Alvarado to Juan José Crisostomo Mayor\"; Bowman (digicoll.lib.berkeley.edu/record/264179): \"Granted (1) by Figueroa July 18, 1834, to Joaquín Buelna, (2) by Alvarado Sept. 20, 1839, to Francisco Mos, and (3) Apl. 22, 1841, to Juan José C. Majors\". The row's year (1841, corrected 2026-12-21) and grantee (Majors) are the third grant's, made by Alvarado; Figueroa's grant of 1834 went to another man, Joaquín Buelna, so his name does not belong in this row's granting-officer field. Found by the maps site's check.",
    "date": "2026-12-25"
   }
  ]
