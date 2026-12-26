@@ -196,8 +196,9 @@ row was added or removed. By field: {fields_line}.
   (Suisun: 17 How. 525, not 524).
 - **Two era classes added:** `arguello` (Solá and Argüello, Mexican period, 1822-1825)
   and `victoria` (1831), which v1.0.0 lacked; the grants of those years were relabelled.
-- **One map shape removed:** the duplicate row for land case ND 003 carried a boundary
-  that was not its land; it is now `mapped` = `no`.
+- **Two map shapes removed:** the duplicate row for land case ND 003 and the row for
+  ND 401 (Mesa de Ojo de Agua) carried boundaries that were not their land; both are now
+  `mapped` = `no`.
 - **Other fixes:** eras brought into line with corrected years and granting
   officers; {county_changes} counties corrected or filled from the Bancroft catalogue
   titles and the grants' mapped locations; patentee names that had been split across
@@ -259,6 +260,8 @@ here is the set that can be documented from the sources below.
 - **Ogden Hoffman, *Reports of Land Cases Determined in the United States District Court for the Northern District of California* (1862)**, whose appendix tabulates the claims keyed to the Jimeno (1 to 433) and Hartnell (434 to 579) indexes. Land Commission stage only: it cannot see post-1862 patents.
 - **The "California Land Grants" ArcGIS project**, whose case summaries supplied grant, governor, date, and acreage fields.
 - **U.S. Supreme Court opinions**, linked to the official Library of Congress PDFs.
+- **Hubert Howe Bancroft, *History of California*, vols. iii and iv (1885-1886)**, for the terms of governors and acting governors, which decide `era` and `grantor_office`.
+- **Zephyrin Engelhardt, *The Missions and Missionaries of California*, vol. iv (1915)**, which prints the Land Commission's opinion in claim 609, for the grants of La Laguna and the College Rancho.
 
 ## Known limits
 
