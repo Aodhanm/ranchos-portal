@@ -1,15 +1,16 @@
 # License
 
-The register in this deposit (`ranchos-register.csv`, `ranchos-register.json`, and the
-documentation in `README.md`) is licensed **Creative Commons Attribution 4.0
-International (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/
+The register in this deposit (`ranchos-register.csv`, `ranchos-register.json`,
+`CHANGES-v1.0-to-v1.1.csv`, and the documentation in `README.md`) is licensed
+**Creative Commons Attribution 4.0 International (CC BY 4.0)**:
+https://creativecommons.org/licenses/by/4.0/
 
 You may share and adapt it, including commercially, provided you give credit.
 
 Suggested attribution:
 
 > Coyne, Aodhan. *Ranchos of California: A Register of the Land Grants of
-> Alta California*, v1.0.0, 2026. DOI: 10.5281/zenodo.22185500.
+> Alta California*, v1.1.0, 2026. DOI: 10.5281/zenodo.22185500.
 > CC BY 4.0.
 
 ## Third-party material not covered by this license

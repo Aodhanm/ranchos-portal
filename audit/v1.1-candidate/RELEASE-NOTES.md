@@ -1,6 +1,8 @@
 # Ranchos register v1.1: release candidate
 
-*Built 2026-12-21, rebuilt 2026-12-22, by `scripts/build_v11_candidate.py`. Nothing here is published. data/ranchos-register.* carries the v1.0 values apart from the San Diego pueblo patent (2 rows, 2026-10-25, now disclosed in errata) and the JSON header.*
+**PUBLISHED 2026-12-25 as version 1.1.0: DOI 10.5281/zenodo.25645247 (concept DOI 10.5281/zenodo.22185500). The deposited files match the final bundle (md5 checked against the public record), and data/ranchos-register.csv and .json are now byte-identical to the deposit.** Note for the next version: `build_v11_candidate.py` reads data/ranchos-register.csv as its base, which is now the v1.1 deposit, so a re-run computes changes against v1.1.
+
+*Built 2026-12-21, rebuilt through 2026-12-25, by `scripts/build_v11_candidate.py`. The notes below describe the candidate as it was built. Until publication, data/ranchos-register.* carried the v1.0 values apart from the San Diego pueblo patent (2 rows, 2026-10-25, now disclosed in errata) and the JSON header.*
 
 ## What the candidate contains
 - **672 rows**, the same as v1.0. Five rows are marked `docket_relation = duplicate` and none is removed: the four byte-identical pairs, plus San Joaquín ND 003, which is the same claim as SD 178.

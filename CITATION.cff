@@ -16,11 +16,11 @@ abstract: >-
   and, where one exists, to the Supreme Court opinion that decided it.
   Fields cover grantee, granting governor and era, acreage in acres and
   square leagues, county, land case docket, final disposition, patentee,
-  patent date and acreage, General Land Office patent number, and a deep
+  patent date and acreage, General Land Office map number, and a deep
   link to the digitized land case file at the Bancroft Library. Compiled
   from the Bancroft land case files, the Online Archive of California
   finding aid, Perez (1982), Hoffman (1862), and the General Land Office
-  patent record.
+  and Surveyor-General tables of private land claims (1881, 1886).
 keywords:
   - California history
   - land grants
@@ -31,5 +31,5 @@ keywords:
   - public land survey
   - digital humanities
 license: CC-BY-4.0
-version: 1.0.0
-date-released: "2026-08-31"
+version: 1.1.0
+date-released: "2026-12-25"
