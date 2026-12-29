@@ -576,11 +576,17 @@ def main():
 
     # ---------- errata ----------
     ERR = json.load(open(os.path.join(ROOT, 'data', 'errata.json'), encoding='utf-8'))
+    # 2026-12-28: link a grant only if it has a page (built above, or a stub kept in the repo);
+    # unmapped records (all 61 were u- rows) have none, and linking them gave 70 dead links
+    def has_page(rid):
+        return any(os.path.exists(os.path.join(d, 'r', rid + '.html')) for d in (OUT, ROOT))
     if ERR['entries']:
         rows = ''.join(
-            '<tr><td><a href="/r/{id}.html">{name}</a></td><td>{field}</td><td>{was}</td>'
+            '<tr><td>{cell}</td><td>{field}</td><td>{was}</td>'
             '<td>{now}</td><td>{src}</td><td>{when}</td></tr>'.format(
-                id=esc(e['id']), name=esc(e.get('name', e['id'])), field=esc(e['field']),
+                cell=('<a href="/r/{}.html">{}</a>'.format(esc(e['id']), esc(e.get('name', e['id'])))
+                      if has_page(e['id']) else esc(e.get('name', e['id']))),
+                field=esc(e['field']),
                 was=esc(e['was']), now=esc(e['now']), src=esc(e['source']),
                 # 2026-12-28: an entry added after the v1.1.0 deposit carries status "pending" until
                 # the next version is cut; the grant pages and the download do not show it yet
