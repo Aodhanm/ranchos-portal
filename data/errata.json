@@ -1,7 +1,7 @@
 {
  "title": "Errata",
  "policy": "Every correction the accuracy audit or a reader has established is listed here, with what the register said, what the source says, and the source that settled it. These corrections are applied in version 1.1.0 of the dataset (Zenodo, 25 December 2026, version DOI 10.5281/zenodo.25645247): data/ranchos-register.csv and .json are byte-identical to that deposit, and the grant pages, the register table and the map's record panel show the same values. The popups and colours of the homepage map come from a separate map layer that has not yet been brought up to date; until it is, the grant pages are the authority. The v1.0 deposit cannot change: its version DOI, 10.5281/zenodo.22185501, always resolves to exactly the data first deposited, and the concept DOI, 10.5281/zenodo.22185500, resolves to the newest version. A correction added here after 25 December 2026 is pending for the next version until it is cut. Nothing is corrected silently.",
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "entries": [
   {
    "id": "rancho-atascadero",
@@ -2025,7 +2025,7 @@
    "field": "grant year",
    "was": "1794",
    "now": "1834",
-   "source": "Bancroft land case file SD 154: PDF p27 (stamped 154 SD PAGE 21), Figueroa's concession decree: 'Monterey Julio 3 de 1834 ... se declara a D. Antonio Maria Ortega y a Da. Maria Magdalena Cota de Ortega duenos en propiedad del terreno conocido con el nombre del Refugio'. PDF p30 (PAGE 24), the titulo closes: 'Dado en Monterey a 1o de Agosto de 1834 = Jose Figueroa = Agustin V. Zamorano - Srio.' English decree PDF p71 (PAGE 77): 'the grant of said lands made by Jose Figueroa dated August 1st 1834'. Register's 1794 is nowhere the grant year.",
+   "source": "Bancroft land case file SD 154: PDF p27 (stamped 154 SD PAGE 21), Figueroa's concession decree: 'Monterey Julio 3 de 1834 ... se declara a D. Antonio Maria Ortega y a Da. Maria Magdalena Cota de Ortega duenos en propiedad del terreno conocido con el nombre del Refugio'. PDF p30 (PAGE 24), the titulo closes: 'Dado en Monterey a 1o de Agosto de 1834 = Jose Figueroa = Agustin V. Zamorano - Srio.' English decree PDF p71 (PAGE 77): 'the grant of said lands made by Jose Figueroa dated August 1st 1834'. The register's 1794 is not the date of the grant in fee: Bowman's index note (digicoll.lib.berkeley.edu/record/266114) records it as the first of two grants, \"by Borica Nov. 1794, to Jose Francisco Ortega, permission to occupy\", and the grant in fee as \"by Figueroa July 3, 1834\". (This sentence revised 2026-12-28; it had read \"Register's 1794 is nowhere the grant year.\")",
    "date": "2026-12-21"
   },
   {
@@ -5267,6 +5267,26 @@
    "now": "Alvarado",
    "source": "Hoffman (1862), claim 260: \"Isaac Graham et al., claimants for Zayanta ... granted April 22d, 1841, by Juan B. Alvarado to Juan José Crisostomo Mayor\"; Bowman (digicoll.lib.berkeley.edu/record/264179): \"Granted (1) by Figueroa July 18, 1834, to Joaquín Buelna, (2) by Alvarado Sept. 20, 1839, to Francisco Mos, and (3) Apl. 22, 1841, to Juan José C. Majors\". The row's year (1841, corrected 2026-12-21) and grantee (Majors) are the third grant's, made by Alvarado; Figueroa's grant of 1834 went to another man, Joaquín Buelna, so his name does not belong in this row's granting-officer field. Found by the maps site's check.",
    "date": "2026-12-25"
+  },
+  {
+   "id": "rancho-zaca",
+   "name": "rancho-zaca",
+   "field": "grantee",
+   "was": "María Antonio de la Guerra Lataillade",
+   "now": "Antonio",
+   "source": "Bowman (digicoll.lib.berkeley.edu/record/267582): \"Granted by Alvarado, 1838, to Antonio, Indian; about 1 league, by description. Claim filed by Maria Antonio de la Guerra y Lataillade June 10, 1852.\" Hoffman (1862), Appendix p. 37, claim 265: \"Maria Antonia de la Guerra y Lataillade, claimant for La Zaca, in Santa Barbara county, granted, 1838, by Juan B. Alvarado to Antonio\". She was the claimant before the Land Commission and the patentee (1876), as the row's patentee field records, not the grantee.",
+   "date": "2026-12-28",
+   "status": "pending"
+  },
+  {
+   "id": "rancho-nuestra-senora-refugio",
+   "name": "rancho-nuestra-senora-refugio",
+   "field": "grantee",
+   "was": "Antonio M. Ortega",
+   "now": "Antonio Maria Ortega and Maria Magdalena Cota de Ortega",
+   "source": "Bancroft land case file SD 154, PDF p27 (stamped PAGE 21), Figueroa's concession decree of 3 July 1834: \"se declara a D. Antonio Maria Ortega y a Da. Maria Magdalena Cota de Ortega duenos en propiedad del terreno conocido con el nombre del Refugio\" (as quoted in this row's grant-year erratum of 2026-12-21). Bowman (digicoll.lib.berkeley.edu/record/266114): \"(2) in fee by Figueroa July 3, 1834, to Antonio Maria Ortega and Magdelena Cota\". Hoffman (1862), Appendix p. 71, claim 522: \"by José Figueroa to A. M. Ortega et al.\" The register named only the first grantee.",
+   "date": "2026-12-28",
+   "status": "pending"
   }
  ]
 }

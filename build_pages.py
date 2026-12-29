@@ -581,11 +581,16 @@ def main():
             '<tr><td><a href="/r/{id}.html">{name}</a></td><td>{field}</td><td>{was}</td>'
             '<td>{now}</td><td>{src}</td><td>{when}</td></tr>'.format(
                 id=esc(e['id']), name=esc(e.get('name', e['id'])), field=esc(e['field']),
-                was=esc(e['was']), now=esc(e['now']), src=esc(e['source']), when=esc(e['date']))
+                was=esc(e['was']), now=esc(e['now']), src=esc(e['source']),
+                # 2026-12-28: an entry added after the v1.1.0 deposit carries status "pending" until
+                # the next version is cut; the grant pages and the download do not show it yet
+                when=esc(e['date']) + (' (pending, next version)' if e.get('status') == 'pending' else ''))
             for e in ERR['entries'])
         table = ('<table><tr><th>Grant</th><th>Field</th><th>Was</th><th>Now</th>'
                  '<th>Settled by</th><th>Corrected</th></tr>' + rows + '</table>')
-        count = '{} corrections recorded.'.format(len(ERR['entries']))
+        npend = sum(1 for e in ERR['entries'] if e.get('status') == 'pending')
+        count = '{} corrections recorded{}.'.format(
+            len(ERR['entries']), ' ({} pending for the next version)'.format(npend) if npend else '')
     else:
         table = ''
         count = ('No corrections recorded yet. This page went up with the accuracy audit, on '
